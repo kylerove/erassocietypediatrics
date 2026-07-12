@@ -1,0 +1,95 @@
+# About Us - Timeline elements
+# Last updated 2021-09-12
+
+-
+  language: en
+  elements:
+  -
+    date: 2023
+    head: "Version 2.0 is published"
+    body: "A new edition of [Pediatric Urology Book](/) is completed and published on the website complete with brand new design and new multimedia content."
+    side: "right"
+  -
+    date: 2020
+    head: "New editors selected"
+    body: "The original edition editors decide it is time for new ideas and energy to take [Pediatric Urology Book](/) to the next level. They pass on book editing to [Arlen](https://pediatricurologybook.com/editors/#arlen-angela-m), [Gundeti](https://pediatricurologybook.com/editors/#gundeti-mohan-s), [López](https://pediatricurologybook.com/editors/#lopez-pedro-jose), and [Rove](https://pediatricurologybook.com/editors/#rove-kyle-o)."
+    side: "left"
+  -
+    date: 2011
+    head: "Version 1.0 is published"
+    body: "The first edition of [Pediatric Urology Book](https://v1.pediatricurologybook.com/) is published online." 
+    side: "right"
+  -
+    date: 2009
+    head: "Where it all began"
+    body: "[Cooper](https://pediatricurologybook.com/editors/#cooper-christopher-s), [Godbole](https://pediatricurologybook.com/editors/#godbole-prasad-p), & [Wilcox](https://pediatricurologybook.com/editors/#wilcox-duncan-t) hatch the idea for [Pediatric Urology Book](/) with the idea of using the open web to serve up pediatric urology content for free." 
+    side: "left"
+-
+  language: es
+  elements:
+  -
+    date: 2023
+    head: "Se publica la versión 2.0"
+    body: "Una nueva edición del [Libro de Urología Pediátrica](/) se completa y se publica en el sitio web con un nuevo diseño y nuevo contenido multimedia."
+    side: "right"
+  -
+    date: 2020
+    head: "Nuevos editores seleccionados"
+    body: "Los editores de la edición original deciden que es hora de que nuevas ideas y energía lleven [Libro de urología pediátrica] (/) al siguiente nivel. Pasan la edición del libro a [Arlen](https://pediatricurologybook.com/es/editors/#arlen-angela-m), [Gundeti](https://pediatricurologybook.com/es/editors/#gundeti-mohan-s), [López](https://pediatricurologybook.com/es/editors/#lopez-pedro-jose), y [Rove](https://pediatricurologybook.com/es/editors/#rove-kyle-o)."
+    side: "left"
+  -
+    date: 2011
+    head: "Se publica la versión 1.0"
+    body: "La primera edición del [Libro de Urología Pediátrica](https://v1.pediatricurologybook.com/) se publica en línea." 
+    side: "right"
+  -
+    date: 2009
+    head: "Where it all began"
+    body: "[Cooper](https://pediatricurologybook.com/es/editors/#cooper-christopher-s), [Godbole](https://pediatricurologybook.com/es/editors/#godbole-prasad-p), y [Wilcox](https://pediatricurologybook.com/es/editors/#wilcox-duncan-t) tienen la idea de [Libro de Urología Pediátrica](/) con la idea de utilizar la web abierta para ofrecer contenido de urología pediátrica de forma gratuita." 
+    side: "left"
+-
+  language: zh
+  elements:
+  -
+    date: 2023
+    head: "2.0版本发布"
+    body: "新版的 [小儿泌尿外科书籍](/)已完成并在网站上发布，具有全新的设计和新的多媒体内容。"
+    side: "right"
+  -
+    date: 2020
+    head: "选择了新编辑"
+    body: "原版编辑决定是时候用新的想法和能量将[小儿泌尿外科书籍](/) 提升到一个新的水平。 他们将书籍编辑传递给 [Arlen](https://pediatricurologybook.com/zh/editors/#arlen-angela-m), [Gundeti](https://pediatricurologybook.com/zh/editors/#gundeti-mohan-s)、[López](https://pediatricurologybook.com/zh/editors/#lopez-pedro-jose) 和 [Rove](https://pediatricurologybook.com/zh/editors/#rove-kyle-o)."
+    side: "left"
+  -
+    date: 2011
+    head: "1.0版本发布"
+    body: "[小儿泌尿外科书籍](https://v1.pediatricurologybook.com/)第一版在线出版。" 
+    side: "right"
+  -
+    date: 2009
+    head: "一切开始的地方"
+    body: "[Cooper](https://pediatricurologybook.com/zh/editors/#cooper-christopher-s), [Godbole](https://pediatricurologybook.com/zh/editors/#godbole-prasad-p), & [Wilcox](https://pediatricurologybook.com/zh/editors/#wilcox-duncan-t) 他们萌生了[小儿尿泌泌外科书籍](/)的想法，目的是利用开放的网络免费提供小儿泌尿科内容。" 
+    side: "left"
+-
+  language: pt
+  elements:
+  -
+    date: 2023
+    head: "A versão 2.0 é publicada"
+    body: "Uma nova edição do [Livro de Urologia Pediátrica](/) é concluída e publicada no site com novo design e novo conteúdo multimídia."
+    side: "right"
+  -
+    date: 2020
+    head: "Novos editores selecionados"
+    body: "Os editores da edição original decidem que é hora de novas ideias e energia levarem o [Livro de Urologia Pediátrica](/) para o próximo nível. Eles passam a edição do livro para [Arlen](https://pediatricurologybook.com/pt/editors/#arlen-angela-m), [Gundeti](https://pediatricurologybook.com/pt/editors/#gundeti-mohan-s), [López](https://pediatricurologybook.com/pt/editors/#lopez-pedro-jose), e [Rove](https://pediatricurologybook.com/pt/editors/#rove-kyle-o)."
+    side: "left"
+  -
+    date: 2011
+    head: "A versão 1.0 é publicada"
+    body: "A primeira edição do [Pediatric Urology Book] (https://v1.pediatricurologybook.com/) é publicada online." 
+    side: "right"
+  -
+    date: 2009
+    head: "Onde tudo começou"
+    body: "[Cooper](https://pediatricurologybook.com/pt/editors/#cooper-christopher-s), [Godbole](https://pediatricurologybook.com/pt/editors/#godbole-prasad-p) e [Wilcox](https://pediatricurologybook.com/pt/editors/#wilcox-duncan-t) tiveram a ideia para [Livro de urologia pediátrica](/) com a ideia de usar a web aberta para oferecer conteúdo de urologia pediátrica gratuitamente." 
+    side: "left"

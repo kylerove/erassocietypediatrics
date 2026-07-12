@@ -1,0 +1,155 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  
+  <!-- SEO stuff -->
+  <meta name="generator" content="Jekyll v4.2.2" />
+  <meta name="author" content="{{ site.author }}" />
+  <meta name="description" content="{{ page.description }}" />
+  <meta property="article:published_time" content="2023-04-28" />
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" />
+  <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"WebSite",
+      {% if page.chapter != blank %}"editor": [
+        {% assign editors = site.data.contributors | sort: "last" %}{% assign editor_count = 0 %}{% for editor in editors %}{% if editor.editor == "yes" %}{% assign editor_count = editor_count | plus: 1 %}{% if editor_count > 1 %},{% endif %}{
+          "@type":"Person",
+          {% if editor.email != blank %}"email":"{{ editor.email }}",{% endif %}
+          {% if editor.institution1 != blank or editor.institution2 != blank or editor.institution3 != blank or editor.institution4 != blank %}"affiliation":[
+            {% if editor.institution1 != blank %}{
+              "@type":"Organization",
+              {% if editor.institution1-website != blank %}"url":"{{ editor.institution1-website }}",{% endif %}
+              "name":"{{ editor.institution1 }}"
+            }{% endif %}{% if editor.institution2 != blank %},{
+              "@type":"Organization",
+              {% if editor.institution2-website != blank %}"url":"{{ editor.institution2-website }}",{% endif %}
+              "name":"{{ editor.institution2 }}"
+            }{% endif %}{% if editor.institution3 != blank %},{
+              "@type":"Organization",
+              {% if editor.institution3-website != blank %}"url":"{{ editor.institution3-website }}",{% endif %}
+              "name":"{{ editor.institution3 }}"
+            }{% endif %}{% if editor.institution4 != blank %},{
+              "@type":"Organization",
+              {% if editor.institution4-website != blank %}"url":"{{ editor.institution4-website }}",{% endif %}
+              "name":"{{ editor.institution4 }}"
+            }{% endif %}
+          ],{% endif %}
+          "familyName": "{{ editor.last }}",
+          "givenName": "{{ editor.first }}",
+          {% if editor.middle != blank %}"additionalName":"{{ editor.middle }}",
+          "name":"{{ editor.first }} {{ editor.middle }} {{ editor.last }}"{% else %}"name":"{{ editor.first }} {{ editor.last }}"{% endif %}
+        }
+      {% endif %}{% endfor %}],
+      {% endif %}"author":[
+        {% assign authors = site.data.contributors | sort: "last" %}{% assign page_authors = page.authors %}{% assign author_count = 0 %}{% for author in authors %}{% assign author_id = author.author-id | ceil %}{% if page.chapter == blank %}{% if author.editor == "yes" %}{% assign author_count = author_count | plus: 1 %}{% if author_count > 1 %},{% endif %}{
+          "@type":"Person",
+          {% if author.email != blank %}"email":"{{ author.email }}",{% endif %}
+          {% if author.institution1 != blank or author.institution2 != blank or author.institution3 != blank or author.institution4 != blank %}"affiliation":[
+            {% if author.institution1 != blank %}{
+              "@type":"Organization",
+              {% if author.institution1-website != blank %}"url":"{{ author.institution1-website }}",{% endif %}
+              "name":"{{ author.institution1 }}"
+            }{% endif %}{% if author.institution2 != blank %},{
+              "@type":"Organization",
+              {% if author.institution2-website != blank %}"url":"{{ author.institution2-website }}",{% endif %}
+              "name":"{{ author.institution2 }}"
+            }{% endif %}{% if author.institution3 != blank %},{
+              "@type":"Organization",
+              {% if author.institution3-website != blank %}"url":"{{ author.institution3-website }}",{% endif %}
+              "name":"{{ author.institution3 }}"
+            }{% endif %}{% if author.institution4 != blank %},{
+              "@type":"Organization",
+              {% if author.institution4-website != blank %}"url":"{{ author.institution4-website }}",{% endif %}
+              "name":"{{ author.institution4 }}"
+            }{% endif %}
+          ],{% endif %}
+          "familyName": "{{ author.last }}",
+          "givenName": "{{ author.first }}",
+          {% if author.middle != blank %}"additionalName":"{{ author.middle }}",
+          "name":"{{ author.first }} {{ author.middle }} {{ author.last }}"{% else %}"name":"{{ author.first }} {{ author.last }}"{% endif %}
+        }
+        {% endif %}{% else %}{% for page_author in page_authors %}{% assign page_author_id = page_author.author-id | ceil %}{% if author_id == page_author_id %}{% assign author_count = author_count | plus: 1 %}{% if author_count > 1 %},{% endif %}{
+          "@type":"Person",
+          {% if author.email != blank %}"email":"{{ author.email }}",{% endif %}
+          {% if author.institution1 != blank or author.institution2 != blank or author.institution3 != blank or author.institution4 != blank %}"affiliation":[
+            {% if author.institution1 != blank %}{
+              "@type":"Organization",
+              {% if author.institution1-website != blank %}"url":"{{ author.institution1-website }}",{% endif %}
+              "name":"{{ author.institution1 }}"
+            }{% endif %}{% if author.institution2 != blank %},{
+              "@type":"Organization",
+              {% if author.institution2-website != blank %}"url":"{{ author.institution2-website }}",{% endif %}
+              "name":"{{ author.institution2 }}"
+            }{% endif %}{% if author.institution3 != blank %},{
+              "@type":"Organization",
+              {% if author.institution3-website != blank %}"url":"{{ author.institution3-website }}",{% endif %}
+              "name":"{{ author.institution3 }}"
+            }{% endif %}{% if author.institution4 != blank %},{
+              "@type":"Organization",
+              {% if author.institution4-website != blank %}"url":"{{ author.institution4-website }}",{% endif %}
+              "name":"{{ author.institution4 }}"
+            }{% endif %}
+          ],{% endif %}
+          "familyName": "{{ author.last }}",
+          "givenName": "{{ author.first }}",
+          {% if author.middle != blank %}"additionalName":"{{ author.middle }}",
+          "name":"{{ author.first }} {{ author.middle }} {{ author.last }}"{% else %}"name":"{{ author.first }} {{ author.last }}"{% endif %}
+        }
+      {% endif %}{% endfor %}{% endif %}{% endfor %}],
+      "datePublished":"2023-04-28",
+      "dateModified":"{% last_modified_at %F %}",
+      "description":"{{ page.description }}",
+      "image":"{{ site.url }}{{ site.baseurl }}/assets/thumbs/{{ page.thumbnail }}",
+      "headline":"{{ page.title }}",
+      "name":"{{ site.title }}",
+      "url":"{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+    }
+  </script>
+
+  <!-- I18n headers -->
+  {% I18n_Headers %}
+  <!-- Favicon -->
+  <link rel="icon" href="{{ site.url }}{{ site.baseurl }}/favicon.ico" type="image/x-icon" > <!-- 32×32 -->
+  <link rel="icon" href="{{ site.url }}{{ site.baseurl }}/assets/site-img/favicons/icon.svg" type="image/svg+xml">    <!-- res independent -->
+  <link rel="apple-touch-icon" href="{{ site.url }}{{ site.baseurl }}/assets/site-img/favicons/apple-touch-icon.png"> <!-- 180×180 -->
+  <link rel="manifest" href="/manifest.webmanifest">
+  
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+  
+  <!-- Social Media Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/thumbs/{{ page.thumbnail }}" />
+  <meta name="twitter:site" content="@{{ site.twitter_username }}" />
+  <meta name="twitter:title" content="{{ page.title }}" />
+  <meta name="twitter:description" content="{{ page.description }}" />
+  <meta property="og:locale" content="{{ page.lang | default: site.lang | default: "en" }}" />
+  <meta property="og:site_name" content="{{ site.title }}" />
+  <meta property="og:title" content="{{ page.title }}" />
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}" />
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/thumbs/{{ page.thumbnail }}" />
+  <meta property="og:description" content="{{ page.description }}" />
+  
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/fontawesome-pro/css/all.min.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/animate/animate.min.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/rs-plugin/css/navigation.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/owl.carousel/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/vendor/owl.carousel/assets/owl.theme.default.min.css">
+  
+  <!-- Theme CSS -->
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/css/theme.css">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/css/theme-elements.css">
+
+  <!-- Skin CSS -->
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/css/skins/skin-pub.css"> 
+  
+  <!-- Theme Custom CSS -->
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/css/custom.css">
+  
+  <!-- JS Libraries -->
+  <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/modernizr/modernizr.min.js"></script>
+</head>

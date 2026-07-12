@@ -1,0 +1,10 @@
+---
+layout: default
+---
+
+    {% assign translation = site.data.translations | where: "language",site.active_lang | first %}    
+    <div role="main" class="main">
+        
+        {{ content }}
+        
+    </div>

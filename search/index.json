@@ -1,0 +1,59 @@
+---
+layout: null
+lang: en
+---
+{% assign first = true %}
+[
+
+{% for chapter in site.chapters %}
+    {% if chapter.lang != site.active_lang %}{% continue %}{% endif %}
+    {% if chapter.title == null %}{% continue %}{% endif %}
+    {% unless first %},{% endunless %}{
+        "title": {{chapter.title | jsonify}},
+        "content": {{chapter.content | markdownify | strip_html | jsonify}},
+        "link": "{% if site.active_lang != 'en' %}/{{ site.active_lang }}{% endif %}{{ chapter.permalink }}",
+        "date": "{{ chapter.date }}",
+        "excerpt": "{{ chapter.snippet }}",
+        "search_omit": "{{ chapter.search_omit }}"
+    }
+    {% assign first = false %}
+{% endfor %}
+
+{% for post in site.posts %}
+    {% if page.lang != site.active_lang %}{% continue %}{% endif %}
+    {% if page.title == null %}{% continue %}{% endif %}
+    {% unless first %},{% endunless %}{
+        "title": {{post.title | jsonify}},
+        "content": {{post.content | markdownify | strip_html | jsonify}},
+        "link": "{% if site.active_lang != 'en' %}/{{ site.active_lang }}{% endif %}{{ post.permalink }}",
+        "date": "{{ post.date }}",
+        "excerpt": "{{ post.snippet }}",
+        "search_omit": "{{ post.search_omit }}"
+    }
+    {% assign first = false %}
+{% endfor %}
+
+{% for page in site.pages %}
+    {% if page.lang != site.active_lang %}{% continue %}{% endif %}
+    {% if page.title == null %}{% continue %}{% endif %}
+    
+    {% case page.permalink %}
+        {% when "/error/403.html" %}{% continue %}
+        {% when "/error/404.html" %}{% continue %}
+        {% when "/error/500.html" %}{% continue %}
+        {% when "/error/502.html" %}{% continue %}
+        {% when "/error/503.html" %}{% continue %}
+        {% when "/error/504.html" %}{% continue %}
+    {% endcase %}
+    
+    {% unless first %},{% endunless %}{
+        "title": {{page.title | jsonify}},
+        "content": {{page.content | strip_html | jsonify}},
+        "link": "{% if site.active_lang != 'en' %}/{{ site.active_lang }}{% endif %}{{ page.permalink }}",
+        "date": {{ page.date | jsonify }},
+        "excerpt": {{ page.description | jsonify }},
+        "search_omit": "{{ page.search_omit }}"
+    }
+    {% assign first = false %}
+{% endfor %}
+]

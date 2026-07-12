@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+
+  {%- include head.html -%}
+
+  <body data-plugin-page-transition>
+
+    <div class="body" aria-label="Content">
+      
+      {%- include header.html -%}
+
+      {{ content }}
+
+      {%- include footer.html -%}
+
+    </div>
+    
+    <!-- Search -->
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/js/search.min.js"></script>
+    
+    <!-- Vendor -->
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/jquery.appear/jquery.appear.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/jquery.validation/jquery.validate.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/jquery.stupidtable/stupidtable.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/popper/umd/popper.min.js"></script>
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/vendor/bootstrap/js/bootstrap.min.js"></script>
+    
+    <!-- Theme Base, Components and Settings -->
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/js/theme.js"></script>
+    
+    <!-- Current Page -->
+    {%- if page.js != null -%}
+    <script src="{{ site.url }}{{ site.baseurl }}{{ page.js }}"></script>
+    {% endif %}
+    {%- if page.js2 != null -%}
+    <script src="{{ site.url }}{{ site.baseurl }}{{ page.js2 }}"></script>
+    {% endif %}
+    
+    <!-- Theme Custom -->
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/js/custom.js"></script>
+    
+    <!-- Theme Initialization Files -->
+    <script src="{{ site.url }}{{ site.baseurl }}/assets/js/theme.init.js"></script>
+    
+    <!-- Scroll to top -->
+    <a class="scroll-to-top hidden-mobile" href="#"><i class="fas fa-chevron-up"></i></a>
+    
+  </body>
+</html>
