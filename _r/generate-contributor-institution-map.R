@@ -6,6 +6,7 @@
 
 options(stringsAsFactors = FALSE, warn = 1)
 
+required_r_version <- "4.5.0"
 required_yaml_version <- "2.3.10"
 
 fail <- function(message) {
@@ -209,7 +210,15 @@ validate_yaml_source <- function(lines, file_label) {
   invisible(NULL)
 }
 
-assert_yaml_dependency <- function() {
+assert_runtime_dependencies <- function() {
+  installed_r_version <- as.character(getRversion())
+  if (!identical(installed_r_version, required_r_version)) {
+    fail(paste0(
+      "R ", required_r_version, " is required; found ", installed_r_version,
+      ". Restore the runtime recorded in renv.lock."
+    ))
+  }
+
   if (!requireNamespace("yaml", quietly = TRUE)) {
     fail(
       paste0(
@@ -232,7 +241,7 @@ read_yaml_records <- function(path, label, file_prefix) {
     fail(paste0(label, " directory does not exist: ", path))
   }
 
-  assert_yaml_dependency()
+  assert_runtime_dependencies()
 
   entries <- sort(
     list.files(
@@ -248,6 +257,19 @@ read_yaml_records <- function(path, label, file_prefix) {
     return(list())
   }
 
+  # Git cannot retain an empty directory. Permit a sole, regular `.gitkeep`
+  # sentinel so the canonical entity directories can exist before Milestone 3
+  # content is authored. Once an entity is present, the sentinel must be
+  # removed; every other directory entry remains an error.
+  if (length(entries) == 1L && identical(basename(entries[[1L]]), ".gitkeep")) {
+    sentinel_path <- entries[[1L]]
+    is_symlink <- !identical(Sys.readlink(sentinel_path), "")
+    is_regular_file <- isTRUE(file_test("-f", sentinel_path))
+    if (!is_symlink && is_regular_file) {
+      return(list())
+    }
+  }
+
   records <- vector("list", length(entries))
   for (index in seq_along(entries)) {
     file_path <- entries[[index]]
@@ -261,7 +283,7 @@ read_yaml_records <- function(path, label, file_prefix) {
       fail(paste0(
         label, " directory contains an unsupported entry `", file_label,
         "`; expected a regular, non-symlink file named `",
-        file_prefix, "-<positive-integer-id>.yml`"
+        file_prefix, "-<positive-integer-id>.yml`, or a sole regular `.gitkeep` sentinel"
       ))
     }
 
@@ -724,7 +746,8 @@ if (length(missing_ids) > 0L) {
   ))
 }
 
-represented <- institutions[institutions$institution_id %in% referenced_ids, , drop = FALSE]
+represented_indices <- match(referenced_ids, institutions$institution_id)
+represented <- institutions[represented_indices, , drop = FALSE]
 unapproved_references <- represented$institution_id[represented$approved != "APPROVED"]
 if (length(unapproved_references) > 0L) {
   fail(paste0(
@@ -786,9 +809,6 @@ if (nrow(represented) > 0L) {
   if (length(invalid_longitude) > 0L) {
     fail(paste0("institution longitude is outside -180..180: ", paste(invalid_longitude, collapse = ", ")))
   }
-
-  numeric_ids <- suppressWarnings(as.numeric(represented$institution_id))
-  represented <- represented[order(numeric_ids, represented$institution_id), , drop = FALSE]
 }
 
 render_svg(represented, arguments$output)

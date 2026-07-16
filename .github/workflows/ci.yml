@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install social-card rasterizer
+        run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends librsvg2-bin
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.0.2
+          bundler: 2.3.19
+          bundler-cache: true
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.5.0"
+          use-public-rspm: true
+
+      - name: Install pinned R yaml package
+        run: Rscript -e 'install.packages("https://cran.r-project.org/src/contrib/Archive/yaml/yaml_2.3.10.tar.gz", repos = NULL, type = "source")'
+
+      - name: Test and build
+        run: bundle exec rake test
