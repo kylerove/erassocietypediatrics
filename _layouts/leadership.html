@@ -4,9 +4,60 @@ layout: default
 {% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
 {% assign translation = site.data.translations | where: "language", active_language | first %}
 {% assign leadership = site.data.eras.published.leader_history %}
+{% assign current_assignments = leadership | where: "eras_state", "current" %}
+{% assign past_assignments = leadership | where: "eras_state", "past" %}
 {% include page-header.html translation=translation %}
-<section class="section-pad-sm"><div class="container">
-  <div class="section-heading"><span class="eyebrow">{{ translation.current_term }}</span><h2>{{ translation.current_leadership }}</h2></div>
-  {% if leadership and leadership != empty %}<div class="leadership-list">{% for assignment in leadership %}<article class="profile-block"><div class="profile-copy"><span class="role-label">{{ assignment.position }}</span><h3>{{ assignment.eras_contributor.display_name }}{% if assignment.eras_contributor.credentials %} <span class="credentials">{{ assignment.eras_contributor.credentials }}</span>{% endif %}</h3><p>{{ assignment.term_start }}–{{ assignment.term_end }}</p></div></article>{% endfor %}</div>{% else %}{% include empty-state.html message=translation.no_leadership %}{% endif %}
-  <div class="section-heading"><span class="eyebrow">{{ translation.leadership_history }}</span><h2>{{ translation.leadership_history }}</h2></div>
-</div></section>
+<section class="section-pad-sm">
+  <div class="container">
+    {% if leadership and leadership != empty %}
+      {% if current_assignments and current_assignments != empty %}
+        <section aria-labelledby="current-leadership-heading">
+          <div class="section-heading"><span class="eyebrow">{{ translation.current_term }}</span><h2 id="current-leadership-heading">{{ translation.current_leadership }}</h2></div>
+          <div class="current-leadership-profiles">
+            {% for assignment in current_assignments %}
+              {% assign contributor = assignment.eras_contributor %}
+              {% assign localized_contributor = contributor.translations[active_language] %}
+              <article class="profile-block">
+                {% if contributor.profile_image_path %}
+                  <div class="profile-image"><img src="{{ contributor.profile_image_path | relative_url }}" width="1200" height="900" alt="" decoding="async"></div>
+                {% endif %}
+                <div class="profile-copy">
+                  <span class="role-label">{{ assignment.position }}</span>
+                  <h3><a href="{{ contributor.eras_url | relative_url }}">{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</a></h3>
+                  {% if contributor.title and contributor.title != empty %}<p>{{ contributor.title | join: '; ' }}</p>{% endif %}
+                  <dl class="metadata-grid">
+                    <div><dt>{{ translation.current_term }}</dt><dd><time datetime="{{ assignment.term_start }}">{{ assignment.term_start }}</time>–{% if assignment.term_end %}<time datetime="{{ assignment.term_end }}">{{ assignment.term_end }}</time>{% else %}{{ translation.present }}{% endif %}</dd></div>
+                    <div><dt>{{ translation.institution }}</dt><dd>{{ contributor.eras_institution_names | join: '; ' }}</dd></div>
+                    <div><dt>{{ translation.specialty }}</dt><dd>{{ localized_contributor.specialty }}</dd></div>
+                  </dl>
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+      {% if past_assignments and past_assignments != empty %}
+        <section aria-labelledby="leadership-history-heading">
+          <div class="section-heading"><span class="eyebrow">{{ translation.leadership_history }}</span><h2 id="leadership-history-heading">{{ translation.leadership_history }}</h2></div>
+          <div class="leadership-list">
+            {% for assignment in past_assignments %}
+              {% assign contributor = assignment.eras_contributor %}
+              {% assign localized_contributor = contributor.translations[active_language] %}
+              <article class="profile-block">
+                <div class="profile-copy">
+                  <span class="role-label">{{ assignment.position }}</span>
+                  <h3><a href="{{ contributor.eras_url | relative_url }}">{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</a></h3>
+                  <p><time datetime="{{ assignment.term_start }}">{{ assignment.term_start }}</time>–<time datetime="{{ assignment.term_end }}">{{ assignment.term_end }}</time></p>
+                  {% if contributor.eras_institution_names and contributor.eras_institution_names != empty %}<p>{{ contributor.eras_institution_names | join: '; ' }}</p>{% endif %}
+                  {% if localized_contributor.specialty %}<p>{{ localized_contributor.specialty }}</p>{% endif %}
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% else %}
+      {% include empty-state.html message=translation.no_leadership %}
+    {% endif %}
+  </div>
+</section>

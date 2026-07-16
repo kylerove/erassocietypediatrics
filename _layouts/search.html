@@ -4,7 +4,7 @@ layout: default
 {% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
 {% assign translation = site.data.translations | where: "language", active_language | first %}
 {% include page-header.html translation=translation %}
-<section class="section-pad-sm"><div class="container content-wide">
+<section class="section-pad-sm"><div class="container content-wide" data-search-root data-search-prompt-message="{{ translation.search_prompt_message | escape }}" data-search-error-message="{{ translation.search_error_message | escape }}">
   <form class="search-page-form" action="{{ '/search/' | relative_url }}" method="get" role="search" data-search-form><label for="search-page-input">{{ translation.search_site }}</label><div class="search-input-row"><input id="search-page-input" name="q" type="search" autocomplete="off"><button class="button button-primary" type="submit">{{ translation.search }}</button></div></form>
   <div class="search-results" aria-live="polite" aria-busy="false" data-search-results data-results-label="{{ translation.search_results_for | escape }}" data-empty-label="{{ translation.no_search_results | escape }}"></div>
   <noscript><p class="neutral-notice">{{ translation.search_requires_javascript }}</p></noscript>

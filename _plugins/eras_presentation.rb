@@ -1,11 +1,15 @@
 # frozen_string_literal: true
 
 require "jekyll"
+require "date"
+require "time"
 
 module ErasSite
   class PresentationGenerator < Jekyll::Generator
     safe true
     priority :highest
+
+    TIMEZONE_ENV_MUTEX = Mutex.new
 
     PHASES = {
       "preop" => "preoperative",
@@ -34,7 +38,8 @@ module ErasSite
       enrich_meetings(site, indexed)
       enrich_guidelines(indexed)
       enrich_publications(indexed)
-      enrich_leadership(indexed)
+      enrich_leadership(site, indexed)
+      sort_presented_records(published)
 
       site.data["eras"] = {
         "published" => published,
@@ -116,11 +121,6 @@ module ErasSite
         protocol["eras_resources"] = Array(protocol["resource_id"]).filter_map { |value| resources[value.to_s] }
         protocol["eras_reference_keys"] = Array(protocol["publication_id"])
         protocol["eras_url"] = entity_url(site, "protocols", "protocol_id", id, "/protocols/")
-        localized = protocol.dig("translations", "en") || {}
-        protocol["eras_has_audit"] = %w[audit_tools_resources audit_people audit_reports audit_frequency_timing].any? do |field|
-          value = localized[field]
-          value.is_a?(String) && !value.strip.empty?
-        end
         protocol["eras_pathway"] = build_pathway(id, relationships, measures, logics)
       end
     end
@@ -142,12 +142,10 @@ module ErasSite
           "measures" => phase_items.filter_map do |relationship|
             measure = measures[relationship["process_measure_id"].to_s]
             next unless measure
-            localized = measure.dig("translations", "en") || {}
             logic = logics[relationship["protocol_process_measure_logic_id"].to_s]
             {
-              "label" => localized["process_measure_label"],
-              "description" => localized["process_measure_description"],
-              "logic_description" => logic&.dig("translations", "en", "protocol_process_measure_logic_description")
+              "translations" => deep_copy(measure["translations"] || {}),
+              "logic_translations" => deep_copy(logic&.fetch("translations", {}) || {})
             }
           end
         }
@@ -171,6 +169,9 @@ module ErasSite
         meeting["eras_resources"] = Array(meeting["resource_id"]).filter_map { |value| resources[value.to_s] }
         meeting["eras_contributors"] = contributor_ids.uniq.filter_map { |value| contributors[value.to_s] }
         meeting["eras_url"] = entity_url(site, "meetings", "meeting_id", id, "/meetings/")
+        starts_at = meeting_start_time(meeting["datetime"], meeting["timezone"])
+        meeting["eras_starts_at_epoch"] = starts_at.to_i
+        meeting["eras_timing"] = starts_at >= site_build_time(site) ? "future" : "past"
       end
     end
 
@@ -196,13 +197,87 @@ module ErasSite
     def enrich_publications(indexed)
       indexed.fetch("publications", {}).each_value do |publication|
         publication["eras_publication_type_key"] = "publication_type_#{publication['publication_type']}"
+        publication["eras_reference_keys"] = [publication["eras_id"].to_s]
+        publication["eras_anchor_id"] = "publication-#{publication['eras_id'].to_s.b.unpack1('H*')}"
+        publication["eras_url"] = "/publications/##{publication['eras_anchor_id']}"
       end
     end
 
-    def enrich_leadership(indexed)
+    def sort_presented_records(published)
+      published.fetch("publications", []).sort_by! do |publication|
+        [publication["rank"].to_i, publication["eras_id"].to_s]
+      end
+      published.fetch("guidelines", []).sort_by! do |guideline|
+        [-guideline["year"].to_i, guideline["eras_id"].to_i]
+      end
+      published.fetch("meetings", []).sort_by! do |meeting|
+        epoch = meeting.fetch("eras_starts_at_epoch")
+        meeting["eras_timing"] == "future" ? [0, epoch] : [1, -epoch]
+      end
+      published.fetch("leader_history", []).reject! { |assignment| assignment["eras_state"] == "future" }
+      published.fetch("leader_history", []).sort_by! do |assignment|
+        if assignment["eras_state"] == "current"
+          [0, assignment["position_order"].to_i, assignment["term_order"].to_i, assignment["eras_id"].to_i]
+        else
+          [1, assignment["term_order"].to_i, assignment["position_order"].to_i, assignment["eras_id"].to_i]
+        end
+      end
+    end
+
+    def meeting_start_time(value, timezone)
+      parts = Date._strptime(value.to_s, "%Y-%m-%d %H:%M")
+      TIMEZONE_ENV_MUTEX.synchronize do
+        previous_exists = ENV.key?("TZ")
+        previous_value = ENV["TZ"]
+        begin
+          ENV["TZ"] = timezone.to_s
+          Time.local(parts.fetch(:year), parts.fetch(:mon), parts.fetch(:mday), parts.fetch(:hour), parts.fetch(:min))
+        ensure
+          previous_exists ? ENV["TZ"] = previous_value : ENV.delete("TZ")
+        end
+      end
+    end
+
+    def site_build_time(site)
+      value = site.respond_to?(:time) && site.time ? site.time : Time.now
+      value.respond_to?(:to_time) ? value.to_time : Time.parse(value.to_s)
+    end
+
+    def enrich_leadership(site, indexed)
       contributors = indexed.fetch("contributors", {})
+      build_date = site_build_date(site)
       indexed.fetch("leader_history", {}).each_value do |assignment|
         assignment["eras_contributor"] = contributors[assignment["leader_id"].to_s]
+        starts = Date.iso8601(assignment.fetch("term_start"))
+        ending = assignment["term_end"] && Date.iso8601(assignment["term_end"])
+        assignment["eras_state"] = if starts > build_date
+                                       "future"
+                                     elsif ending && ending < build_date
+                                       "past"
+                                     else
+                                       "current"
+                                     end
+      end
+    end
+
+    def site_build_date(site)
+      result = site.instance_variable_get(:@eras_foundation_result)
+      return result.build_date if result && result.respond_to?(:build_date)
+
+      timezone = if site.respond_to?(:config) && site.config
+                   site.config.fetch("timezone", "America/Denver")
+                 else
+                   "America/Denver"
+                 end
+      TIMEZONE_ENV_MUTEX.synchronize do
+        previous_exists = ENV.key?("TZ")
+        previous_value = ENV["TZ"]
+        begin
+          ENV["TZ"] = timezone.to_s
+          Time.at(site_build_time(site).to_f).localtime.to_date
+        ensure
+          previous_exists ? ENV["TZ"] = previous_value : ENV.delete("TZ")
+        end
       end
     end
 

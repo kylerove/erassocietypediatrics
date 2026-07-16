@@ -2,6 +2,7 @@
 
 require "pathname"
 require "uri"
+require_relative "../lib/eras_site/image_inspector"
 
 destination = Pathname(ARGV.fetch(0, "_site")).expand_path
 abort("Build destination does not exist: #{destination}") unless destination.directory?
@@ -9,6 +10,7 @@ abort("Build destination does not exist: #{destination}") unless destination.dir
 failures = []
 html_files = destination.glob("**/*.html").sort
 failures << "no HTML pages were generated" if html_files.empty?
+social_card_targets = []
 
 prohibited_public_patterns = {
   "legacy PUB identity" => /Pediatric Urology Book/i,
@@ -67,6 +69,20 @@ html_files.each do |file|
     failures << "#{relative}: contains #{label}" if body.match?(pattern)
   end
 
+  social_image = body.match(/<meta\s+property="og:image"\s+content="([^"]+)"/) && Regexp.last_match(1)
+  if social_image.nil?
+    failures << "#{relative}: missing social preview image"
+  else
+    social_target = local_target(destination, file, social_image)
+    if social_target == :invalid || social_target.nil?
+      failures << "#{relative}: social preview image must be a local generated asset"
+    elsif !social_target.to_s.start_with?(destination.join("assets/generated/social").to_s)
+      failures << "#{relative}: social preview image is not route-generated"
+    else
+      social_card_targets << social_target
+    end
+  end
+
   body.scan(/\b(?:href|src)="([^"]+)"/).flatten.each do |url|
     target = local_target(destination, file, url)
     if target == :invalid
@@ -75,6 +91,21 @@ html_files.each do |file|
       failures << "#{relative}: broken internal target #{url.inspect}"
     end
   end
+end
+
+social_card_targets.uniq.each do |target|
+  relative = target.relative_path_from(destination)
+  unless target.file?
+    failures << "missing generated social preview #{relative}"
+    next
+  end
+  info = ErasSite::ImageInspector.inspect(target)
+  unless info.format == :png && info.width == 1200 && info.height == 630
+    failures << "#{relative}: generated social preview must be a 1200x630 PNG"
+  end
+end
+if social_card_targets.length != html_files.length
+  failures << "expected one generated social preview for each HTML page"
 end
 
 public_text_extensions = %w[.css .html .js .json .svg .txt .webmanifest .xml].freeze

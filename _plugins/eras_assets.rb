@@ -212,7 +212,7 @@ module ErasSite
       Array(published["publications"]).each do |publication|
         localized = publication.dig("translations", lang) || {}
         description = [publication["journal"], publication["year"], localized["pediatric_eras_relevance"]].compact.join(" · ")
-        records << search_record(publication.fetch("title"), description, "/publications/##{publication['eras_id']}", "publication-#{publication['eras_id']}", translation["publications"])
+        records << search_record(publication.fetch("title"), description, publication["eras_url"], "publication-#{publication['eras_id']}", translation["publications"])
       end
       Array(published["contributors"]).each do |contributor|
         localized = contributor.dig("translations", lang) || {}
