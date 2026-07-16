@@ -639,7 +639,7 @@ render_svg <- function(institutions, output_path) {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" style="max-width:100%;height:auto" focusable="false">',
     '  <title>Contributor institution locations</title>',
-    '  <desc>A simplified world map with markers for institutions represented by approved contributors.</desc>',
+    '  <desc>A simplified world map with markers for institutions represented by site contributors.</desc>',
     '  <defs>',
     '    <clipPath id="map-frame"><rect x="36" y="30" width="1128" height="540" rx="24" /></clipPath>',
     '  </defs>',

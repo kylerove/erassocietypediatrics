@@ -1,3 +1,5 @@
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
 <span class="reference-entry">{{ reference }}</span>
-{% if entry.doi %}<a class="reference-link" href="https://doi.org/{{ entry.doi }}" rel="external">DOI</a>{% endif %}
-{% if entry.pmid %}<a class="reference-link" href="https://pubmed.ncbi.nlm.nih.gov/{{ entry.pmid }}/" rel="external">PubMed</a>{% endif %}
+{% if entry.doi %}<a class="reference-link" href="https://doi.org/{{ entry.doi }}" rel="external">{{ translation.doi }}</a>{% endif %}
+{% if entry.pmid %}<a class="reference-link" href="https://pubmed.ncbi.nlm.nih.gov/{{ entry.pmid }}/" rel="external">{{ translation.pubmed }}</a>{% endif %}

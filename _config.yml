@@ -58,15 +58,7 @@ defaults:
     values:
       sitemap: false
   - scope:
-      path: "404.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "403.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "500.html"
+      path: "error"
     values:
       sitemap: false
 

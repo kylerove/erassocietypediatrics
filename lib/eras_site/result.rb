@@ -3,7 +3,7 @@
 module ErasSite
   class FoundationResult
     attr_reader :approved_indexes, :contributor_relationships, :pages, :ui_translations,
-                :bibliography_citekeys, :build_date
+                :bibliography_citekeys, :citation_keys_by_path, :build_date
 
     def initialize(approved_indexes:, contributor_relationships:, pages:, ui_translations:, bibliography_citekeys:, build_date:)
       @approved_indexes = approved_indexes
@@ -11,6 +11,10 @@ module ErasSite
       @pages = pages.freeze
       @ui_translations = ui_translations
       @bibliography_citekeys = bibliography_citekeys.freeze
+      @citation_keys_by_path = pages.sort_by(&:relative_path).each_with_object({}) do |page, mapping|
+        path = page.relative_path.to_s.dup.freeze
+        mapping[path] = page.citation_keys || [].freeze
+      end.freeze
       @build_date = build_date
       freeze
     end
@@ -18,7 +22,8 @@ module ErasSite
     def liquid_payload
       {
         "entities" => approved_indexes,
-        "contributor_relationships" => contributor_relationships
+        "contributor_relationships" => contributor_relationships,
+        "citation_keys_by_path" => citation_keys_by_path
       }.freeze
     end
 

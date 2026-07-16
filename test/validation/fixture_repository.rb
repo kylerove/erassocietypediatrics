@@ -1,12 +1,19 @@
 # frozen_string_literal: true
 
+require "zlib"
+
 module FixtureRepository
+  PNG_CACHE = {}
+
   def build_complete_repository
     write("_references/references.bib", <<~BIB)
       @article{paper1,
         title = {A pediatric ERAS paper},
         author = {Example, Author},
-        year = {2026}
+        journal = {Example Journal},
+        year = {2026},
+        doi = {10.0000/example},
+        pmid = {12345678}
       }
     BIB
     write("_data/translations.yml", <<~YAML)
@@ -31,8 +38,8 @@ module FixtureRepository
     MARKDOWN
 
     write("assets/images/institutions/example.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n")
-    write("assets/images/contributors/reviewer.jpg", "reviewer-image")
-    write("assets/images/contributors/leader.jpg", "leader-image")
+    write("assets/images/contributors/reviewer.png", png_bytes(320, 240))
+    write("assets/images/contributors/leader.png", png_bytes(960, 720))
     write("assets/resources/example.pdf", "%PDF-test\n")
 
     write("_data/institutions/institution-1.yml", <<~YAML)
@@ -65,7 +72,7 @@ module FixtureRepository
         - Physician
       institution_id:
         - 1
-      profile_image_path: assets/images/contributors/reviewer.jpg
+      profile_image_path: assets/images/contributors/reviewer.png
       email: reviewer@example.org
       orcid: null
       professional_profile_url: https://example.org/reviewer
@@ -89,7 +96,7 @@ module FixtureRepository
         - Surgeon
       institution_id:
         - 1
-      profile_image_path: assets/images/contributors/leader.jpg
+      profile_image_path: assets/images/contributors/leader.png
       email: null
       orcid: null
       professional_profile_url: null
@@ -332,5 +339,20 @@ module FixtureRepository
       reviewer_id: null
       review_date: null
     YAML
+  end
+
+  def png_bytes(width, height)
+    PNG_CACHE[[width, height]] ||= begin
+      signature = "\x89PNG\r\n\x1A\n".b
+      ihdr = [width, height, 8, 6, 0, 0, 0].pack("NNC5")
+      row = "\x00".b + ("\x00".b * width * 4)
+      pixels = Zlib::Deflate.deflate(row * height)
+      signature + png_chunk("IHDR", ihdr) + png_chunk("IDAT", pixels) + png_chunk("IEND", "".b)
+    end
+  end
+
+  def png_chunk(type, data)
+    type = type.b
+    [data.bytesize].pack("N") + type + data + [Zlib.crc32(type + data)].pack("N")
   end
 end

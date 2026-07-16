@@ -2,6 +2,7 @@
 
 require "date"
 require "uri"
+require_relative "image_inspector"
 require_relative "schema"
 
 module ErasSite
@@ -145,7 +146,7 @@ module ErasSite
       %w[middle_name credentials orcid].each { |key| nullable_string(record[key], key, path) if record.key?(key) }
       string_array(record["title"], "title", path)
       integer_array(record["institution_id"], "institution_id", path, nonempty: true)
-      repository_path(record["profile_image_path"], "profile_image_path", path, prefix: "assets/images/contributors/", extensions: %w[.jpg .jpeg .png .webp]) if record.key?("profile_image_path") && !record["profile_image_path"].nil?
+      image_path(record["profile_image_path"], "profile_image_path", path, prefix: "assets/images/contributors/", extensions: %w[.jpg .jpeg .png .webp]) if record.key?("profile_image_path") && !record["profile_image_path"].nil?
       email(record["email"], "email", path) if record.key?("email") && !record["email"].nil?
       %w[professional_profile_url pubmed_url].each { |key| url(record[key], key, path) if record.key?(key) && !record[key].nil? }
     end
@@ -164,7 +165,7 @@ module ErasSite
       nullable_string(record["region"], "region", path) if record.key?("region")
       controlled(record["organization_type"], "organization_type", Schema::ORGANIZATION_TYPES, path)
       url(record["website"], "website", path, schemes: %w[https]) if record.key?("website") && !record["website"].nil?
-      repository_path(record["logo_path"], "logo_path", path, prefix: "assets/images/institutions/", extensions: %w[.svg .png .webp]) if record.key?("logo_path") && !record["logo_path"].nil?
+      image_path(record["logo_path"], "logo_path", path, prefix: "assets/images/institutions/", extensions: %w[.svg .png .webp]) if record.key?("logo_path") && !record["logo_path"].nil?
 
       longitude = record["longitude"]
       latitude = record["latitude"]
@@ -564,6 +565,25 @@ module ErasSite
       absolute = File.expand_path(value, source)
       add(path, "#{field} escapes the repository source") unless absolute.start_with?(source + File::SEPARATOR)
       add(path, "#{field} does not resolve to a regular non-symlink file") unless File.file?(absolute) && !File.symlink?(absolute)
+    end
+
+    def image_path(value, field, path, prefix:, extensions:)
+      repository_path(value, field, path, prefix: prefix, extensions: extensions)
+      return unless value.is_a?(String) && !value.strip.empty?
+
+      absolute = File.expand_path(value, source)
+      return unless absolute.start_with?(source + File::SEPARATOR)
+      return unless File.file?(absolute) && !File.symlink?(absolute)
+
+      expected = ImageInspector.expected_format(value)
+      info = ImageInspector.inspect(absolute)
+      if info.format == :unknown
+        add(path, "#{field} is not a recognized image file")
+      elsif expected && info.format != expected
+        add(path, "#{field} extension declares #{expected} but file bytes are #{info.format}")
+      elsif info.bitmap? && (!info.width || !info.height)
+        add(path, "#{field} has malformed or unsupported #{info.format} image headers")
+      end
     end
 
     def nonblank_string?(value)

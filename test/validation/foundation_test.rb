@@ -109,11 +109,22 @@ class FoundationTest < Minitest::Test
     assert_validation_error(/duplicate \(session_id, contributor_id, role\)/) { validate! }
   end
 
-  def test_only_exact_gitkeep_is_ignored_in_canonical_directories
+  def test_exact_gitkeep_is_allowed_as_the_only_canonical_directory_entry
+    build_complete_repository
+    FileUtils.rm(File.join(@tmpdir, "_data/publications/paper1.yml"))
+    write("_data/publications/.gitkeep", "")
+    validate!
+  end
+
+  def test_gitkeep_is_rejected_alongside_canonical_records
     build_complete_repository
     write("_data/protocols/.gitkeep", "")
-    validate!
 
+    assert_validation_error(/\.gitkeep is allowed only as the sole regular non-symlink entry/) { validate! }
+  end
+
+  def test_every_other_canonical_directory_sentinel_is_rejected
+    build_complete_repository
     write("_data/protocols/README.md", "not allowed\n")
     assert_validation_error(/unsupported canonical-directory entry/) { validate! }
   end

@@ -18,6 +18,15 @@ prohibited_public_patterns = {
   "prototype illustrative notice" => /illustrative placeholders/i
 }.freeze
 
+prohibited_public_text_patterns = {
+  "internal approval state" => /\bNOT APPROVED\b/,
+  "internal approval key" => /(?:[\"']approved[\"']|\bapproved)\s*[:=]/i,
+  "internal reviewer identifier" => /\breviewer_id\b/i,
+  "internal review date" => /\breview_date\b/i,
+  "prototype banner" => /Design prototype/i,
+  "prototype illustrative notice" => /illustrative placeholders/i
+}.freeze
+
 def local_target(destination, source_file, raw_url)
   return nil if raw_url.nil? || raw_url.empty?
   return nil if raw_url.start_with?("#", "mailto:", "tel:", "data:", "javascript:")
@@ -68,18 +77,55 @@ html_files.each do |file|
   end
 end
 
+public_text_extensions = %w[.css .html .js .json .svg .txt .webmanifest .xml].freeze
+destination.glob("**/*").sort.each do |file|
+  next unless file.file? && public_text_extensions.include?(file.extname.downcase)
+
+  body = file.binread.force_encoding(Encoding::UTF_8)
+  relative = file.relative_path_from(destination)
+  unless body.valid_encoding?
+    failures << "#{relative}: invalid UTF-8 public text asset"
+    next
+  end
+  prohibited_public_text_patterns.each do |label, pattern|
+    failures << "#{relative}: contains #{label}" if body.match?(pattern)
+  end
+end
+
 %w[
   assets/generated/search-index-en.json
   assets/generated/contributor-institutions-map.svg
   favicon.svg
   manifest.webmanifest
+  sitemap.xml
 ].each do |relative|
   failures << "missing generated/public asset #{relative}" unless destination.join(relative).file?
 end
 
-private_roots = %w[docs outputs tmp test _r].freeze
+sitemap_path = destination.join("sitemap.xml")
+if sitemap_path.file?
+  sitemap = sitemap_path.binread.force_encoding(Encoding::UTF_8)
+  %w[/403.html /404.html /500.html].each do |error_route|
+    failures << "sitemap exposes error route #{error_route}" if sitemap.include?(error_route)
+  end
+end
+
+private_roots = %w[.github _data _r _references docs lib outputs scripts test tmp].freeze
 private_roots.each do |root|
   failures << "private source tree was published: #{root}/" if destination.join(root).exist?
+end
+
+
+%w[
+  Gemfile
+  Gemfile.lock
+  LICENSE
+  Rakefile
+  README.md
+  THIRD_PARTY_NOTICES.md
+  renv.lock
+].each do |relative|
+  failures << "private repository file was published: #{relative}" if destination.join(relative).exist?
 end
 
 unless failures.empty?

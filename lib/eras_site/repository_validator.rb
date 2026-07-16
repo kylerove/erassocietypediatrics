@@ -2,6 +2,8 @@
 
 require "date"
 require "set"
+require_relative "bibliography_validator"
+require_relative "citation_validator"
 require_relative "entity_validator"
 require_relative "front_matter_validator"
 require_relative "reverse_index"
@@ -43,6 +45,7 @@ module ErasSite
               else
                 []
               end
+      CitationValidator.new(bibliography: bibliography, collector: collector).validate(pages)
       validate_entity_pages(pages, records)
 
       ui_translations = if @validate_ui_translations
@@ -138,11 +141,18 @@ module ErasSite
         end
 
         if File.directory?(directory)
-          Dir.children(directory).sort.each do |filename|
-            # Git cannot retain an empty directory. The one exact sentinel is
-            # ignored so a clean clone can preserve canonical directory shape;
-            # every other non-entity entry remains an error.
-            next if filename == ".gitkeep" && File.file?(File.join(directory, filename)) && !File.symlink?(File.join(directory, filename))
+          children = Dir.children(directory).sort
+          if children.include?(".gitkeep")
+            sentinel = File.join(directory, ".gitkeep")
+            unless children == [".gitkeep"] && File.file?(sentinel) && !File.symlink?(sentinel)
+              collector.add(relative_path(sentinel), ".gitkeep is allowed only as the sole regular non-symlink entry in an empty canonical directory")
+            end
+          end
+
+          children.each do |filename|
+            # Git cannot retain an empty directory. The exact sentinel is
+            # handled above and never treated as an entity record.
+            next if filename == ".gitkeep"
 
             path = File.join(directory, filename)
             relative = relative_path(path)
@@ -184,29 +194,7 @@ module ErasSite
     end
 
     def validate_bibliography
-      path = File.join(source, "_references", "references.bib")
-      unless File.file?(path) && !File.symlink?(path)
-        collector.add("_references/references.bib", "canonical bibliography is missing")
-        return {}
-      end
-      bytes = File.binread(path)
-      text = RawYaml.validate_encoding_and_lines(bytes, "_references/references.bib", collector)
-      return {} unless text
-
-      entries = {}
-      text.scan(/^\s*@([A-Za-z]+)\s*[\{(]\s*([^,\s]+)\s*,/) do |entry_type, citekey|
-        next if %w[comment preamble string].include?(entry_type.downcase)
-        unless citekey.match?(/\A[A-Za-z0-9][A-Za-z0-9_.:+\/-]*\z/)
-          collector.add("_references/references.bib", "malformed BibTeX citekey `#{citekey}`")
-          next
-        end
-        if entries.key?(citekey)
-          collector.add("_references/references.bib", "duplicate BibTeX citekey `#{citekey}`")
-        else
-          entries[citekey] = true
-        end
-      end
-      entries
+      BibliographyValidator.new(source: source, collector: collector).validate
     end
 
     def validate_global_uniqueness(records)
@@ -275,6 +263,7 @@ module ErasSite
       end
       each_record(records, "publications") do |loaded|
         validate_citekeys(loaded, "publication_id", loaded.data["publication_id"], bibliography)
+        validate_publication_bibliography_metadata(loaded, bibliography[loaded.id])
       end
       each_record(records, "contributors") do |loaded|
         validate_fk(loaded, "institution_id", loaded.data["institution_id"], "institutions", records)
@@ -319,6 +308,59 @@ module ErasSite
       end
     end
 
+    def validate_publication_bibliography_metadata(loaded, entry)
+      return unless entry
+
+      {
+        "title" => [:text, true],
+        "year" => [:integer, true],
+        "journal" => [:text, true],
+        "doi" => [:doi, false],
+        "pmid" => [:text, false]
+      }.each do |field, (type, required)|
+        next if !required && loaded.data[field].nil?
+
+        yaml_value = normalize_publication_metadata(loaded.data[field], type)
+        bibtex_value = normalize_publication_metadata(bibtex_value(entry, field), type)
+        next if yaml_value == bibtex_value
+
+        collector.add(
+          loaded.path,
+          "publication #{field} #{loaded.data[field].inspect} must match BibTeX #{field} #{bibtex_value(entry, field).inspect}"
+        )
+      end
+    end
+
+    def bibtex_value(entry, field)
+      value = entry[field.to_sym]
+      return nil if value.nil?
+
+      copy = value.dup
+      strings = entry.bibliography ? entry.bibliography.strings.values : []
+      copy.replace(*strings).join.convert(:latex).to_s
+    rescue StandardError
+      value.to_s
+    end
+
+    def normalize_publication_metadata(value, type)
+      return nil if value.nil? || (value.respond_to?(:empty?) && value.empty?)
+
+      case type
+      when :integer
+        Integer(value.to_s, 10)
+      when :doi
+        normalize_bibtex_text(value).downcase
+      else
+        normalize_bibtex_text(value)
+      end
+    rescue ArgumentError
+      value.to_s
+    end
+
+    def normalize_bibtex_text(value)
+      value.to_s.tr("~", " ").gsub(/\s+/, " ").strip
+    end
+
     def validate_current_leader_images(records)
       each_record(records, "leader_history") do |loaded|
         next unless approved_record?(loaded)
@@ -327,8 +369,24 @@ module ErasSite
         next unless starts && starts <= build_date && (!ending || ending >= build_date)
         contributor = records.fetch("contributors")[loaded.data["leader_id"].to_s]
         next unless contributor && approved_record?(contributor)
-        unless contributor.data["profile_image_path"].is_a?(String) && !contributor.data["profile_image_path"].strip.empty?
+        image_path = contributor.data["profile_image_path"]
+        unless image_path.is_a?(String) && !image_path.strip.empty?
           collector.add(contributor.path, "approved current leader requires profile_image_path")
+          next
+        end
+
+        absolute = File.expand_path(image_path, source)
+        next unless absolute.start_with?(source + File::SEPARATOR)
+        next unless File.file?(absolute) && !File.symlink?(absolute)
+
+        info = ImageInspector.inspect(absolute)
+        next unless info.bitmap? && info.width && info.height
+
+        unless info.width * 3 == info.height * 4
+          collector.add(contributor.path, "approved current-leader portrait must have an exact 4:3 aspect ratio")
+        end
+        if info.width < 960 || info.height < 720
+          collector.add(contributor.path, "approved current-leader portrait must be at least 960x720 pixels")
         end
       end
     end
@@ -350,7 +408,11 @@ module ErasSite
             next
           end
           localized = loaded.data.dig("translations", page.locale, "title")
-          if localized.is_a?(String) && page.data["title"] != localized
+          unless localized.is_a?(String) && !localized.strip.empty?
+            collector.add(page.relative_path, "meeting page requires a complete canonical `#{page.locale}` translation")
+            next
+          end
+          if page.data["title"] != localized
             collector.add(page.relative_path, "meeting page title conflicts with its canonical localized meeting title")
           end
         end
@@ -359,14 +421,31 @@ module ErasSite
 
     def validate_protocol_page_title(page, protocol, records)
       name = protocol.data.dig("translations", page.locale, "protocol_name")
-      return unless name.is_a?(String)
-      institution_names = Array(protocol.data["institution_id"]).filter_map do |id|
-        records.fetch("institutions").fetch(id.to_s, nil)&.data&.fetch("name", nil)
+      unless name.is_a?(String) && !name.strip.empty?
+        collector.add(page.relative_path, "protocol page requires a complete canonical `#{page.locale}` translation")
+        return
       end
+
+      institutions = Array(protocol.data["institution_id"]).filter_map do |id|
+        records.fetch("institutions").fetch(id.to_s, nil)
+      end
+      institution_names = institutions.filter_map { |institution| institution.data["name"] }
       expected = "#{name} ERAS Protocol"
       expected += " (#{institution_names.join('; ')})" unless institution_names.empty?
       if page.data["title"] != expected
         collector.add(page.relative_path, "protocol page title must be `#{expected}`")
+      end
+
+      concise_names = institutions.filter_map do |institution|
+        short_name = institution.data.dig("translations", page.locale, "short_name")
+        short_name = nil unless short_name.is_a?(String) && !short_name.strip.empty?
+        short_name || institution.data["name"]
+      end
+      expected_breadcrumb = "#{name} ERAS Protocol"
+      expected_breadcrumb += " (#{concise_names.join('; ')})" unless concise_names.empty?
+      final_breadcrumb = Array(page.data["breadcrumbs"]).last
+      if !final_breadcrumb.is_a?(Hash) || final_breadcrumb["title"] != expected_breadcrumb
+        collector.add(page.relative_path, "protocol final breadcrumb title must be `#{expected_breadcrumb}`")
       end
     end
 

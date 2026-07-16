@@ -4,7 +4,15 @@ require "find"
 require_relative "raw_yaml"
 
 module ErasSite
-  PageRecord = Struct.new(:path, :relative_path, :family_stem, :locale, :data, keyword_init: true)
+  PageRecord = Struct.new(
+    :path,
+    :relative_path,
+    :family_stem,
+    :locale,
+    :data,
+    :citation_keys,
+    keyword_init: true
+  )
 
   class FrontMatterValidator
     COMMON_KEYS = %w[layout title description permalink lang translation_key breadcrumbs toc].freeze
@@ -90,7 +98,8 @@ module ErasSite
         relative_path: relative,
         family_stem: family_stem,
         locale: locale,
-        data: data
+        data: data,
+        citation_keys: [].freeze
       )
     end
 
