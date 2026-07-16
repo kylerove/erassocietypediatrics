@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" role="img" aria-labelledby="title desc">
+  <title id="title">ERAS Society Pediatrics stacked logo</title>
+  <desc id="desc">The Open Care mark above the ERAS Society Pediatrics wordmark.</desc>
+  <g transform="translate(118 12)">
+    <circle cx="32" cy="18" r="7" fill="#FF4F5E"/>
+    <path d="M11 22C11 39 20 50 32 55" fill="none" stroke="#00A99D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M53 22C53 39 44 50 32 55" fill="none" stroke="#155EEF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="150" y="111" fill="#0B2F5B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">ERAS Society</text>
+  <text x="150" y="143" fill="#155EEF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3.4" text-anchor="middle">PEDIATRICS</text>
+</svg>

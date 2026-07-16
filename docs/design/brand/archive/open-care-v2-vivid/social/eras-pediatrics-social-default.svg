@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ERAS Society Pediatrics default social preview</title>
+  <desc id="desc">A branded default preview for ERAS Society Pediatrics.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061F3F"/>
+      <stop offset="1" stop-color="#155EEF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1070" cy="85" r="240" fill="#00A99D" opacity=".16"/>
+  <circle cx="1130" cy="560" r="170" fill="#FF4F5E" opacity=".16"/>
+  <g transform="translate(90 82) scale(1.5)">
+    <circle cx="32" cy="18" r="7" fill="#FF4F5E"/>
+    <path d="M11 22C11 39 20 50 32 55C44 50 53 39 53 22" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="205" y="127" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700">ERAS Society</text>
+  <text x="207" y="170" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="5">PEDIATRICS</text>
+  <path d="M90 235H1110" stroke="#FFFFFF" stroke-opacity=".22"/>
+  <text x="90" y="335" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="750">Better recovery, designed for children.</text>
+  <text x="90" y="400" fill="#DCEBFF" font-family="Inter, Arial, sans-serif" font-size="25">Protocols, guidelines, meetings, and the community advancing</text>
+  <text x="90" y="437" fill="#DCEBFF" font-family="Inter, Arial, sans-serif" font-size="25">pediatric enhanced recovery.</text>
+  <text x="90" y="545" fill="#FFFFFF" fill-opacity=".74" font-family="Inter, Arial, sans-serif" font-size="22">erassocietypediatrics.org</text>
+  <circle cx="1110" cy="545" r="8" fill="#FF4F5E"/>
+  <circle cx="1080" cy="545" r="8" fill="#00A99D"/>
+</svg>

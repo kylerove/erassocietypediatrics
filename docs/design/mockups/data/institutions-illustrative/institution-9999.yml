@@ -1,0 +1,10 @@
+institution_id: 9999
+name: "Unapproved Illustrative Institution"
+city: "Nowhere"
+region: null
+country: "Exampleland"
+latitude: null
+longitude: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

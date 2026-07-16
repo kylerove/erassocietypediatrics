@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Pathway Sprout concept</title>
+  <desc id="desc">A coral child grows from two rounded care leaves, with the vivid teal leaf rising toward the upper right.</desc>
+  <circle cx="28.5" cy="17" r="6.5" fill="#FF4F5E"/>
+  <path d="M31 57C21 53.5 13.5 44 11.5 30.5C10.7 25.2 15.5 21.6 20 24.5C27.5 31.8 30.5 43.1 31 57Z" fill="#155EEF"/>
+  <path d="M31 57C42.8 53.8 52 43.1 56 28.5C57.3 23.7 52.4 20.4 48.2 23.4C38.3 30.7 33.1 42.8 31 57Z" fill="#00A99D"/>
+</svg>

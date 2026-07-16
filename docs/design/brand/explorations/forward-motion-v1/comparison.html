@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERAS Society Pediatrics — forward-motion logo explorations</title>
+  <style>
+    :root {
+      --ink: #0B2F5B;
+      --muted: #607186;
+      --line: #DDE7EE;
+      --soft: #F3F8FA;
+      --teal: #00A99D;
+      --cobalt: #155EEF;
+      --coral: #FF4F5E;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: #EAF1F5;
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+    }
+
+    .board {
+      margin: 0 auto;
+      max-width: 1600px;
+      min-height: 100vh;
+      padding: 46px 48px 56px;
+    }
+
+    .intro {
+      align-items: end;
+      display: flex;
+      gap: 40px;
+      justify-content: space-between;
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 38px;
+      letter-spacing: -.035em;
+      line-height: 1.05;
+      margin: 9px 0 12px;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0;
+      max-width: 760px;
+    }
+
+    .palette {
+      align-items: center;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      display: flex;
+      gap: 8px;
+      padding: 12px 14px;
+      white-space: nowrap;
+    }
+
+    .palette span {
+      border: 3px solid #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 0 1px var(--line);
+      height: 24px;
+      width: 24px;
+    }
+
+    .palette small {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      margin-right: 4px;
+      text-transform: uppercase;
+    }
+
+    .concept-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .concept-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      box-shadow: 0 10px 28px rgba(11, 47, 91, .06);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .concept-card.baseline { border-top: 5px solid #155EEF; }
+    .concept-card:not(.baseline) { border-top: 5px solid var(--line); }
+
+    .concept-header { min-height: 112px; padding: 20px 20px 12px; }
+
+    .label {
+      background: var(--soft);
+      border-radius: 4px;
+      color: var(--muted);
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: .1em;
+      padding: 6px 8px;
+      text-transform: uppercase;
+    }
+
+    .baseline .label { background: #E9F0FF; color: #155EEF; }
+
+    h2 {
+      font-size: 19px;
+      letter-spacing: -.02em;
+      margin: 13px 0 5px;
+    }
+
+    .concept-header p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .large-preview {
+      align-items: center;
+      background: linear-gradient(145deg, #F8FBFC, #EDF6F7);
+      display: flex;
+      height: 230px;
+      justify-content: center;
+      margin: 0 12px;
+    }
+
+    .large-preview img { height: 158px; width: 158px; }
+
+    .size-test {
+      align-items: end;
+      border-top: 1px solid var(--line);
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 12px;
+      min-height: 93px;
+      padding: 17px 12px 13px;
+    }
+
+    .sample {
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      justify-content: flex-end;
+    }
+
+    .sample span {
+      color: var(--muted);
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .size-48 { height: 48px; width: 48px; }
+    .size-32 { height: 32px; width: 32px; }
+    .size-16 { height: 16px; width: 16px; }
+
+    .concept-footer {
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.5;
+      min-height: 82px;
+      padding: 15px 19px 19px;
+    }
+
+    .concept-footer strong { color: var(--ink); }
+
+    .copyright-note {
+      background: var(--ink);
+      border-radius: 10px;
+      color: rgba(255,255,255,.76);
+      font-size: 11px;
+      line-height: 1.55;
+      margin-top: 22px;
+      padding: 15px 19px;
+    }
+
+    .copyright-note strong { color: #fff; }
+  </style>
+</head>
+<body>
+  <main class="board">
+    <div class="intro">
+      <div>
+        <span class="eyebrow">Independent vector concepts · round 1</span>
+        <h1>Forward motion, held in care.</h1>
+        <p>Open Care was retained and refreshed with the new palette. The four unselected directions remain here as the design-decision record.</p>
+      </div>
+      <div class="palette" aria-label="Exploration palette">
+        <small>New palette</small>
+        <span style="background:#00A99D" title="Vivid teal"></span>
+        <span style="background:#155EEF" title="Cobalt"></span>
+        <span style="background:#FF4F5E" title="Bright coral"></span>
+      </div>
+    </div>
+
+    <section class="concept-grid" aria-label="Logo concept comparison">
+      <article class="concept-card baseline">
+        <div class="concept-header"><span class="label">Selected · refreshed</span><h2>Open Care</h2><p>Friendly, balanced, and already optimized as a family.</p></div>
+        <div class="large-preview"><img src="../../eras-pediatrics-mark.svg" alt="Current Open Care logo"></div>
+        <div class="size-test"><div class="sample"><img class="size-48" src="../../eras-pediatrics-mark.svg" alt=""><span>48px</span></div><div class="sample"><img class="size-32" src="../../eras-pediatrics-mark.svg" alt=""><span>32px</span></div><div class="sample"><img class="size-16" src="../../eras-pediatrics-mark-small.svg" alt=""><span>16px</span></div></div>
+        <div class="concept-footer"><strong>Decision:</strong> retain the strongest care/child reading and apply the vivid palette.</div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-header"><span class="label">A · Explored</span><h2>Forward Embrace</h2><p>Preserves the care cradle while lifting one path forward.</p></div>
+        <div class="large-preview"><img src="01-forward-embrace.svg" alt="Forward Embrace logo concept"></div>
+        <div class="size-test"><div class="sample"><img class="size-48" src="01-forward-embrace.svg" alt=""><span>48px</span></div><div class="sample"><img class="size-32" src="01-forward-embrace.svg" alt=""><span>32px</span></div><div class="sample"><img class="size-16" src="01-forward-embrace.svg" alt=""><span>16px</span></div></div>
+        <div class="concept-footer"><strong>Best continuity:</strong> child + care remain immediate; asymmetry adds momentum.</div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-header"><span class="label">B · Organic</span><h2>Pathway Sprout</h2><p>Uses growth and rising leaves instead of an arrow.</p></div>
+        <div class="large-preview"><img src="02-pathway-sprout.svg" alt="Pathway Sprout logo concept"></div>
+        <div class="size-test"><div class="sample"><img class="size-48" src="02-pathway-sprout.svg" alt=""><span>48px</span></div><div class="sample"><img class="size-32" src="02-pathway-sprout.svg" alt=""><span>32px</span></div><div class="sample"><img class="size-16" src="02-pathway-sprout.svg" alt=""><span>16px</span></div></div>
+        <div class="concept-footer"><strong>Most pediatric:</strong> friendly solid shapes suggest care, growth, and recovery.</div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-header"><span class="label">C · Progress</span><h2>Rising Path</h2><p>Turns improvement into a sequence of rounded steps.</p></div>
+        <div class="large-preview"><img src="03-rising-path.svg" alt="Rising Path logo concept"></div>
+        <div class="size-test"><div class="sample"><img class="size-48" src="03-rising-path.svg" alt=""><span>48px</span></div><div class="sample"><img class="size-32" src="03-rising-path.svg" alt=""><span>32px</span></div><div class="sample"><img class="size-16" src="03-rising-path.svg" alt=""><span>16px</span></div></div>
+        <div class="concept-footer"><strong>Most explicit progress:</strong> measurable forward movement, least like the current mark.</div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-header"><span class="label">D · Institutional</span><h2>Open Orbit</h2><p>An open care system with a lifted forward terminal.</p></div>
+        <div class="large-preview"><img src="04-open-orbit.svg" alt="Open Orbit logo concept"></div>
+        <div class="size-test"><div class="sample"><img class="size-48" src="04-open-orbit.svg" alt=""><span>48px</span></div><div class="sample"><img class="size-32" src="04-open-orbit.svg" alt=""><span>32px</span></div><div class="sample"><img class="size-16" src="04-open-orbit.svg" alt=""><span>16px</span></div></div>
+        <div class="concept-footer"><strong>Strongest favicon shape:</strong> compact, global, and naturally adaptable to monochrome.</div>
+      </article>
+    </section>
+
+    <div class="copyright-note"><strong>Design boundary:</strong> These are original concepts based on the abstract ideas of progress, coordinated care, and pediatric growth. The copyrighted reference artwork is not embedded, traced, or reproduced; the concepts avoid nested right-facing chevrons, black separator channels, and its yellow–lime–teal arrangement.</div>
+  </main>
+</body>
+</html>

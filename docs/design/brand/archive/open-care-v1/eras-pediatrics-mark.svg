@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">ERAS Society Pediatrics Open Care mark</title>
+  <desc id="desc">A coral child held within two rounded care-path arcs in teal and navy.</desc>
+  <circle cx="32" cy="18" r="7" fill="#F26B5B"/>
+  <path d="M11 22C11 39 20 50 32 55" fill="none" stroke="#169C96" stroke-width="8" stroke-linecap="round"/>
+  <path d="M53 22C53 39 44 50 32 55" fill="none" stroke="#123B70" stroke-width="8" stroke-linecap="round"/>
+</svg>

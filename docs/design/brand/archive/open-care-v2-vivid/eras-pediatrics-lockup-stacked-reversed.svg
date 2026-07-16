@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" role="img" aria-labelledby="title desc">
+  <title id="title">ERAS Society Pediatrics reversed stacked logo</title>
+  <desc id="desc">The reversed Open Care mark above the wordmark for dark backgrounds.</desc>
+  <g transform="translate(118 12)">
+    <circle cx="32" cy="18" r="7" fill="#FF4F5E"/>
+    <path d="M11 22C11 39 20 50 32 55C44 50 53 39 53 22" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="150" y="111" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">ERAS Society</text>
+  <text x="150" y="143" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3.4" text-anchor="middle">PEDIATRICS</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Forward Embrace concept</title>
+  <desc id="desc">A coral child held by a vivid teal care arc and an asymmetric cobalt path that rises toward the upper right.</desc>
+  <circle cx="27.5" cy="17.5" r="6.5" fill="#FF4F5E"/>
+  <path d="M10 24C11.5 41.5 19.5 53.5 31.5 58" fill="none" stroke="#00A99D" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M31.5 58C44 54.5 51 43 54 25.5C54.7 21.2 54.8 17.6 54 14" fill="none" stroke="#155EEF" stroke-width="8.5" stroke-linecap="round"/>
+</svg>

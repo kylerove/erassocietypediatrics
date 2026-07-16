@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ERAS Society Pediatrics">
+  <rect width="512" height="512" fill="#0B2F5B"/>
+  <g transform="translate(115.2 115.2) scale(4.4)">
+    <circle cx="32" cy="18" r="7" fill="#FF4F5E"/>
+    <path d="M11 22C11 39 20 50 32 55C44 50 53 39 53 22" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

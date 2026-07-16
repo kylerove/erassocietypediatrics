@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Open Care palette comparison</title>
+  <desc id="desc">The original Open Care geometry shown with its original palette and the selected vivid palette.</desc>
+  <rect width="1200" height="700" fill="#F3F8FA"/>
+  <text x="50" y="57" fill="#0B2F5B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="750">Open Care · palette refresh</text>
+  <text x="50" y="84" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="15">Identical geometry, brighter color system</text>
+
+  <g transform="translate(40 115)">
+    <rect width="540" height="525" rx="18" fill="#FFFFFF" stroke="#DCE5EB"/>
+    <text x="34" y="48" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2">ORIGINAL PALETTE</text>
+    <g transform="translate(174 78) scale(3)">
+      <circle cx="32" cy="18" r="7" fill="#F26B5B"/>
+      <path d="M11 22C11 39 20 50 32 55" fill="none" stroke="#169C96" stroke-width="8" stroke-linecap="round"/>
+      <path d="M53 22C53 39 44 50 32 55" fill="none" stroke="#123B70" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <text x="270" y="308" fill="#123B70" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">Open Care</text>
+    <g transform="translate(58 345)">
+      <circle cx="13" cy="13" r="13" fill="#169C96"/><text x="36" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#169C96</text>
+      <circle cx="169" cy="13" r="13" fill="#123B70"/><text x="192" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#123B70</text>
+      <circle cx="327" cy="13" r="13" fill="#F26B5B"/><text x="350" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#F26B5B</text>
+    </g>
+    <path d="M34 410H506" stroke="#DCE5EB"/>
+    <text x="34" y="452" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">COMPACT MARK</text>
+    <g transform="translate(170 430) scale(2)">
+      <circle cx="8" cy="3.7" r="1.8" fill="#123B70"/>
+      <path d="M3 5.2v1.4c0 4.1 2 6.7 5 7.6 3-.9 5-3.5 5-7.6V5.2" fill="none" stroke="#123B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(248 438)">
+      <circle cx="8" cy="3.7" r="1.8" fill="#123B70"/>
+      <path d="M3 5.2v1.4c0 4.1 2 6.7 5 7.6 3-.9 5-3.5 5-7.6V5.2" fill="none" stroke="#123B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="206" y="506" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">32 px</text>
+    <text x="256" y="506" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">16 px</text>
+  </g>
+
+  <g transform="translate(620 115)">
+    <rect width="540" height="525" rx="18" fill="#FFFFFF" stroke="#155EEF" stroke-width="3"/>
+    <text x="34" y="48" fill="#155EEF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2">SELECTED VIVID PALETTE</text>
+    <g transform="translate(174 78) scale(3)">
+      <circle cx="32" cy="18" r="7" fill="#FF4F5E"/>
+      <path d="M11 22C11 39 20 50 32 55" fill="none" stroke="#00A99D" stroke-width="8" stroke-linecap="round"/>
+      <path d="M53 22C53 39 44 50 32 55" fill="none" stroke="#155EEF" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <text x="270" y="308" fill="#0B2F5B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">Open Care</text>
+    <g transform="translate(58 345)">
+      <circle cx="13" cy="13" r="13" fill="#00A99D"/><text x="36" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#00A99D</text>
+      <circle cx="169" cy="13" r="13" fill="#155EEF"/><text x="192" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#155EEF</text>
+      <circle cx="327" cy="13" r="13" fill="#FF4F5E"/><text x="350" y="18" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="13">#FF4F5E</text>
+    </g>
+    <path d="M34 410H506" stroke="#DCE5EB"/>
+    <text x="34" y="452" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">COMPACT MARK</text>
+    <g transform="translate(170 430) scale(2)">
+      <circle cx="8" cy="3.7" r="1.8" fill="#155EEF"/>
+      <path d="M3 5.2v1.4c0 4.1 2 6.7 5 7.6 3-.9 5-3.5 5-7.6V5.2" fill="none" stroke="#155EEF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(248 438)">
+      <circle cx="8" cy="3.7" r="1.8" fill="#155EEF"/>
+      <path d="M3 5.2v1.4c0 4.1 2 6.7 5 7.6 3-.9 5-3.5 5-7.6V5.2" fill="none" stroke="#155EEF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="206" y="506" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">32 px</text>
+    <text x="256" y="506" fill="#627285" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">16 px</text>
+  </g>
+</svg>

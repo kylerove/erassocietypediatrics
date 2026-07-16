@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" style="max-width:100%;height:auto" focusable="false">
+  <title>Contributor institution locations</title>
+  <desc>A simplified world map with markers for institutions represented by approved contributors.</desc>
+  <defs>
+    <clipPath id="map-frame"><rect x="36" y="30" width="1128" height="540" rx="24" /></clipPath>
+  </defs>
+  <rect class="map-ocean" x="36" y="30" width="1128" height="540" rx="24" fill="#F3F8FA" />
+  <g clip-path="url(#map-frame)">
+  <g class="map-grid" stroke="#D5E3EB" stroke-width="1" opacity="0.8">
+    <line x1="130.00" y1="570.00" x2="130.00" y2="30.00" />
+    <line x1="224.00" y1="570.00" x2="224.00" y2="30.00" />
+    <line x1="318.00" y1="570.00" x2="318.00" y2="30.00" />
+    <line x1="412.00" y1="570.00" x2="412.00" y2="30.00" />
+    <line x1="506.00" y1="570.00" x2="506.00" y2="30.00" />
+    <line x1="600.00" y1="570.00" x2="600.00" y2="30.00" />
+    <line x1="694.00" y1="570.00" x2="694.00" y2="30.00" />
+    <line x1="788.00" y1="570.00" x2="788.00" y2="30.00" />
+    <line x1="882.00" y1="570.00" x2="882.00" y2="30.00" />
+    <line x1="976.00" y1="570.00" x2="976.00" y2="30.00" />
+    <line x1="1070.00" y1="570.00" x2="1070.00" y2="30.00" />
+    <line x1="36.00" y1="458.28" x2="1164.00" y2="458.28" />
+    <line x1="36.00" y1="346.55" x2="1164.00" y2="346.55" />
+    <line x1="36.00" y1="234.83" x2="1164.00" y2="234.83" />
+    <line x1="36.00" y1="123.10" x2="1164.00" y2="123.10" />
+  </g>
+  <g class="map-land" fill="#DDE7EE" stroke="#9CB3C2" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M73.60,82.14 L130.00,78.41 L177.00,93.31 L211.47,130.55 L211.47,164.07 L233.40,227.38 L271.00,253.45 L296.07,275.79 L324.27,275.79 L339.93,253.45 L349.33,231.10 L371.27,197.59 L412.00,171.52 L433.93,145.45 L399.47,119.38 L343.07,85.86 L271.00,56.07 L177.00,63.52 L73.60,82.14 Z" />
+    <path d="M371.27,126.83 L437.07,123.10 L521.67,85.86 L537.33,41.17 L468.40,33.72 L405.73,56.07 L371.27,126.83 Z" />
+    <path d="M296.07,275.79 L324.27,275.79 L339.93,309.31 L355.60,316.76 L358.73,331.66 L343.07,316.76 L327.40,301.86 L311.73,290.69 L296.07,275.79 Z" />
+    <path d="M346.20,301.86 L374.40,301.86 L412.00,316.76 L443.33,339.10 L490.33,368.90 L477.80,413.59 L446.47,454.55 L427.67,488.07 L399.47,551.38 L374.40,536.48 L365.00,484.34 L346.20,409.86 L346.20,301.86 Z" />
+    <path d="M568.67,212.48 L568.67,182.69 L584.33,134.28 L625.07,85.86 L687.73,82.14 L734.73,100.76 L788.00,74.69 L888.27,63.52 L991.67,85.86 L1113.87,123.10 L1157.73,152.90 L1101.33,182.69 L1054.33,197.59 L1013.60,223.66 L982.27,272.07 L938.40,316.76 L907.07,324.21 L860.07,272.07 L819.33,253.45 L781.73,242.28 L741.00,205.03 L709.67,190.14 L687.73,212.48 L656.40,197.59 L625.07,190.14 L596.87,212.48 L568.67,212.48 Z" />
+    <path d="M803.67,253.45 L841.27,316.76 L866.33,320.48 L888.27,264.62 L925.87,309.31 L960.33,331.66 L932.13,368.90 L907.07,342.83 L882.00,320.48 L850.67,316.76 L828.73,279.52 L803.67,253.45 Z" />
+    <path d="M546.73,212.48 L615.67,208.76 L678.33,227.38 L709.67,257.17 L759.80,301.86 L734.73,391.24 L700.27,473.17 L656.40,476.90 L631.33,435.93 L606.27,365.17 L568.67,327.93 L546.73,272.07 L546.73,212.48 Z" />
+    <path d="M750.40,394.97 L759.80,413.59 L753.53,443.38 L737.87,435.93 L741.00,406.14 L750.40,394.97 Z" />
+    <path d="M1007.33,231.10 L1026.13,219.93 L1044.93,178.97 L1057.47,182.69 L1041.80,216.21 L1023.00,227.38 L1007.33,231.10 Z" />
+    <path d="M954.07,387.52 L1013.60,383.79 L1079.40,435.93 L1073.13,491.79 L1023.00,510.41 L963.47,473.17 L954.07,387.52 Z" />
+    <path d="M1120.13,473.17 L1157.73,488.07 L1145.20,521.59 L1126.40,510.41 L1120.13,473.17 Z" />
+  </g>
+  <g class="institution-markers">
+    <g class="institution-marker" data-institution-id="9001">
+      <title>Illustrative Rocky Mountain Children&apos;s Center</title>
+      <circle class="institution-halo" cx="271.03" cy="198.56" r="13" />
+      <circle class="institution-dot" cx="271.03" cy="198.56" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9002">
+      <title>Illustrative Great Lakes Pediatric Center</title>
+      <circle class="institution-halo" cx="325.43" cy="190.59" r="13" />
+      <circle class="institution-dot" cx="325.43" cy="190.59" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9003">
+      <title>Illustrative Pacific Children&apos;s Institute</title>
+      <circle class="institution-halo" cx="214.22" cy="163.02" r="13" />
+      <circle class="institution-dot" cx="214.22" cy="163.02" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9004">
+      <title>Illustrative Nordic Pediatric Center</title>
+      <circle class="institution-halo" cx="656.61" cy="125.60" r="13" />
+      <circle class="institution-dot" cx="656.61" cy="125.60" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9005">
+      <title>Illustrative Iberian Children&apos;s Center</title>
+      <circle class="institution-halo" cx="588.39" cy="196.03" r="13" />
+      <circle class="institution-dot" cx="588.39" cy="196.03" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9006">
+      <title>Illustrative East Africa Pediatric Institute</title>
+      <circle class="institution-halo" cx="715.38" cy="351.36" r="13" />
+      <circle class="institution-dot" cx="715.38" cy="351.36" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9007">
+      <title>Illustrative Southern Africa Children&apos;s Center</title>
+      <circle class="institution-halo" cx="657.73" cy="472.89" r="13" />
+      <circle class="institution-dot" cx="657.73" cy="472.89" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9008">
+      <title>Illustrative Southeast Asia Pediatric Center</title>
+      <circle class="institution-halo" cx="925.30" cy="341.52" r="13" />
+      <circle class="institution-dot" cx="925.30" cy="341.52" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9009">
+      <title>Illustrative Oceania Children&apos;s Center</title>
+      <circle class="institution-halo" cx="1073.79" cy="472.68" r="13" />
+      <circle class="institution-dot" cx="1073.79" cy="472.68" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9010">
+      <title>Illustrative South America Pediatric Institute</title>
+      <circle class="institution-halo" cx="453.88" cy="434.26" r="13" />
+      <circle class="institution-dot" cx="453.88" cy="434.26" r="7" />
+    </g>
+    <g class="institution-marker" data-institution-id="9011">
+      <title>Illustrative East Asia Children&apos;s Center</title>
+      <circle class="institution-halo" cx="1037.57" cy="213.69" r="13" />
+      <circle class="institution-dot" cx="1037.57" cy="213.69" r="7" />
+    </g>
+  </g>
+  </g>
+  <rect x="36" y="30" width="1128" height="540" rx="24" fill="none" stroke="#B8CAD5" stroke-width="2" />
+  <style>
+    .institution-halo { fill: #155EEF; opacity: 0.18; }
+    .institution-dot { fill: #155EEF; stroke: #FFFFFF; stroke-width: 3; }
+  </style>
+</svg>

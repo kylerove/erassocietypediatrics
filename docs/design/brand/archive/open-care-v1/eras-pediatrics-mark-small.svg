@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-labelledby="title desc">
+  <title id="title">ERAS Society Pediatrics compact mark</title>
+  <desc id="desc">A simplified child and open care-path silhouette for small sizes.</desc>
+  <g fill="none" stroke="#123B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="3.7" r="1.8" fill="#123B70" stroke="none"/>
+    <path d="M3 5.2v1.4c0 4.1 2 6.7 5 7.6 3-.9 5-3.5 5-7.6V5.2"/>
+  </g>
+</svg>

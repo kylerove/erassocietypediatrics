@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Open Orbit concept</title>
+  <desc id="desc">A coral child sits within a vivid teal open care orbit whose cobalt terminal lifts toward the upper right.</desc>
+  <path d="M44 8.5C25.2 3.2 10 17.2 10 34.3C10 50 23.1 60.2 38.5 57C48.8 54.8 55.3 47.2 58 38.5" fill="none" stroke="#00A99D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M51 12.5C57.5 18.3 60.1 27 58.2 34.8" fill="none" stroke="#155EEF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="30.5" cy="31.5" r="7" fill="#FF4F5E"/>
+</svg>
