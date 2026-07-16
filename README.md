@@ -5,8 +5,8 @@ This repository builds the static, multilingual-ready website for ERAS® Society
 ## Status
 
 - Milestone 0 — requirements freeze: complete
-- Milestone 1 — repository and schema foundation: in progress
-- Milestone 2 — shell, localization, and brand: pending
+- Milestone 1 — repository and schema foundation: complete
+- Milestone 2 — shell, localization, and brand: in progress
 - Canonical entity content remains intentionally deferred to Milestone 3.
 
 The request to complete Milestones 1 and 2 is treated as implementation authorization and approval to translate the reviewed structural prototype into the production shell. Prototype sample records and review banners are not production content.
