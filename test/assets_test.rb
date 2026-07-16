@@ -6,7 +6,7 @@ require_relative "../_plugins/eras_assets"
 
 class AssetsTest < Minitest::Test
   def social_template
-    File.binread(File.expand_path("../docs/design/brand/social/eras-pediatrics-social-card-template.svg", __dir__))
+    File.binread(File.expand_path("../assets/images/brand/social/eras-pediatrics-social-card-template.svg", __dir__))
   end
 
   def test_social_card_escapes_and_wraps_effective_metadata

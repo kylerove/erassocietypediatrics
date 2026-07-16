@@ -125,7 +125,7 @@ module ErasSite
 
       template_relative = site.config.fetch(
         "social_card_template",
-        "assets/images/social/social-card-template.svg"
+        "assets/images/brand/social/eras-pediatrics-social-card-template.svg"
       )
       template_path = site.in_source_dir(template_relative)
       unless File.file?(template_path)

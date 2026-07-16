@@ -82,7 +82,7 @@ scholar:
   allow_locale_overrides: true
   sort_by: none
 
-social_card_template: docs/design/brand/social/eras-pediatrics-social-card-template.svg
+social_card_template: assets/images/brand/social/eras-pediatrics-social-card-template.svg
 social_card_label: "ERAS® Society Pediatrics"
 
 eras_foundation:
