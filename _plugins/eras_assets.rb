@@ -26,7 +26,10 @@ module ErasSite
     LABEL_PATTERN = %r{  <text x="90" y="545".*?</text>\n}m.freeze
 
     def wrap(text, limit:, lines:)
-      words = text.to_s.strip.split(/\s+/)
+      words = text.to_s.strip.split(/\s+/).flat_map do |word|
+        characters = word.each_char.to_a
+        characters.length > limit ? characters.each_slice(limit).map(&:join) : word
+      end
       output = []
       current = +""
 
@@ -70,12 +73,12 @@ module ErasSite
       end
       title_lines = wrap(title, limit: 34, lines: 3)
       description_lines = wrap(description, limit: 68, lines: 2)
-      title_y = title_lines.length == 1 ? 348 : 312
-      description_y = title_y + ((title_lines.length - 1) * 62) + 78
+      title_y = { 1 => 330, 2 => 300, 3 => 270 }.fetch(title_lines.length, 270)
+      description_y = title_y + ((title_lines.length - 1) * 58) + 68
 
       rendered = template.sub(
         TITLE_PATTERN,
-        text_element(title_lines, x: 90, y: title_y, step: 62, size: 54, color: "#FFFFFF", weight: 700)
+        text_element(title_lines, x: 90, y: title_y, step: 58, size: 52, color: "#FFFFFF", weight: 700)
       )
       rendered = rendered.sub(
         DESCRIPTION_PATTERN,
@@ -83,7 +86,7 @@ module ErasSite
       )
       rendered = rendered.sub(
         LABEL_PATTERN,
-        text_element([label], x: 90, y: 545, step: 0, size: 22, color: "#FFFFFF", weight: 600)
+        text_element([label], x: 90, y: 568, step: 0, size: 22, color: "#FFFFFF", weight: 600)
       )
 
       if rendered.include?("{{ page.") || rendered == template

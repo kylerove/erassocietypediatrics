@@ -29,6 +29,7 @@
   menu: "Menu"
   open_menu: "Open menu"
   close_menu: "Close menu"
+  mobile_controls: "Mobile controls"
   search: "Search"
   search_site: "Search the site"
   submit_search: "Submit search"

@@ -433,11 +433,22 @@
     if (field === "role") {
       return raw.split(/\s+/).filter(Boolean);
     }
+    if (field === "institution") {
+      return raw.split("|").map(function (value) { return value.trim(); }).filter(Boolean);
+    }
     return [raw];
   }
 
   function optionLabel(item, field, value, index) {
     var labelNode = null;
+    var metadataLabels = toArray(item.querySelectorAll("[data-filter-option-field]"));
+    var metadataLabel = metadataLabels.find(function (candidate) {
+      return candidate.getAttribute("data-filter-option-field") === field &&
+        candidate.getAttribute("data-filter-option-value") === value;
+    });
+    if (metadataLabel && metadataLabel.textContent.trim()) {
+      return metadataLabel.textContent.trim();
+    }
     if (field === "role") {
       labelNode = item.querySelectorAll(".role-badges .mini-badge")[index] || null;
     } else if (field === "specialty") {
@@ -527,7 +538,7 @@
       if (candidate === filter.value) {
         return true;
       }
-      var separator = filter.field === "role" ? /\s+/ : /[|,;]/;
+      var separator = filter.field === "role" ? /\s+/ : (filter.field === "institution" ? /\|/ : /[|,;]/);
       return candidate.split(separator).map(function (value) { return value.trim(); }).indexOf(filter.value) !== -1;
     }
 

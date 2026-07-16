@@ -8,6 +8,7 @@ layout: default
 <section class="section-pad-sm">
   <div class="container">
     {% include neutral-notice.html id="protocol-neutral-notice" heading=translation.neutral_inclusion_heading message=translation.protocol_neutral_notice %}
+    {% if protocols and protocols != empty %}
     <form class="filter-bar" data-filter-form data-filter-target="protocol-list" data-filter-count="{{ translation.filter_result_count | escape }}">
       <div class="filter-field filter-field-wide">
         <label for="protocol-keyword">{{ translation.filter_by_keyword }}</label>
@@ -24,14 +25,14 @@ layout: default
       <a class="button button-outline button-small" href="{{ '/protocols/compare/' | relative_url }}">{{ translation.compare_protocols }}</a>
       <button class="filter-reset" type="reset" data-filter-reset>{{ translation.clear_filters }}</button>
     </form>
-    {% if protocols and protocols != empty %}
       <p class="filter-status" role="status" aria-live="polite" data-filter-status></p>
       <div class="card-grid card-grid-three" id="protocol-list" data-filter-list>
         {% for protocol in protocols %}
           {% assign localized = protocol.translations[active_language] %}
           {% assign logo_institutions = protocol.eras_institutions | where_exp: "institution", "institution.logo_path" %}
-          <article class="protocol-card" data-filter-item data-specialty="{{ localized.protocol_specialty | downcase | escape }}" data-institution="{{ protocol.eras_institution_names | join: ' ' | downcase | escape }}">
+          <article class="protocol-card" data-filter-item data-specialty="{{ localized.protocol_specialty | downcase | escape }}" data-institution="{{ protocol.institution_id | join: '|' | escape }}">
             <div class="card-body">
+              <div hidden>{% for institution in protocol.eras_institutions %}<span data-filter-option-field="institution" data-filter-option-value="{{ institution.eras_id | escape }}">{{ institution.name }}</span>{% endfor %}</div>
               <span class="status-pill">{% if protocol.institution_id.size == 1 %}{{ translation.single_center }}{% else %}{{ translation.multicenter }}{% endif %}</span>
               {% if logo_institutions and logo_institutions != empty %}
                 <div class="institution-logo-list">

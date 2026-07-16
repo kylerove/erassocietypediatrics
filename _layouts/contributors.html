@@ -12,6 +12,7 @@ layout: default
     <figure class="contributor-map-figure"><img src="{{ '/assets/generated/contributor-institutions-map.svg' | relative_url }}" width="1200" height="600" alt="{{ translation.contributor_map_alt | escape }}"></figure>
   </section>
   <div class="section-heading"><span class="eyebrow">{{ translation.connected_community }}</span><h2>{{ translation.contributor_directory }}</h2></div>
+    {% if contributors and contributors != empty %}
     <form class="filter-bar" data-filter-form data-filter-target="contributor-list" data-filter-count="{{ translation.filter_result_count | escape }}">
       <div class="filter-field filter-field-wide">
         <label for="contributor-keyword">{{ translation.search_contributors }}</label>
@@ -23,7 +24,6 @@ layout: default
       </div>
       <button class="filter-reset" type="reset" data-filter-reset>{{ translation.clear_filters }}</button>
     </form>
-    {% if contributors and contributors != empty %}
       <p class="filter-status" role="status" aria-live="polite" data-filter-status></p>
       <div class="card-grid card-grid-three" id="contributor-list" data-filter-list>
         {% for contributor in contributors %}
