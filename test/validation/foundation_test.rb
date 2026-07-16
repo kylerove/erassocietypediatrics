@@ -1,0 +1,129 @@
+# frozen_string_literal: true
+
+require_relative "../test_helper"
+require_relative "fixture_repository"
+
+class FoundationTest < Minitest::Test
+  include FixtureRepository
+
+  def test_complete_repository_builds_deterministic_approved_indexes
+    build_complete_repository
+    result = validate!
+
+    assert_equal ErasSite::Schema::ENTITIES.map(&:key), result.approved_indexes.keys
+    assert_equal %w[1 2], result.approved_indexes.fetch("contributors").keys
+    refute result.approved_indexes.fetch("contributors").key?("3")
+    assert result.approved_indexes.frozen?
+    assert result.approved_indexes.fetch("protocols").fetch("1").frozen?
+    assert_equal ["paper1"], result.bibliography_citekeys
+  end
+
+  def test_reverse_index_uses_exhaustive_sources_fixed_order_and_active_leader_suppression
+    build_complete_repository
+    relationships = validate!.contributor_relationships
+
+    assert_equal ["reviewer"], relationships.fetch("1").fetch("role_keys")
+    expected = %w[leader champion author speaker chair meeting_contributor]
+    assert_equal expected, relationships.fetch("2").fetch("role_keys")
+    refute_includes relationships.fetch("2").fetch("role_keys"), "past_leader"
+    assert relationships.fetch("2").fetch("role_sources").key?("past_leader")
+    assert_equal 2, relationships.fetch("2").dig("role_sources", "champion").length
+
+    speaker = relationships.fetch("2").dig("role_sources", "speaker", 0)
+    assert_equal "meeting_session", speaker.fetch("source_type")
+    assert_equal "1", speaker.fetch("meeting_id")
+    assert_equal "m1-s01", speaker.fetch("session_id")
+    assert_equal "speaker", speaker.fetch("declared_role")
+
+    # Reviewer relationships on contributor, institution, leadership, process
+    # measure, logic, and join records are deliberately excluded.
+    assert_equal 6, relationships.fetch("1").dig("role_sources", "reviewer").length
+  end
+
+  def test_unapproved_authoritative_records_do_not_emit_roles
+    build_complete_repository
+    result = validate!
+    author_sources = result.contributor_relationships.fetch("1").dig("role_sources", "author")
+    assert_nil author_sources
+  end
+
+  def test_build_date_drives_leadership_state
+    build_complete_repository
+    relationships = validate!(build_time: Date.new(2022, 6, 1)).contributor_relationships
+    assert_equal ["past_leader", "champion", "author", "speaker", "chair", "meeting_contributor"],
+                 relationships.fetch("2").fetch("role_keys")
+  end
+
+  def test_build_timestamp_is_interpreted_in_the_configured_site_timezone
+    build_complete_repository
+    result = validate!(build_time: Time.utc(2026, 1, 1, 6, 30))
+
+    assert_equal Date.new(2025, 12, 31), result.build_date
+  end
+
+  def test_invalid_configured_site_timezone_fails
+    build_complete_repository
+    config = { "languages" => ["en"], "timezone" => "America/Definitely_Not_A_Zone" }
+
+    assert_validation_error(/timezone .* does not resolve to a known IANA timezone/) do
+      validate!(config: config, build_time: Time.utc(2026, 1, 1))
+    end
+  end
+
+  def test_missing_foreign_key_fails
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
+    File.write(path, File.read(path).sub("institution_id:\n  - 1", "institution_id:\n  - 999"))
+    assert_validation_error(/references missing institutions ID 999/) { validate! }
+  end
+
+  def test_approved_record_cannot_depend_on_unapproved_entity
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/resources/resource-1.yml")
+    File.write(path, File.read(path).sub("author_id:\n  - 2", "author_id:\n  - 3"))
+    assert_validation_error(/depends on unapproved contributors ID 3/) { validate! }
+  end
+
+  def test_invalid_approval_metadata_fails
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/guidelines/guideline-2.yml")
+    File.write(path, File.read(path).sub("reviewer_id: null", "reviewer_id: 1"))
+    assert_validation_error(/reviewer_id must be null while NOT APPROVED/) { validate! }
+  end
+
+  def test_controlled_values_and_dates_fail_closed
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
+    changed = File.read(path).sub("assignment_model: opt-out", "assignment_model: implied")
+                             .sub('start_date: "2024-01-01"', 'start_date: "2024-02-31"')
+    File.write(path, changed)
+    error = assert_validation_error(/assignment_model must be one of/) { validate! }
+    assert_match(/not a valid calendar date/, error.message)
+  end
+
+  def test_duplicate_session_relationship_tuple_fails
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/meeting_sessions/meeting-1.yml")
+    changed = File.read(path).sub("role: chair", "role: speaker")
+    File.write(path, changed)
+    assert_validation_error(/duplicate \(session_id, contributor_id, role\)/) { validate! }
+  end
+
+  def test_only_exact_gitkeep_is_ignored_in_canonical_directories
+    build_complete_repository
+    write("_data/protocols/.gitkeep", "")
+    validate!
+
+    write("_data/protocols/README.md", "not allowed\n")
+    assert_validation_error(/unsupported canonical-directory entry/) { validate! }
+  end
+
+  def test_top_level_repository_notices_are_not_treated_as_routes
+    build_complete_repository
+    write("THIRD_PARTY_NOTICES.md", "# Notices\n")
+    validate!
+
+    write("ORDINARY.md", "# This should be a route\n")
+    assert_validation_error(/must begin on byte one/) { validate! }
+  end
+end
