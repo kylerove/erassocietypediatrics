@@ -1,39 +1,11 @@
 ---
 layout: default
 ---
-
-    {% assign translation = site.data.translations | where: "language",site.active_lang | first %}
-    <div role="main" class="main">
-      <section class="page-header page-header-modern bg-color-primary page-header-md">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-8 order-2 order-md-1 align-self-center p-static">
-              <h1 class=""><strong>{{ translation.search }}</strong></h1>
-            </div>
-            
-            <div class="col-md-4 order-1 order-md-2 align-self-center">
-              <ul class="breadcrumb d-block text-md-right breadcrumb-light">
-              {% for breadcrumb in page.breadcrumbs %}
-                {% if breadcrumb.permalink == page.url %}
-                <li class="active">{{ breadcrumb.title }}</li>
-                {% else %}
-                <li><a href="{{ site.url }}{{ site.baseurl }}{{ breadcrumb.permalink }}">{{ breadcrumb.title }}</a></li>
-                {% endif %}
-              {% endfor %}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div class="container about-us py-2">
-        <div class="row">
-          <div class="col">
-                
-            {{ content }}
-                        
-          </div> <!-- /col -->
-        </div> <!-- /row -->
-      </div> <!-- /container -->
-    </div> <!-- /main -->
-    
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container content-wide">
+  <form class="search-page-form" action="{{ '/search/' | relative_url }}" method="get" role="search" data-search-form><label for="search-page-input">{{ translation.search_site }}</label><div class="search-input-row"><input id="search-page-input" name="q" type="search" autocomplete="off"><button class="button button-primary" type="submit">{{ translation.search }}</button></div></form>
+  <div class="search-results" aria-live="polite" aria-busy="false" data-search-results data-results-label="{{ translation.search_results_for | escape }}" data-empty-label="{{ translation.no_search_results | escape }}"></div>
+  <noscript><p class="neutral-notice">{{ translation.search_requires_javascript }}</p></noscript>
+</div></section>

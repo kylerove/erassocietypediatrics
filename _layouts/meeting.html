@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% assign meeting = page.eras_entity %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container">
+  {% if meeting %}
+    <dl class="meeting-summary"><div><dt>{{ translation.date }}</dt><dd>{{ meeting.datetime }}</dd></div><div><dt>{{ translation.location }}</dt><dd>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</dd></div><div><dt>{{ translation.agenda_timezone }}</dt><dd>{{ meeting.timezone }}</dd></div><div><dt>{{ translation.resources }}</dt><dd>{{ meeting.eras_resources.size }}</dd></div></dl>
+    <div class="meeting-detail-grid">
+      <article><section id="agenda"><h2>{{ translation.agenda }}</h2><p>{{ translation.agenda_timezone }}: <strong>{{ meeting.timezone }}</strong></p>{% if meeting.eras_sessions and meeting.eras_sessions != empty %}<ol class="agenda-timeline">{% for session in meeting.eras_sessions %}<li><div class="agenda-time">{% if session.start_time %}{{ session.start_time }}{% if session.end_time %}–{{ session.end_time }}{% endif %}{% else %}{{ translation.time_not_listed }}{% endif %}</div><div class="agenda-content"><h3>{{ session.translations[active_language].title }}</h3>{% if session.translations[active_language].details %}{{ session.translations[active_language].details | markdownify }}{% endif %}{% if session.eras_contributors %}<ul class="session-people">{% for person in session.eras_contributors %}<li><a href="{{ person.eras_url | relative_url }}">{{ person.display_name }}</a> — {% for declared_role in person.eras_roles %}{% capture role_translation_key %}role_{{ declared_role }}{% endcapture %}{{ translation[role_translation_key] }}{% unless forloop.last %}, {% endunless %}{% endfor %}</li>{% endfor %}</ul>{% endif %}</div></li>{% endfor %}</ol>{% else %}<p>{{ translation.content_pending_review }}</p>{% endif %}</section>{{ content }}{% include references.html translation=translation %}</article>
+      <aside><section class="panel-card"><div class="card-body"><h2>{{ translation.meeting_materials }}</h2>{% if meeting.eras_resources and meeting.eras_resources != empty %}<ul class="resource-list">{% for resource in meeting.eras_resources %}<li><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>{% else %}<p>{{ translation.content_pending_review }}</p>{% endif %}</div></section><section class="panel-card"><div class="card-body"><h2>{{ translation.meeting_contributors }}</h2>{% if meeting.eras_contributors and meeting.eras_contributors != empty %}<ul>{% for contributor in meeting.eras_contributors %}<li>{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</li>{% endfor %}</ul>{% else %}<p>{{ translation.content_pending_review }}</p>{% endif %}</div></section></aside>
+    </div>
+  {% else %}{% include empty-state.html message=translation.no_meetings %}{% endif %}
+</div></section>

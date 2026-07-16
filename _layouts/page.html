@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% include page-header.html translation=translation %}
+<article class="section-pad-sm">
+  <div class="container content-narrow prose">
+    {% if content and content != empty %}
+      {{ content }}
+    {% else %}
+      {% include empty-state.html message=translation.content_pending_review %}
+    {% endif %}
+  </div>
+</article>
+{% include references.html translation=translation %}

@@ -1,0 +1,15 @@
+{% if page.permalink != '/' and page.breadcrumbs %}
+<nav class="breadcrumb-nav" aria-label="{{ include.translation.breadcrumb | escape }}">
+  <ol class="breadcrumb-list">
+    {% for crumb in page.breadcrumbs %}
+      <li>
+        {% if forloop.last %}
+          <span aria-current="page">{{ crumb.title }}</span>
+        {% else %}
+          <a href="{{ crumb.permalink | relative_url }}">{{ crumb.title }}</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</nav>
+{% endif %}

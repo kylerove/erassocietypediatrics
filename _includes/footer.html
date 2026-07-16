@@ -1,39 +1,50 @@
-
-    {% assign translation = site.data.translations | where: "language",site.active_lang | first %}
-    <footer id="footer">
-      <div class="container">
-        <div class="row py-5">
-          <div class="col-md-4 d-flex justify-content-center justify-content-md-start mb-4 mb-lg-0">
-            <a href="{{ site.url }}{{ site.baseurl }}/" class="logo pr-0 pr-lg-3 pl-3 pl-md-0">
-                <img alt="{{ site.title | escape }}" class="img-responsive" src="{{ site.url }}{{ site.baseurl }}/assets/site-img/pediatricurologybook-white.svg">
-            </a>
-          </div>
-        </div>
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="container footer-grid">
+      <div class="footer-intro">
+        <a href="{{ '/' | relative_url }}" class="footer-brand">
+          <img src="{{ '/assets/images/brand/eras-pediatrics-lockup-horizontal-reversed.svg' | relative_url }}" width="430" height="96" alt="{{ site.title | escape }}">
+        </a>
+        <p>{{ site.description }}</p>
       </div>
-      <div class="footer-copyright footer-copyright-style-2">
-        <div class="container py-2">
-          <div class="row py-4">
-            <div class="col-lg-4 d-flex align-items-end justify-content-center justify-content-md-start mb-2 mb-lg-0">
-              <p>© {{ site.time | date: "%Y" }} {{ translation.by }} <a href="{{ site.url }}{{ site.baseurl }}/">{{ site.title }}</a>{{ translation.period }} {{ translation.all-rights-reserved }}{{ translation.period }}</p>
-            </div>
-            <div class="col-lg-8 d-flex flex-column mb-4 mb-lg-0">
-              <div class="row">
-                <div class="col-12 d-flex align-items-center justify-content-center justify-content-md-end m-0 p-0">
-                  {%- include social.html -%}
-                </div>
-              </div>
-              <div class="row">
-                <div class="col-12 d-flex align-items-center justify-content-center justify-content-md-end m-0 p-0">
-                  <nav id="sub-menu">
-                    <ul>
-                      <li><i class="fas fa-map-marker"></i> <a href="{{ site.url }}{{ site.baseurl }}/site-map/">{{ translation.site-map }}</a></li>
-                      {%- if site.email -%}<li><i class="fas fa-envelope"></i><a href="mailto:{{ site.email | cgi_escape | escape }}" class="opacity-7 pl-1">{{ site.email | escape }}</a></li>{%- endif -%}
-                    </ul>
-                  </nav>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
+      <nav class="footer-column" aria-label="{{ include.translation.explore | escape }}">
+        <h2>{{ include.translation.explore }}</h2>
+        <ul>
+          <li><a href="{{ '/protocols/' | relative_url }}">{{ include.translation.protocols }}</a></li>
+          <li><a href="{{ '/guidelines/' | relative_url }}">{{ include.translation.guidelines }}</a></li>
+          <li><a href="{{ '/meetings/' | relative_url }}">{{ include.translation.meetings }}</a></li>
+          <li><a href="{{ '/publications/' | relative_url }}">{{ include.translation.publications }}</a></li>
+          <li><a href="{{ '/process-measures/' | relative_url }}">{{ include.translation.process_measures }}</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-column" aria-label="{{ include.translation.community | escape }}">
+        <h2>{{ include.translation.community }}</h2>
+        <ul>
+          <li><a href="{{ '/leadership/' | relative_url }}">{{ include.translation.leadership }}</a></li>
+          <li><a href="{{ '/contributors/' | relative_url }}">{{ include.translation.contributors }}</a></li>
+          <li><a href="{{ '/institutions/' | relative_url }}">{{ include.translation.institutions }}</a></li>
+          <li><a href="{{ '/contribute/' | relative_url }}">{{ include.translation.contribute }}</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-column" aria-label="{{ include.translation.connect | escape }}">
+        <h2>{{ include.translation.connect }}</h2>
+        <ul>
+          <li><a href="{{ '/about/' | relative_url }}">{{ include.translation.about }}</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">{{ include.translation.contact }}</a></li>
+          <li><a href="{{ '/accessibility/' | relative_url }}">{{ include.translation.accessibility }}</a></li>
+          <li><a href="{{ '/site-map/' | relative_url }}">{{ include.translation.site_map }}</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-row">
+      <p>© {{ site.time | date: "%Y" }} {{ site.title }}. {{ include.translation.all_rights_reserved }}</p>
+      <nav aria-label="{{ include.translation.footer_navigation | escape }}">
+        <a href="{{ '/privacy/' | relative_url }}">{{ include.translation.privacy }}</a>
+        <a href="{{ '/disclaimer/' | relative_url }}">{{ include.translation.disclaimer }}</a>
+        <a href="{{ '/licensing/' | relative_url }}">{{ include.translation.licensing }}</a>
+      </nav>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% assign protocols = site.data.eras.published.protocols %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm">
+  <div class="container">
+    {% include neutral-notice.html id="protocol-neutral-notice" heading=translation.neutral_inclusion_heading message=translation.protocol_neutral_notice %}
+    <form class="filter-bar" data-filter-form data-filter-target="protocol-list">
+      <div class="filter-field filter-field-wide">
+        <label for="protocol-keyword">{{ translation.filter_by_keyword }}</label>
+        <input id="protocol-keyword" name="keyword" type="search" data-filter-keyword>
+      </div>
+      <div class="filter-field">
+        <label for="protocol-specialty">{{ translation.filter_by_specialty }}</label>
+        <select id="protocol-specialty" name="specialty" data-filter-select="specialty"><option value="">{{ translation.all_specialties }}</option></select>
+      </div>
+      <div class="filter-field">
+        <label for="protocol-institution">{{ translation.filter_by_institution }}</label>
+        <select id="protocol-institution" name="institution" data-filter-select="institution"><option value="">{{ translation.all_institutions }}</option></select>
+      </div>
+      <a class="button button-outline button-small" href="{{ '/protocols/compare/' | relative_url }}">{{ translation.compare_protocols }}</a>
+    </form>
+    {% if protocols and protocols != empty %}
+      <div class="card-grid card-grid-three" id="protocol-list" data-filter-list>
+        {% for protocol in protocols %}
+          {% assign localized = protocol.translations[active_language] %}
+          <article class="protocol-card" data-filter-item data-specialty="{{ localized.protocol_specialty | downcase | escape }}" data-institution="{{ protocol.eras_institution_names | join: ' ' | downcase | escape }}">
+            <div class="card-body">
+              <span class="status-pill">{% if protocol.institution_id.size == 1 %}{{ translation.single_center }}{% else %}{{ translation.multicenter }}{% endif %}</span>
+              <h2>{{ localized.protocol_name }}{% if protocol.eras_institution_names %} <span class="protocol-institution">({{ protocol.eras_institution_names | join: '; ' }})</span>{% endif %}</h2>
+              <p>{{ localized.description }}</p>
+              <span class="mini-badge">{{ localized.protocol_specialty }}</span>
+            </div>
+            <div class="card-footer"><a href="{{ protocol.eras_url | relative_url }}">{{ translation.view_details }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      {% include empty-state.html message=translation.no_protocols %}
+    {% endif %}
+  </div>
+</section>

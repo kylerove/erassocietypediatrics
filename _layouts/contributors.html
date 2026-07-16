@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% assign contributors = site.data.eras.published.contributors %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container">
+  <section class="contributor-map-panel" aria-labelledby="contributor-map-heading">
+    <div class="contributor-map-copy"><span class="eyebrow">{{ translation.connected_community }}</span><h2 id="contributor-map-heading">{{ translation.contributor_map_heading }}</h2><p>{{ translation.contributor_map_explanation }}</p><p class="map-legend"><span aria-hidden="true"></span>{{ translation.contributor_map_legend }}</p></div>
+    <figure class="contributor-map-figure"><img src="{{ '/assets/generated/contributor-institutions-map.svg' | relative_url }}" width="1200" height="600" alt="{{ translation.contributor_map_alt | escape }}"></figure>
+  </section>
+  <div class="section-heading"><span class="eyebrow">{{ translation.connected_community }}</span><h2>{{ translation.contributor_directory }}</h2></div>
+  <form class="filter-bar" data-filter-form data-filter-target="contributor-list"><div class="filter-field filter-field-wide"><label for="contributor-keyword">{{ translation.search_contributors }}</label><input id="contributor-keyword" type="search" data-filter-keyword></div><div class="filter-field"><label for="contributor-role">{{ translation.filter_by_role }}</label><select id="contributor-role" data-filter-select="role"><option value="">{{ translation.all_roles }}</option></select></div></form>
+  {% if contributors and contributors != empty %}<div class="card-grid card-grid-three" id="contributor-list" data-filter-list>{% for contributor in contributors %}{% assign localized = contributor.translations[active_language] %}<article class="contributor-card" id="contributor-{{ contributor.eras_id }}" data-filter-item data-role="{{ contributor.eras_role_keys | join: ' ' }}"><div class="card-body"><h3>{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</h3>{% for title in contributor.title %}<p>{{ title }}</p>{% endfor %}<p>{{ localized.specialty }}</p><p>{{ contributor.eras_institution_names | join: '; ' }}</p>{% if contributor.eras_role_keys and contributor.eras_role_keys != empty %}<div class="role-badges">{% for role_key in contributor.eras_role_keys %}{% capture translation_key %}role_{{ role_key }}{% endcapture %}<span class="mini-badge">{{ translation[translation_key] }}</span>{% endfor %}</div>{% endif %}</div></article>{% endfor %}</div>{% else %}{% include empty-state.html message=translation.no_contributors %}{% endif %}
+</div></section>

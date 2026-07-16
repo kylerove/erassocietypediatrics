@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container">
+  {% include neutral-notice.html id="compare-neutral-notice" heading=translation.neutral_inclusion_heading message=translation.protocol_neutral_notice %}
+  {% include empty-state.html message=translation.no_protocols %}
+</div></section>

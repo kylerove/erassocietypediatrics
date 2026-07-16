@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% include page-header.html translation=translation %}
+<section class="section-pad"><div class="container error-panel"><img src="{{ '/assets/images/brand/eras-pediatrics-mark.svg' | relative_url }}" width="96" height="96" alt=""><p>{{ page.description }}</p><a class="button button-primary" href="{{ '/' | relative_url }}">{{ translation.return_home }}</a></div></section>

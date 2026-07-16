@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% assign publications = site.data.eras.published.publications %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container">
+  {% include neutral-notice.html id="publication-selection-notice" heading=translation.publications message=translation.publication_selection_notice %}
+  <form class="filter-bar" data-filter-form data-filter-target="publication-list"><div class="filter-field filter-field-wide"><label for="publication-keyword">{{ translation.filter_by_keyword }}</label><input id="publication-keyword" type="search" data-filter-keyword></div><div class="filter-field"><label for="publication-year">{{ translation.filter_by_year }}</label><select id="publication-year" data-filter-select="year"><option value="">{{ translation.all_years }}</option></select></div></form>
+  {% if publications and publications != empty %}<div class="stack-list" id="publication-list" data-filter-list>{% for publication in publications %}<article class="publication-card" id="{{ publication.eras_id }}" data-filter-item data-year="{{ publication.year }}"><div class="publication-year">{{ publication.year }}</div><div class="card-body"><h2>{{ publication.title }}</h2><p><span class="mini-badge">{{ translation[publication.eras_publication_type_key] }}</span> <em>{{ publication.journal }}</em></p><div class="citation-meta">{% if publication.doi %}<a href="https://doi.org/{{ publication.doi }}" rel="external">{{ translation.doi }}</a>{% endif %}{% if publication.pubmed_url %}<a href="{{ publication.pubmed_url }}" rel="external">{{ translation.pubmed }}</a>{% endif %}</div></div></article>{% endfor %}</div>{% else %}{% include empty-state.html message=translation.no_publications %}{% endif %}
+</div></section>

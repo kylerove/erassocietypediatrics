@@ -1,0 +1,7 @@
+{% eras_collect_structured_references %}
+{% if page.cited and page.cited != empty %}
+<section class="references-section" id="references" aria-labelledby="references-heading">
+  <h2 id="references-heading">{{ include.translation.references }}</h2>
+  {% bibliography --cited_in_order %}
+</section>
+{% endif %}

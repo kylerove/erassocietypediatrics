@@ -1,4 +1,3 @@
----
----
-{% assign translation = site.data.translations | where: "language",site.active_lang | first %}
-{{ reference }} {% if entry.url and entry.url contains 'doi.org' %} {% elsif entry.url %}<a href="{{ entry.url }}" title="Link" data-link="1" data-toggle="tooltip" data-placement="top" title="" data-original-title="{{ translation.link-to-external-site }}"><i class="fas fa-up-right-from-square"></i></a>{% endif %}{% if entry.pmid %} <a href="https://pubmed.ncbi.nlm.nih.gov/{{ entry.pmid }}/" title="PubMed" data-pubmed="1" data-toggle="tooltip" data-placement="top" title="" data-original-title="{{ translation.link-to-pubmed }}"><i class="ai2 ai-pubmed"></i></a>{% elsif entry.pubmed %} <a href="{{ entry.pmid }}/" title="PubMed" data-pubmed="1" data-toggle="tooltip" data-placement="top" title="" data-original-title="{{ translation.link-to-pubmed }}"><i class="ai2 ai-pubmed"></i></a>{% endif %}{% if entry.doi %} <a href="https://doi.org/{{ entry.doi }}" title="DOI" data-doi="1" data-toggle="tooltip" data-placement="top" title="" data-original-title="{{ translation.link-to-doi }}"><i class="ai2 ai-doi"></i></a>{% endif %}
+<span class="reference-entry">{{ reference }}</span>
+{% if entry.doi %}<a class="reference-link" href="https://doi.org/{{ entry.doi }}" rel="external">DOI</a>{% endif %}
+{% if entry.pmid %}<a class="reference-link" href="https://pubmed.ncbi.nlm.nih.gov/{{ entry.pmid }}/" rel="external">PubMed</a>{% endif %}

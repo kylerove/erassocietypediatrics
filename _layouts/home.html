@@ -1,10 +1,73 @@
 ---
 layout: default
 ---
-
-    {% assign translation = site.data.translations | where: "language",site.active_lang | first %}    
-    <div role="main" class="main">
-        
-        {{ content }}
-        
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+<section class="home-hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">{{ translation.hero_eyebrow }}</span>
+      <h1>{{ translation.hero_title }}</h1>
+      <p class="lead">{{ translation.hero_description }}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="{{ '/protocols/' | relative_url }}">{{ translation.browse_protocols }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="button button-outline" href="{{ '/meetings/' | relative_url }}">{{ translation.view_meetings }}</a>
+      </div>
     </div>
+    <div class="care-orbit" aria-label="{{ translation.pathway_elements | escape }}">
+      <span class="orbit-chip preop">{{ translation.preoperative }}</span>
+      <span class="orbit-chip intraop">{{ translation.intraoperative }}</span>
+      <span class="orbit-chip postop">{{ translation.postoperative }}</span>
+      <span class="orbit-chip home">{{ translation.home_phase }}</span>
+      <img class="orbit-mark" src="{{ '/assets/images/brand/eras-pediatrics-mark.svg' | relative_url }}" width="176" height="176" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" aria-labelledby="home-start-heading">
+  <div class="container">
+    <div class="section-heading text-center">
+      <span class="eyebrow">{{ translation.start_here }}</span>
+      <h2 id="home-start-heading">{{ translation.find_the_work_you_need }}</h2>
+      <p>{{ translation.find_the_work_description }}</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-route"></i></span>
+        <h3>{{ translation.protocols }}</h3>
+        <p>{{ translation.protocol_neutral_notice }}</p>
+        <a class="text-link" href="{{ '/protocols/' | relative_url }}">{{ translation.browse_protocols }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+        <h3>{{ translation.guidelines }}</h3>
+        <p>{{ translation.guideline_neutral_notice }}</p>
+        <a class="text-link" href="{{ '/guidelines/' | relative_url }}">{{ translation.view_details }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-calendar-days"></i></span>
+        <h3>{{ translation.meetings }}</h3>
+        <p>{{ translation.no_meetings }}</p>
+        <a class="text-link" href="{{ '/meetings/' | relative_url }}">{{ translation.view_meetings }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-book"></i></span>
+        <h3>{{ translation.publications }}</h3>
+        <p>{{ translation.publication_selection_notice }}</p>
+        <a class="text-link" href="{{ '/publications/' | relative_url }}">{{ translation.view_details }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="community-band">
+  <div class="container community-grid">
+    <img src="{{ '/assets/images/brand/eras-pediatrics-mark-reversed.svg' | relative_url }}" width="128" height="128" alt="">
+    <div>
+      <span class="eyebrow eyebrow-light">{{ translation.connected_community }}</span>
+      <h2>{{ translation.contributors }}</h2>
+      <p>{{ translation.contributor_map_explanation }}</p>
+    </div>
+    <a class="button button-light" href="{{ '/contributors/' | relative_url }}">{{ translation.contributor_directory }}</a>
+  </div>
+</section>

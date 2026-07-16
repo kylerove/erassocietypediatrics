@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
+{% assign translation = site.data.translations | where: "language", active_language | first %}
+{% assign measures = site.data.eras.published.process_measures %}
+{% include page-header.html translation=translation %}
+<section class="section-pad-sm"><div class="container">
+  {% if measures and measures != empty %}<div class="phase-overview-grid" data-filter-list>{% for measure in measures %}{% assign localized = measure.translations[active_language] %}<article class="panel-card"><span class="phase-label phase-{{ measure.phase_of_care }}">{{ translation[measure.eras_phase_translation_key] }}</span><h2>{{ localized.process_measure_label }}</h2><p>{{ localized.process_measure_description }}</p></article>{% endfor %}</div>{% else %}{% include empty-state.html message=translation.no_process_measures %}{% endif %}
+</div></section>
