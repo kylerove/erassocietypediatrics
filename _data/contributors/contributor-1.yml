@@ -14,6 +14,7 @@ title:
 institution_id:
   - 1
   - 2
+profile_image_path: assets/images/contributors/kyle-rove.jpg
 email: kyle.rove@childrenscolorado.org
 orcid: "0000-0002-2323-4139"
 professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/27770
@@ -21,6 +22,6 @@ pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Rove+KO%5BAuthor%5D
 translations:
   en:
     specialty: "Pediatric Urology"
-approved: "APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

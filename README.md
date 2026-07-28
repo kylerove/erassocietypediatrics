@@ -11,6 +11,11 @@ This repository builds the static, multilingual-ready website for ERAS® Society
 
 Milestone 3 records remain excluded from the generated public site while they are marked `"NOT APPROVED"`. Owner review and in-place approval are Milestone 4; no review copy or parallel approved dataset is created.
 
+Verification evidence is recorded in
+[`docs/review/milestones-0-2-completion-audit.md`](docs/review/milestones-0-2-completion-audit.md);
+the ordered content and approval handoff is
+[`docs/review/milestone-3-content-review.md`](docs/review/milestone-3-content-review.md).
+
 ## Local setup
 
 Prerequisites are pinned in `.ruby-version`, `Gemfile.lock`, and `renv.lock`. The contributor-map build also requires R and the exact `yaml` package version recorded in `renv.lock`; generated social cards require `rsvg-convert` from librsvg.

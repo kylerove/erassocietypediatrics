@@ -102,6 +102,23 @@ class ContentRegressionTest < Minitest::Test
     )
   end
 
+  def test_current_leader_portraits_use_preferred_four_by_three_masters
+    contributors = records("_data/contributors", "contributor_id")
+    expected = {
+      1 => "assets/images/contributors/kyle-rove.jpg",
+      2 => "assets/images/contributors/megan-brockel.jpg",
+      3 => "assets/images/contributors/mehul-raval.jpg"
+    }
+
+    expected.each do |contributor_id, relative_path|
+      assert_equal relative_path, contributors.fetch(contributor_id).fetch("profile_image_path")
+      image = ErasSite::ImageInspector.inspect(File.join(ROOT, relative_path))
+      assert image.bitmap?
+      assert_equal 1200, image.width
+      assert_equal 900, image.height
+    end
+  end
+
   def test_meeting_8_parent_title_and_ordered_roster
     meeting = yaml("_data/meetings/meeting-8.yml")
     assert_equal "ANESTHESIOLOGY® 2021", meeting.dig("translations", "en", "parent_meeting")

@@ -81,7 +81,17 @@ The reproducible importers are:
   affiliations, and profile URLs. The research ledger covers all 39 normalized
   identities.
 - Decide whether the populated public emails should remain before approving a
-  contributor. No profile images were imported.
+  contributor.
+- Contributor portraits for Kyle O. Rove, Megan A. Brockel, and Mehul V. Raval
+  were recovered from the owner-supplied legacy site in commit `dca33cc` and
+  deterministically prepared as `1200 × 900` JPEG masters. Only the existing
+  backgrounds were extended and blurred; the people were not generated,
+  retouched, or replaced. Review these exact files before reapproval:
+  `assets/images/contributors/kyle-rove.jpg`,
+  `assets/images/contributors/megan-brockel.jpg`, and
+  `assets/images/contributors/mehul-raval.jpg`. Adding `profile_image_path`
+  changed each canonical contributor record, so contributors 1–3 were reset to
+  `NOT APPROVED` as required by the approval contract.
 - Review Robert Moore's Stony Brook title conflict. The draft uses the academic
   department's `Professor` and `Division Chief` wording rather than the patient
   directory's older `Visiting Professor` label.
@@ -549,15 +559,14 @@ two unresolved approval dependencies:
   approval instruction. Approving the protocols now would be premature because
   all linked downloadable resources and contributors 9, 12, and 13 still
   require review.
-- Approved current-leadership terms resolve to contributors 1, 2, and 3, but
-  those contributors do not yet have the required exact-`4:3`, minimum
-  `960 × 720` profile images. Supply approved portrait masters or record an
-  explicit requirements exception; do not substitute scraped or generated
-  likenesses.
+- Exact-`4:3`, `1200 × 900` portrait masters now exist for current
+  contributors 1, 2, and 3. Their contributor records require fresh owner
+  approval because the image paths were added after the prior review.
 
-At the 2026-07-28 validation date, these produce 329 issues: 324 dependency
-failures and five current-leadership portrait failures because overlapping
-terms reference some leaders more than once.
+A clean-copy validation with only contributors 1–3 reapproved confirms that the
+portrait requirement then passes and exactly 324 protocol-parent dependency
+issues remain. Their pending state in the working tree temporarily affects
+every approved record that depends on them.
 
 ## Approval order for Milestone 4
 
