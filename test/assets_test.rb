@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require_relative "test_helper"
+require "csv"
 require "rexml/document"
 require_relative "../_plugins/eras_assets"
 
@@ -181,5 +182,20 @@ class AssetsTest < Minitest::Test
       assert_includes layout, "institution.logo_mark_path | default: institution.logo_path"
     end
     assert_includes institutions, "institution.logo_path | default: institution.logo_mark_path"
+  end
+
+  def test_institution_logo_inventory_is_documented_and_self_contained
+    root = File.expand_path("..", __dir__)
+    paths = Dir[File.join(root, "assets/images/institutions/*.svg")].sort
+    relative_paths = paths.map { |path| path.delete_prefix("#{root}/") }
+    ledger = CSV.read(
+      File.join(root, "docs/research/institution_logos/ingested_assets.csv"),
+      headers: true
+    )
+
+    assert_equal relative_paths, ledger.map { |row| row.fetch("repository_path") }.sort
+    paths.each do |path|
+      assert ErasSite::ImageInspector.safe_svg?(path), "#{path} must be a self-contained vector SVG"
+    end
   end
 end

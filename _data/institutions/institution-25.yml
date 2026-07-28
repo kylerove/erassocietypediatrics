@@ -2,7 +2,8 @@ institution_id: 25
 name: "Montreal Children's Hospital"
 organization_type: childrens_hospital
 website: https://montrealchildrenshospital.ca
-logo_path: null
+logo_path: assets/images/institutions/montreal-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/montreal-childrens-hospital-mark.svg
 city: "Montréal"
 region: "Québec"
 country: "Canada"

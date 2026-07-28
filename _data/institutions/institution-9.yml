@@ -2,7 +2,8 @@ institution_id: 9
 name: "Karolinska Institutet"
 organization_type: medical_school
 website: https://ki.se/en
-logo_path: null
+logo_path: assets/images/institutions/karolinska-institutet-lockup.svg
+logo_mark_path: assets/images/institutions/karolinska-institutet-mark.svg
 city: "Stockholm"
 region: null
 country: "Sweden"

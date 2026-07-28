@@ -18,28 +18,30 @@ trademark notation and must be visually checked against the source.
 ## Current result
 
 The source ledger identifies a first-party candidate or an explicit acquisition
-gap for every canonical institution. Exact public SVG pairs were found for five
-records: Children's Hospital Colorado, Emory University School of Medicine,
-Montreal Children's Hospital, Great Ormond Street Hospital for Children, and
-Children's Mercy Kansas City. Emory publishes a separate shield file but does
-not permit the shield to function as an unaccompanied institutional identifier.
+gap for every canonical institution. After the owner documented partnership
+authorization, 28 self-contained vector assets were ingested for 17
+institutions. Fifteen institution records now reference at least one usable
+asset. Current University of Rochester Medicine and UCHealth system lockups are
+stored but remain unwired because their visible identities do not exactly match
+the canonical record scope. The reverse Örebro lockup is stored, while its
+full-color mark is used on the site's white surfaces.
 
-No logo binary has been committed or connected to an institution record. A
-public web asset is evidence of the artwork, not permission to redistribute or
-reuse it. Every candidate remains behind a permission, authenticated-download,
-identity, or sanctioned-standalone-mark gate. This follows the design contract,
-which requires documented reuse permission before an institution logo can be
-published.
+On 2026-07-28, the project owner documented that the site is a partnership with
+the represented institutions and is authorized to use both full and standalone
+marks. See `authorization.md`. Candidates may now be ingested when the artwork
+matches the canonical institution and a valid vector source is available.
+Authenticated-download, missing-file, obsolete-identity, and identity-mismatch
+gaps remain.
 
-Several institutions expressly prohibit the requested mark-only treatment or
-prohibit separating the symbol from the lockup. A mark must not be cropped or
-reconstructed from a lockup in those cases. When no sanctioned standalone mark
-exists, templates will use the text-bearing lockup or the adjacent institution
-name.
+When no distinct standalone artwork is available, templates use the
+text-bearing lockup or the adjacent institution name until the authorized mark
+master is supplied. Cropping is limited to an unchanged view of the existing
+symbol in an authorized vector source; marks are not redrawn.
 
 ## Ledger fields
 
-`institution_logo_sources.csv` contains one row per canonical institution:
+`institution_logo_sources.csv` is the pre-authorization discovery snapshot and
+contains one row per canonical institution:
 
 - `lockup_status` and `mark_status` describe source availability and the
   principal restriction.
@@ -50,11 +52,16 @@ name.
   single-file lockup, or not a sanctioned candidate.
 - `policy_url` is the closest official brand, trademark, licensing, or terms
   source found. Absence of a public policy is not a reuse grant.
-- `canonical_status` explains why the URL has not been copied into
-  `assets/images/institutions/` or referenced from institution YAML.
+- `canonical_status` records the gate identified during that initial audit; use
+  the current ingestion and missing-asset ledgers for present state.
 
-Temporary research downloads were used only for format and checksum
-verification and were not retained in the repository.
+`ingested_assets.csv` records every repository asset, its exact source,
+transformation method, source and repository checksums, and whether it is wired
+to canonical YAML. `docs/intake/institution_logos/missing_logo_intake.csv`
+records every lockup or mark still needed.
+
+Temporary research downloads are used only for format, extraction, render, and
+checksum verification and are removed after each ingestion pass.
 
 ## Identity and naming decisions still required
 
@@ -72,10 +79,9 @@ verification and were not retained in the repository.
 These records should not be silently renamed or connected to a parent,
 foundation, or health-system logo without owner review.
 
-## Authorization needed before ingestion
+## Authorization and asset acquisition
 
-For each institution, obtain either its published third-party-use license or a
-written authorization that covers:
+The project-level partnership authorization covers:
 
 1. repository storage and public website display;
 2. reuse in ERAS Society Pediatrics templates;
@@ -83,7 +89,7 @@ written authorization that covers:
 4. a supplied, sanctioned standalone mark, if one exists.
 
 Where official files require an institutional login or brand portal, acquire the
-original vector package through an authorized user rather than extracting or
-redrawing it from a PDF. Record the permission source, permitted contexts, date,
-and any expiration or attribution requirement before populating `logo_path` or
-`logo_mark_path`.
+original vector package through an authorized user rather than relying on an
+HTML login response. Missing masters are tracked under
+`docs/intake/institution_logos/`; source, checksum, and visual verification are
+recorded before populating `logo_path` or `logo_mark_path`.

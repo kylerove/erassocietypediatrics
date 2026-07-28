@@ -2,7 +2,8 @@ institution_id: 32
 name: "McGovern Medical School at UTHealth Houston"
 organization_type: medical_school
 website: https://med.uth.edu/
-logo_path: null
+logo_path: assets/images/institutions/mcgovern-medical-school-at-uthealth-houston-lockup.svg
+logo_mark_path: assets/images/institutions/mcgovern-medical-school-at-uthealth-houston-mark.svg
 city: "Houston"
 region: "Texas"
 country: "United States"

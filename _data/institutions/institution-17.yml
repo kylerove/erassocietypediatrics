@@ -2,7 +2,7 @@ institution_id: 17
 name: "Ariadne Labs"
 organization_type: research_institute
 website: https://www.ariadnelabs.org/
-logo_path: null
+logo_path: assets/images/institutions/ariadne-labs-lockup.svg
 city: "Boston"
 region: "Massachusetts"
 country: "United States"

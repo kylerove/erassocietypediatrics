@@ -3,6 +3,7 @@ name: "Cincinnati Children's Hospital Medical Center"
 organization_type: childrens_hospital
 website: https://www.cincinnatichildrens.org
 logo_path: null
+logo_mark_path: assets/images/institutions/cincinnati-childrens-hospital-medical-center-mark.svg
 city: "Cincinnati"
 region: "Ohio"
 country: "United States"

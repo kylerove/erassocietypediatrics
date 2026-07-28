@@ -2,7 +2,8 @@ institution_id: 31
 name: "Children's Mercy Kansas City"
 organization_type: childrens_hospital
 website: https://www.childrensmercy.org/
-logo_path: null
+logo_path: assets/images/institutions/childrens-mercy-kansas-city-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-mercy-kansas-city-mark.svg
 city: "Kansas City"
 region: "Missouri"
 country: "United States"

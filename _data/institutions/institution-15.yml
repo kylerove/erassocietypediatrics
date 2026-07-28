@@ -2,7 +2,8 @@ institution_id: 15
 name: "Emory University School of Medicine"
 organization_type: medical_school
 website: https://med.emory.edu/
-logo_path: null
+logo_path: assets/images/institutions/emory-university-school-of-medicine-lockup.svg
+logo_mark_path: assets/images/institutions/emory-university-school-of-medicine-mark.svg
 city: "Atlanta"
 region: "Georgia"
 country: "United States"
