@@ -218,6 +218,12 @@ PROTOCOL_AUDIT_REPORT_RESOURCE_IDS = {
   12 => [42],
   14 => [43]
 }.freeze
+POSTOP_ORDER_SET_RESOURCE_IDS = {
+  8 => [56],
+  9 => [55],
+  10 => [55],
+  11 => [55]
+}.freeze
 AUDIT_TOOLS_RESOURCES = "An automated EHR report.".freeze
 AUDIT_PEOPLE = "Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.".freeze
 AUDIT_REPORT_DESCRIPTION = "An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.".freeze
@@ -350,7 +356,8 @@ verify_dependency(
     PLASTICS_PROTOCOL_RESOURCE_IDS.values.flatten +
     BARIATRIC_PROTOCOL_RESOURCE_IDS.values.flatten +
     ONCOLOGY_PROTOCOL_RESOURCE_IDS.values.flatten +
-    PROTOCOL_AUDIT_REPORT_RESOURCE_IDS.values.flatten
+    PROTOCOL_AUDIT_REPORT_RESOURCE_IDS.values.flatten +
+    POSTOP_ORDER_SET_RESOURCE_IDS.values.flatten
   ).uniq
 )
 
@@ -403,7 +410,8 @@ SOURCE_PROTOCOLS.each do |spec|
       *BARIATRIC_PROTOCOL_RESOURCE_IDS.fetch(spec.fetch(:id), []),
       *ONCOLOGY_PROTOCOL_RESOURCE_IDS.fetch(spec.fetch(:id), []),
       *PREOP_CHECKLIST_REPLACEMENT_RESOURCE_IDS.fetch(spec.fetch(:id), []),
-      *PROTOCOL_AUDIT_REPORT_RESOURCE_IDS.fetch(spec.fetch(:id), [])
+      *PROTOCOL_AUDIT_REPORT_RESOURCE_IDS.fetch(spec.fetch(:id), []),
+      *POSTOP_ORDER_SET_RESOURCE_IDS.fetch(spec.fetch(:id), [])
     ],
     "publication_id" => spec.fetch(:publication_ids),
     "translations" => {

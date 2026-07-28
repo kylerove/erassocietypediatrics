@@ -5,9 +5,11 @@ flyer, shared get-started resource, urology patient-handout, pre-op checklist,
 plastics resource intake, ENT resource intake, bariatric resource intake, and
 colorectal resource intake. The inventory also includes bilingual Pediatric
 Surgery resources mapped to Oncology, two Gynecology protocol resources, and
-13 protocol audit reports. The July 28 update also restores the meeting 3
-speaker relationships from the owner-supplied Turin outline. This is the
-Milestone 3 handoff for owner and clinical review. It is not an approval record.
+13 protocol audit reports. Two postoperative order-set resources are mapped to
+the three urology protocols and the Oncology protocol. The July 28 update also
+restores the meeting 3 speaker relationships from the owner-supplied Turin
+outline. This is the Milestone 3 handoff for owner and clinical review. It is
+not an approval record.
 
 Approval state is recorded in each final canonical file. Records marked
 `approved: "NOT APPROVED"` are excluded from public entity indexes and detail
@@ -22,16 +24,16 @@ created.
 | Protocol/process-measure relationships | 324 | `_data/protocol_process_measures/protocol-process-measure-1.yml` through `protocol-process-measure-324.yml` |
 | Process measures | 35 | `_data/process_measures/process-measure-1.yml` through `process-measure-35.yml` |
 | Institution-specific logic statements | 99 | `_data/protocol_process_measures_logic/protocol-process-measure-logic-1.yml` through `protocol-process-measure-logic-99.yml` |
-| Contributors | 39 | `_data/contributors/contributor-1.yml` through `contributor-39.yml` |
+| Contributors | 38 | `_data/contributors/contributor-1.yml` through `contributor-38.yml` |
 | Leadership assignments | 14 | `_data/leader_history/leader-history-1.yml` through `leader-history-14.yml` |
 | Institutions | 32 | `_data/institutions/institution-1.yml` through `institution-32.yml` |
 | Curated publications | 10 | `_data/publications/<citekey>.yml` |
 | Guidelines | 2 | `_data/guidelines/guideline-1.yml` and `guideline-2.yml` |
 | Meetings | 8 | `_data/meetings/meeting-1.yml` through `meeting-8.yml` |
 | Meeting agendas | 8 files / 123 sessions | `_data/meeting_sessions/meeting-1.yml` through `meeting-8.yml` |
-| Downloadable resources | 54 files pending approval | `_data/resources/resource-1.yml` through `resource-54.yml`; files under `assets/resources/` |
+| Downloadable resources | 56 files pending approval | `_data/resources/resource-1.yml` through `resource-56.yml`; files under `assets/resources/` |
 
-There are 639 new canonical entity YAML files. The bibliography is
+There are 640 new canonical entity YAML files. The bibliography is
 `_references/references.bib`. Thin review routes are in `_protocols/` and
 `_meetings/`. First-pass organizational history prose is in
 `about/index-en.md`.
@@ -383,6 +385,27 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   | 53 — Urology Reconstruction ERAS Audit Report (Q2 2026) | 8 — Urologic Reconstruction | `assets/resources/urology_reconstruction_eras_audit_report_2026_06_30.pdf` |
   | 54 — Urology Upper Tract Endoscopy ERAS Audit Report (Q2 2026) | 10 — Upper Tract Endoscopy | `assets/resources/urology_upper_tract_endoscopy_eras_audit_report_2026_06_30.pdf` |
 
+- Two owner-supplied postoperative order sets are appended to the relevant
+  protocol resource lists:
+
+  | Resource | Protocols | Final asset |
+  | --- | --- | --- |
+  | 55 — Urology Non-Reconstruction, Upper Tract Endoscopy, and Oncology Postoperative Order Set | 9 — Urology Non-Reconstruction; 10 — Upper Tract Endoscopy; 11 — Oncology operations | `assets/resources/urology_non_reconstruction_upper_tract_endoscopy_oncology_postop_order_set.pdf` |
+  | 56 — Urology Reconstruction Postoperative Order Set | 8 — Urologic Reconstruction | `assets/resources/urology_reconstruction_postop_order_set.pdf` |
+
+- Both order sets are byte-for-byte copies attributed to institution 1,
+  Children's Hospital Colorado, with `author_date: "2026-07-28"` from their PDF
+  creation metadata. The combined resource visibly identifies itself only as
+  `Urology Non Reconstruction Post Op [2654]`; its broader protocol mapping
+  comes from the owner-supplied filename and instruction and requires clinical
+  scope confirmation. The reconstruction resource visibly identifies itself
+  as `Urology Reconstruction Post Op [2541]`.
+- Both order sets are single-page, image-only Epic exports on exceptionally
+  tall canvases. No direct patient identifiers or patient-specific values were
+  found. They do contain operational Epic order identifiers and an Acute Pain
+  Service phone number. They are untagged and unsearchable, so an accessible
+  text equivalent or remediated export is required before approval.
+
 - The audit reports are byte-for-byte copies attributed to institution 1,
   Children's Hospital Colorado, with `author_date: "2026-06-30"` from the
   visible reporting-period end date. Each is a one-page dashboard labeled Q2
@@ -512,7 +535,7 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   contains empty patient-identification and clinical fields; completed copies
   must never replace the public template. Review its 2019 diagnosis and staging
   terminology, including the visible `extrophy-epispadias` spelling.
-- All 51 PDFs are unique and unencrypted, with no forms, JavaScript, embedded
+- All 53 PDFs are unique and unencrypted, with no forms, JavaScript, embedded
   files, or external object actions except for the source-authored Amazon URI
   annotations in the ENT, Bariatric, Spanish Pediatric Surgery, and both
   Colorectal patient checklists. Six retain a source-authored second page
@@ -531,7 +554,8 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   untagged; the static intake form is not keyboard-fillable, and the handout
   images have no alternative text. All 13 protocol audit reports are also
   untagged and require an accessible alternative to their dense dashboard
-  layout.
+  layout. Both postoperative order sets are untagged, image-only, and
+  unsearchable.
 - The 28 presentation candidates remain mapped in
   `docs/research/meeting_intake/presentations_review.csv`.
 - One presentation requires privacy remediation and one paired PPTX is damaged.

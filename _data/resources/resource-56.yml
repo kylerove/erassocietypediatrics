@@ -1,0 +1,13 @@
+resource_id: 56
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/urology_reconstruction_postop_order_set.pdf
+file_type: application/pdf
+author_date: "2026-07-28"
+translations:
+  en:
+    title: Urology Reconstruction Postoperative Order Set
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -2,6 +2,7 @@
 
 require_relative "test_helper"
 require "bibtex"
+require "digest"
 require "yaml"
 
 class ContentRegressionTest < Minitest::Test
@@ -32,10 +33,10 @@ class ContentRegressionTest < Minitest::Test
     5 => [5, 15, 16, 19, 46],
     6 => [6, 15, 16, 19, 45],
     7 => [7, 15, 16, 19, 36, 37, 38, 39, 40, 41, 44],
-    8 => [8, 15, 16, 17, 18, 19, 53],
-    9 => [9, 15, 16, 17, 18, 19, 52],
-    10 => [10, 15, 16, 17, 18, 19, 54],
-    11 => [11, 15, 16, 19, 30, 31, 32, 33, 49],
+    8 => [8, 15, 16, 17, 18, 19, 53, 56],
+    9 => [9, 15, 16, 17, 18, 19, 52, 55],
+    10 => [10, 15, 16, 17, 18, 19, 54, 55],
+    11 => [11, 15, 16, 19, 30, 31, 32, 33, 49, 55],
     12 => [12, 15, 16, 26, 27, 28, 29, 42],
     13 => [14, 15, 16, 19],
     14 => [13, 15, 16, 19, 43]
@@ -43,6 +44,18 @@ class ContentRegressionTest < Minitest::Test
 
   AUDIT_PEOPLE = "Surgeons, anesthesiologists, perioperative nurses, and clinic nurses."
   AUDIT_REPORTS = "An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data."
+  POSTOP_ORDER_SET_RESOURCES = {
+    55 => {
+      path: "assets/resources/urology_non_reconstruction_upper_tract_endoscopy_oncology_postop_order_set.pdf",
+      title: "Urology Non-Reconstruction, Upper Tract Endoscopy, and Oncology Postoperative Order Set",
+      sha256: "60abafbf78d2b657b0977abf55bbf230a5499f711ec501c072aec0f49e3fd6f2"
+    },
+    56 => {
+      path: "assets/resources/urology_reconstruction_postop_order_set.pdf",
+      title: "Urology Reconstruction Postoperative Order Set",
+      sha256: "d864f9e547e4726ffd2c07d1394319b3e97210ca70bbec39ffc6ebf42b7a1c66"
+    }
+  }.freeze
 
   def test_protocol_dates_resources_and_audit_fields_match_owner_intake
     protocols = records("_data/protocols", "protocol_id")
@@ -89,6 +102,24 @@ class ContentRegressionTest < Minitest::Test
         assert_includes protocols.fetch(protocol_id).fetch("publication_id"), citekey
         assert_equal pmid, pmids.fetch(citekey)
       end
+    end
+  end
+
+  def test_postop_order_set_resources_match_owner_files
+    resources = records("_data/resources", "resource_id")
+
+    POSTOP_ORDER_SET_RESOURCES.each do |resource_id, expected|
+      resource = resources.fetch(resource_id)
+      assert_equal [], resource.fetch("author_id")
+      assert_equal [1], resource.fetch("institution_id")
+      assert_equal expected.fetch(:path), resource.fetch("file_path")
+      assert_equal "application/pdf", resource.fetch("file_type")
+      assert_equal "2026-07-28", resource.fetch("author_date")
+      assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
+      assert_equal "NOT APPROVED", resource.fetch("approved")
+      assert_nil resource.fetch("reviewer_id")
+      assert_nil resource.fetch("review_date")
+      assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
     end
   end
 
