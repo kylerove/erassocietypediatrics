@@ -170,7 +170,9 @@ module ErasSite
       nullable_string(record["region"], "region", path) if record.key?("region")
       controlled(record["organization_type"], "organization_type", Schema::ORGANIZATION_TYPES, path)
       url(record["website"], "website", path, schemes: %w[https]) if record.key?("website") && !record["website"].nil?
-      image_path(record["logo_path"], "logo_path", path, prefix: "assets/images/institutions/", extensions: %w[.svg .png .webp]) if record.key?("logo_path") && !record["logo_path"].nil?
+      %w[logo_path logo_mark_path].each do |field|
+        image_path(record[field], field, path, prefix: "assets/images/institutions/", extensions: %w[.svg .png .webp]) if record.key?(field) && !record[field].nil?
+      end
 
       longitude = record["longitude"]
       latitude = record["latitude"]

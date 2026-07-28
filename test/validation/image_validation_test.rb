@@ -36,6 +36,13 @@ class ImageValidationTest < Minitest::Test
     assert_validation_error(/logo_path is not a recognized image file/) { validate! }
   end
 
+  def test_institution_mark_magic_must_match_its_extension
+    build_complete_repository
+    write("assets/images/institutions/example-mark.svg", png_bytes(400, 300))
+
+    assert_validation_error(/logo_mark_path extension declares svg but file bytes are png/) { validate! }
+  end
+
   def test_current_leader_portrait_requires_exact_four_by_three_ratio
     build_complete_repository
     write("assets/images/contributors/leader.png", png_bytes(960, 800))

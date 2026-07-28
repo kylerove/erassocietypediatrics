@@ -163,7 +163,7 @@ module ErasSite
         directory: "_data/institutions",
         filename_pattern: /\Ainstitution-([1-9][0-9]*)\.yml\z/,
         id_key: "institution_id",
-        keys: %w[institution_id name organization_type website logo_path city region country longitude latitude translations],
+        keys: %w[institution_id name organization_type website logo_path logo_mark_path city region country longitude latitude translations],
         required: %w[institution_id name organization_type city region country translations],
         translations: TRANSLATION_FIELDS.fetch("institutions")
       ),

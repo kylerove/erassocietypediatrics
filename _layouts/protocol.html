@@ -17,7 +17,7 @@ layout: default
     <article class="detail-content">
       <section class="overview-card" id="overview">
         <div class="overview-copy"><span class="status-pill">{% if protocol.institution_id.size == 1 %}{{ translation.single_center }}{% else %}{{ translation.multicenter }}{% endif %}</span><h2>{{ translation.overview }}</h2><p>{{ localized.description }}</p></div>
-        {% if protocol.eras_institutions %}<div class="overview-logos">{% for institution in protocol.eras_institutions %}<div>{% if institution.logo_path %}<img src="{{ institution.logo_path | relative_url }}" width="160" height="80" alt="">{% endif %}<span>{{ institution.name }}</span></div>{% endfor %}</div>{% endif %}
+        {% if protocol.eras_institutions %}<div class="overview-logos">{% for institution in protocol.eras_institutions %}{% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}<div>{% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="160" height="80" alt="">{% endif %}<span>{{ institution.name }}</span></div>{% endfor %}</div>{% endif %}
         {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
         <dl class="metadata-grid"><div><dt>{{ translation.specialty }}</dt><dd>{{ localized.protocol_specialty }}</dd></div><div><dt>{{ translation.start_date }}</dt><dd>{{ protocol.start_date }}</dd></div><div><dt>{{ translation.last_revision_date }}</dt><dd>{{ protocol.last_revision_date }}</dd></div><div><dt>{{ translation.assignment_model }}</dt><dd>{{ translation[assignment_translation_key] }}</dd></div></dl>
       </section>

@@ -170,4 +170,16 @@ class AssetsTest < Minitest::Test
     assert_includes script, %(field === "institution")
     assert_includes script, %(raw.split("|"))
   end
+
+  def test_institution_surfaces_select_the_appropriate_logo_variant
+    protocols = File.read(File.expand_path("../_layouts/protocols.html", __dir__))
+    protocol = File.read(File.expand_path("../_layouts/protocol.html", __dir__))
+    comparison = File.read(File.expand_path("../_layouts/protocol-compare.html", __dir__))
+    institutions = File.read(File.expand_path("../_layouts/institutions.html", __dir__))
+
+    [protocols, protocol, comparison].each do |layout|
+      assert_includes layout, "institution.logo_mark_path | default: institution.logo_path"
+    end
+    assert_includes institutions, "institution.logo_path | default: institution.logo_mark_path"
+  end
 end

@@ -38,6 +38,7 @@ module FixtureRepository
     MARKDOWN
 
     write("assets/images/institutions/example.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n")
+    write("assets/images/institutions/example-mark.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n")
     write("assets/images/contributors/reviewer.png", png_bytes(320, 240))
     write("assets/images/contributors/leader.png", png_bytes(960, 720))
     write("assets/resources/example.pdf", "%PDF-test\n")
@@ -48,6 +49,7 @@ module FixtureRepository
       organization_type: childrens_hospital
       website: https://example.org/
       logo_path: assets/images/institutions/example.svg
+      logo_mark_path: assets/images/institutions/example-mark.svg
       city: Aurora
       region: Colorado
       country: United States

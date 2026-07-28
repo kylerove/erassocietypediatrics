@@ -33,8 +33,9 @@ layout: default
                 <td>
                   <div class="institution-logo-list">
                     {% for institution in protocol.eras_institutions %}
+                      {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
                       <div>
-                        {% if institution.logo_path %}<img src="{{ institution.logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">{% endif %}
+                        {% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">{% endif %}
                         <span>{{ institution.name }}</span>
                       </div>
                     {% endfor %}

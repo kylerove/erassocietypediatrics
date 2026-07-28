@@ -29,7 +29,7 @@ layout: default
       <div class="card-grid card-grid-three" id="protocol-list" data-filter-list>
         {% for protocol in protocols %}
           {% assign localized = protocol.translations[active_language] %}
-          {% assign logo_institutions = protocol.eras_institutions | where_exp: "institution", "institution.logo_path" %}
+          {% assign logo_institutions = protocol.eras_institutions | where_exp: "institution", "institution.logo_mark_path or institution.logo_path" %}
           <article class="protocol-card" data-filter-item data-specialty="{{ localized.protocol_specialty | downcase | escape }}" data-institution="{{ protocol.institution_id | join: '|' | escape }}">
             <div class="card-body">
               <div hidden>{% for institution in protocol.eras_institutions %}<span data-filter-option-field="institution" data-filter-option-value="{{ institution.eras_id | escape }}">{{ institution.name }}</span>{% endfor %}</div>
@@ -37,8 +37,9 @@ layout: default
               {% if logo_institutions and logo_institutions != empty %}
                 <div class="institution-logo-list">
                   {% for institution in logo_institutions %}
+                    {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
                     <figure>
-                      <img src="{{ institution.logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">
+                      <img src="{{ institution_logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">
                       <figcaption>{{ institution.name }}</figcaption>
                     </figure>
                   {% endfor %}
