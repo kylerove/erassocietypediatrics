@@ -611,7 +611,7 @@ institution_id: 3
 name: "Children's Hospital Colorado"
 organization_type: childrens_hospital
 website: https://www.childrenscolorado.org/
-logo_path: assets/images/institutions/childrens-hospital-colorado.svg
+logo_path: assets/images/institutions/childrens-hospital-colorado-lockup.svg
 logo_mark_path: assets/images/institutions/childrens-hospital-colorado-mark.svg
 city: Aurora
 region: Colorado
