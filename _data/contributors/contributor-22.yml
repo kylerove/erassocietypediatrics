@@ -1,0 +1,24 @@
+contributor_id: 22
+display_name: "Mary E. Brindle"
+given_name: "Mary"
+middle_name: "E."
+family_name: "Brindle"
+credentials: "MD, MPH"
+title:
+  - "Professor, Surgery and Community Health Sciences"
+  - "MacNeill Chair in Pediatric Surgery"
+  - "Director, EQuIS research platform"
+institution_id:
+  - 12
+  - 13
+  - 17
+email: mmbrindl@ucalgary.ca
+orcid: "0000-0003-3695-3447"
+professional_profile_url: https://profiles.ucalgary.ca/mary-brindle
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Brindle+ME%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

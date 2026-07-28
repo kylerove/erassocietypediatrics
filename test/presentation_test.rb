@@ -112,7 +112,7 @@ class PresentationTest < Minitest::Test
           "timezone" => "America/Denver",
           "contributor_id" => [],
           "resource_id" => [],
-          "translations" => { "en" => { "title" => "Denver meeting" } }
+          "translations" => { "en" => { "title" => "Denver meeting", "parent_meeting" => "Example congress" } }
         },
         "2" => {
           "meeting_id" => 2,
@@ -120,7 +120,7 @@ class PresentationTest < Minitest::Test
           "timezone" => "Asia/Tokyo",
           "contributor_id" => [],
           "resource_id" => [],
-          "translations" => { "en" => { "title" => "Tokyo meeting" } }
+          "translations" => { "en" => { "title" => "Tokyo meeting", "parent_meeting" => nil } }
         }
       },
       "meeting_sessions" => {
@@ -145,6 +145,7 @@ class PresentationTest < Minitest::Test
 
     assert_equal "future", denver["eras_timing"]
     assert_equal "past", tokyo["eras_timing"]
+    assert_equal "Example congress", denver.dig("translations", "en", "parent_meeting")
     assert_equal Time.utc(2026, 7, 15, 6, 15, 0).to_i, denver["eras_starts_at_epoch"]
     assert_equal "Session slides", denver.dig("eras_sessions", 0, "eras_resources", 0, "translations", "en", "title")
     assert_equal ["meeting_contributor"], denver.dig("eras_sessions", 0, "eras_contributors", 0, "eras_roles")

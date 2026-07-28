@@ -1,0 +1,22 @@
+contributor_id: 34
+display_name: "David J. Krodel"
+given_name: "David"
+middle_name: "J."
+family_name: "Krodel"
+credentials: "MD, MS, FASA"
+title:
+  - "Associate Professor"
+  - "Medical Director, Acute Pain"
+institution_id:
+  - 3
+  - 4
+email: null
+orcid: null
+professional_profile_url: https://www.luriechildrens.org/en/doctors/krodel-david-j-3305/
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 25
+translations:
+  en:
+    protocol_process_measure_logic_description: anesthesia documentation of either neuraxial or peripheral catheter-based block or long-acting analgesia admin on MAR, single-shot anesthesia block, and placement of wound soakers by surgical team
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

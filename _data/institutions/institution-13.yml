@@ -1,0 +1,16 @@
+institution_id: 13
+name: "Alberta Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.childrenshospital.ab.ca
+logo_path: null
+city: "Calgary"
+region: "Alberta"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "ACH"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

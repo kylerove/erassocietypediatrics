@@ -1,0 +1,23 @@
+contributor_id: 11
+display_name: "Andrea Bischoff"
+given_name: "Andrea"
+middle_name: null
+family_name: "Bischoff"
+credentials: "MD"
+title:
+  - "Professor"
+  - "Director, International Center for Colorectal and Urogenital Care"
+  - "Ponzio Family Chair for Colorectal Pediatric Surgery"
+institution_id:
+  - 1
+  - 2
+email: andrea.bischoff@childrenscolorado.org
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/24206
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Bischoff+A%5BAuthor%5D+colorectal+pediatric
+translations:
+  en:
+    specialty: "Pediatric Colorectal Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

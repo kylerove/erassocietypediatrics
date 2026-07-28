@@ -1,0 +1,20 @@
+contributor_id: 37
+display_name: "Christian M. Taylor"
+given_name: "Christian"
+middle_name: "M."
+family_name: "Taylor"
+credentials: "MD, FASA"
+title:
+  - "Pediatric Anesthesiologist"
+institution_id:
+  - 31
+email: cmtaylor@cmh.edu
+orcid: null
+professional_profile_url: https://team.childrensmercy.org/ChristianTaylorMD/1972860682
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Taylor+CM%5BAuthor%5D+pediatric+anesthesiology
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

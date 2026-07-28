@@ -1,0 +1,14 @@
+resource_id: 35
+author_id:
+  - 27
+institution_id:
+  - 1
+file_path: assets/resources/gynecology_eras_protocol.pptx
+file_type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+author_date: "2022-06-20"
+translations:
+  en:
+    title: CHOA/CHCO Gynecology ERAS Protocol
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,20 @@
+guideline_id: 1
+author_id:
+  - 22
+  - 3
+  - 33
+year: 2020
+url: https://pubmed.ncbi.nlm.nih.gov/32385680/
+resource_id: []
+publication_id: brindle2020neonatalintestinal
+translations:
+  en:
+    title: >-
+      Consensus Guidelines for Perioperative Care in Neonatal Intestinal
+      Surgery: Enhanced Recovery After Surgery (ERAS Society Recommendations)
+    description: >-
+      Evidence synthesis and multidisciplinary consensus guideline for
+      neonatal intestinal resection; 17 recommendations.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 51
+translations:
+  en:
+    protocol_process_measure_logic_description: 2+ of acetaminophen post CPB, dexmedetomidine, ketamine, or methadone admins on MAR between anesthesia start and stop events
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 53
+translations:
+  en:
+    protocol_process_measure_logic_description: if ≥ 6 weeks old, NSAID admin on MAR between in preop and anesthesia stop, otherwise, N/A
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

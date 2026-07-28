@@ -1,0 +1,20 @@
+contributor_id: 32
+display_name: "Carla Hoeck"
+given_name: "Carla"
+middle_name: null
+family_name: "Hoeck"
+credentials: "MS, CPNP-AC/PC"
+title:
+  - "Pediatric Pain Nurse Practitioner"
+institution_id:
+  - 5
+email: null
+orcid: null
+professional_profile_url: https://www.hopkinsmedicine.org/johns-hopkins-childrens-center/what-we-treat/specialties/anesthesiology-critical-care-medicine/our-team
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Acute Pain"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

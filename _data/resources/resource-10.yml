@@ -1,0 +1,13 @@
+resource_id: 10
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/urology_upper_tract_endoscopy_eras.pdf
+file_type: application/pdf
+author_date: "2025-04-24"
+translations:
+  en:
+    title: Upper Tract Endoscopy ERAS Inpatient Nurse and Patient Education Flyer
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

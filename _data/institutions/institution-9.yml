@@ -1,0 +1,16 @@
+institution_id: 9
+name: "Karolinska Institutet"
+organization_type: medical_school
+website: https://ki.se/en
+logo_path: null
+city: "Stockholm"
+region: null
+country: "Sweden"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "KI"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

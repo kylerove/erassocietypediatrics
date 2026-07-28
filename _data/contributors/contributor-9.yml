@@ -1,0 +1,21 @@
+contributor_id: 9
+display_name: "Patrick Fernandez"
+given_name: "Patrick"
+middle_name: null
+family_name: "Fernandez"
+credentials: "MD"
+title:
+  - "Associate Professor"
+institution_id:
+  - 1
+  - 2
+email: patrick.fernandez@childrenscolorado.org
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/20754
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Fernandez+PG%5BAuthor%5D+anesthesia
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: null
+review_date: null

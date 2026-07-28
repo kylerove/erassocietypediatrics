@@ -1,0 +1,37 @@
+protocol_id: 6
+institution_id:
+- 1
+contraindications: null
+start_date: "2026-01-14"
+last_revision_date: null
+assignment_model: opt-in
+surgery_champion_id:
+- 11
+anesthesiology_champion_id:
+- 2
+resource_id:
+- 6
+- 15
+- 16
+- 19
+- 45
+publication_id:
+- short2018colorectal
+translations:
+  en:
+    protocol_name: PSARP Colostomy
+    protocol_specialty: Pediatric Colorectal
+    included_procedures:
+    - posterior sagittal anorectoplasty with colostomy
+    case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
+    description: Institutional ERAS pathway for posterior sagittal anorectoplasty performed with a colostomy; included diagnoses and primary-versus-revision scope remain under review.
+    included_stakeholders: []
+    audit_tools_resources: An automated EHR report.
+    audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
+    audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
+    audit_frequency_timing: Quarterly.
+    barriers_continued_challenges: null
+    solutions_implemented: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -130,6 +130,7 @@
   future_meetings: "Future meetings"
   past_meetings: "Past meetings"
   meeting_details: "Meeting details"
+  parent_meeting: "Parent meeting"
   agenda: "Agenda"
   agenda_timezone: "Agenda timezone"
   time_not_listed: "Time not listed"

@@ -1,0 +1,23 @@
+contributor_id: 16
+display_name: "Debnath Chatterjee"
+given_name: "Debnath"
+middle_name: null
+family_name: "Chatterjee"
+credentials: "MD, FAAP, FASA"
+title:
+  - "Professor"
+  - "Director, Fetal Anesthesia"
+  - "Vice Chair for Faculty Development"
+institution_id:
+  - 1
+  - 2
+email: debnath.chatterjee@childrenscolorado.org
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/1728
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Chatterjee+D%5BAuthor%5D+pediatric+anesthesia
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

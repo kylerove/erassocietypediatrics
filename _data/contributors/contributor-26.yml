@@ -1,0 +1,22 @@
+contributor_id: 26
+display_name: "Robert P. Moore"
+given_name: "Robert"
+middle_name: "P."
+family_name: "Moore"
+credentials: "MD"
+title:
+  - "Professor"
+  - "Division Chief, Pediatric Anesthesiology"
+institution_id:
+  - 20
+  - 21
+email: robert.moore5@stonybrookmedicine.edu
+orcid: "0000-0001-9209-0389"
+professional_profile_url: https://renaissance.stonybrookmedicine.edu/anesthesiology/faculty/moore
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

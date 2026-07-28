@@ -1,0 +1,10 @@
+process_measure_id: 25
+process_measure_number: 6
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Postop non-opioid pain meds
+    process_measure_description: Patient had appropriate orders for non-opioid pain management
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,16 @@
+institution_id: 2
+name: "University of Colorado School of Medicine"
+organization_type: medical_school
+website: https://medschool.cuanschutz.edu/
+logo_path: null
+city: "Aurora"
+region: "Colorado"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "CU School of Medicine"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

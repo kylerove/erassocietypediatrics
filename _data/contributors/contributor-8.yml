@@ -1,0 +1,22 @@
+contributor_id: 8
+display_name: "Brooke French"
+given_name: "Brooke"
+middle_name: null
+family_name: "French"
+credentials: "MD, FACS"
+title:
+  - "Associate Professor"
+  - "Co-Director, Craniofacial Surgery Program"
+institution_id:
+  - 1
+  - 2
+email: brooke.french@childrenscolorado.org
+orcid: "0000-0002-8810-8790"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/19964
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=French+BM%5BAuthor%5D+craniofacial
+translations:
+  en:
+    specialty: "Pediatric Plastic and Reconstructive Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

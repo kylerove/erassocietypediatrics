@@ -1,0 +1,23 @@
+contributor_id: 15
+display_name: "Jonathan Hills-Dunlap"
+given_name: "Jonathan"
+middle_name: null
+family_name: "Hills-Dunlap"
+credentials: "MD, MPH"
+title:
+  - "Assistant Professor"
+  - "Director, Robotic Surgery"
+  - "Surgical Director, Bariatric Surgery"
+institution_id:
+  - 1
+  - 2
+email: Jonathan.Hills-Dunlap@childrenscolorado.org
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/38619
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Hills-Dunlap+J%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

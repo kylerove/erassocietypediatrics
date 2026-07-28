@@ -1,0 +1,10 @@
+process_measure_id: 7
+process_measure_number: 7
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Preop normothermia
+    process_measure_description: Bair hugger ordered to be applied to patient in preop
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

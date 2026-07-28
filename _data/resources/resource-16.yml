@@ -1,0 +1,13 @@
+resource_id: 16
+author_id:
+  - 1
+institution_id: []
+file_path: assets/resources/quality_of_recovery_9_v2.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2018-04-12"
+translations:
+  en:
+    title: Quality of Recovery 9 (Version 2)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

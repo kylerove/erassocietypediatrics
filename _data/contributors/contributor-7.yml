@@ -1,0 +1,21 @@
+contributor_id: 7
+display_name: "Sarah A. Gitomer"
+given_name: "Sarah"
+middle_name: "A."
+family_name: "Gitomer"
+credentials: "MD"
+title:
+  - "Associate Professor"
+institution_id:
+  - 1
+  - 2
+email: sarah.gitomer@childrenscolorado.org
+orcid: "0000-0001-6951-7225"
+professional_profile_url: https://medschool.cuanschutz.edu/otolaryngology/faculty
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Gitomer+SA%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Otolaryngology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

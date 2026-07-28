@@ -1,0 +1,22 @@
+contributor_id: 30
+display_name: "Mercedes Pilkington"
+given_name: "Mercedes"
+middle_name: null
+family_name: "Pilkington"
+credentials: "MD, MGSC, FRCSC"
+title:
+  - "Staff Surgeon, Division of Paediatric General and Thoracic Surgery"
+  - "Assistant Professor of Surgery"
+institution_id:
+  - 27
+  - 8
+email: mercedes.pilkington@sickkids.ca
+orcid: null
+professional_profile_url: https://www.sickkids.ca/en/staff/p/mercedes-pilkington/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Mercedes+Pilkington
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,27 @@
+publication_id: mansfield2025ports
+rank: 5
+title: "Enhanced Recovery After Surgery for Pediatric Abdominal Tumor Resections: A Prospective Multi-institution Study"
+year: 2025
+journal: "Journal of Pediatric Surgery"
+publication_type: prospective_cohort_study
+doi: "10.1016/j.jpedsurg.2024.162046"
+pmid: "39520824"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/39520824/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Prospective three-center PORTS cohort of 95 patients older than one month
+      undergoing abdominal, retroperitoneal, or pelvic tumor resection,
+      propensity matched to 95 historical controls
+    pediatric_eras_relevance: >-
+      Direct pediatric surgical-oncology ERAS evidence
+    why_selected: >-
+      First prospective multi-institution pediatric surgical-oncology ERAS
+      outcomes study; directly relevant to the Oncology Operations protocol
+    limitations: >-
+      Historical controls are vulnerable to secular and documentation bias;
+      tumor and operation complexity were heterogeneous
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

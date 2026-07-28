@@ -7,9 +7,9 @@ This repository builds the static, multilingual-ready website for ERAS® Society
 - Milestone 0 — requirements freeze: complete
 - Milestone 1 — repository and schema foundation: complete
 - Milestone 2 — shell, localization, and brand: complete
-- Canonical entity content remains intentionally deferred to Milestone 3.
+- Milestone 3 — first-pass canonical content: drafted and awaiting owner review.
 
-The request to complete Milestones 1 and 2 is treated as implementation authorization and approval to translate the reviewed structural prototype into the production shell. Prototype sample records and review banners are not production content.
+Milestone 3 records remain excluded from the generated public site while they are marked `"NOT APPROVED"`. Owner review and in-place approval are Milestone 4; no review copy or parallel approved dataset is created.
 
 ## Local setup
 

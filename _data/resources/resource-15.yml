@@ -1,0 +1,13 @@
+resource_id: 15
+author_id:
+  - 1
+institution_id: []
+file_path: assets/resources/eras_checklist.txt
+file_type: text/plain
+author_date: "2023-07-26"
+translations:
+  en:
+    title: ERAS Checklist
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

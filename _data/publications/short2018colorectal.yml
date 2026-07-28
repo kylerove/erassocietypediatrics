@@ -1,0 +1,26 @@
+publication_id: short2018colorectal
+rank: 10
+title: "Implementation of an enhanced recovery protocol in pediatric colorectal surgery"
+year: 2018
+journal: "Journal of Pediatric Surgery"
+publication_type: implementation_study
+doi: "10.1016/j.jpedsurg.2017.05.004"
+pmid: "28545764"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/28545764/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Single-center retrospective before-and-after study; 43 pre-ERP and 36
+      post-ERP elective colorectal patients
+    pediatric_eras_relevance: >-
+      Direct pediatric colorectal ERAS evidence
+    why_selected: >-
+      Field-defining early pediatric colorectal implementation with shorter
+      median length of stay, earlier diet, and reduced narcotics and fluids
+    limitations: >-
+      Small historical comparison vulnerable to secular change; complication
+      and readmission differences were not statistically significant
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

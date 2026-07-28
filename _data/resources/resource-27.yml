@@ -1,0 +1,13 @@
+resource_id: 27
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_patient_handout_bariatric_chco.pdf
+file_type: application/pdf
+author_date: "2019-04-09"
+translations:
+  en:
+    title: ERAS Patient Handout (Bariatric)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

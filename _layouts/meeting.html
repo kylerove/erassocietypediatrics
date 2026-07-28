@@ -4,11 +4,13 @@ layout: default
 {% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
 {% assign translation = site.data.translations | where: "language", active_language | first %}
 {% assign meeting = page.eras_entity %}
+{% assign localized_meeting = meeting.translations[active_language] %}
 {% include page-header.html translation=translation %}
 <section class="section-pad-sm">
   <div class="container">
     {% if meeting %}
       <dl class="meeting-summary">
+        {% if localized_meeting.parent_meeting %}<div><dt>{{ translation.parent_meeting }}</dt><dd>{{ localized_meeting.parent_meeting }}</dd></div>{% endif %}
         <div><dt>{{ translation.date }}</dt><dd><time datetime="{{ meeting.datetime | replace: ' ', 'T' }}">{{ meeting.datetime }}</time></dd></div>
         <div><dt>{{ translation.location }}</dt><dd>{{ meeting.location }}, {{ meeting.city }}{% if meeting.region %}, {{ meeting.region }}{% endif %}, {{ meeting.country }}</dd></div>
         <div><dt>{{ translation.resources }}</dt><dd>{{ meeting.eras_resources.size }}</dd></div>

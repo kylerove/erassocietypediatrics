@@ -1,0 +1,13 @@
+resource_id: 34
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_protocols_gynecology_chco.pdf
+file_type: application/pdf
+author_date: "2022-09-27"
+translations:
+  en:
+    title: Gynecology ERAS Protocols (CHCO)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,29 @@
+publication_id: raval2026enrich
+rank: 1
+title: "Implementation and Effectiveness of an Enhanced Recovery Protocol for Children Undergoing Surgery: The ENRICH-US Stepped-Wedge Cluster-Randomized Trial"
+year: 2026
+journal: "JAMA Surgery"
+publication_type: randomized_controlled_trial
+doi: "10.1001/jamasurg.2026.1382"
+pmid: "42126839"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/42126839/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Type 2 hybrid implementation-effectiveness stepped-wedge
+      cluster-randomized trial; 597 patients aged 10-18 undergoing elective
+      gastrointestinal surgery at 18 US centers
+    pediatric_eras_relevance: >-
+      Direct pediatric ERAS effectiveness and implementation evidence
+    why_selected: >-
+      Strongest pediatric ERAS effectiveness and implementation design
+      identified; emphasizes fidelity while transparently retaining a negative
+      primary phase-based result
+    limitations: >-
+      Primary phase-based length-of-stay result was not significant; fidelity
+      comparison was not itself randomized; generalizability to younger
+      children and non-GI surgery is uncertain
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,16 @@
+institution_id: 21
+name: "Renaissance School of Medicine at Stony Brook University"
+organization_type: medical_school
+website: https://renaissance.stonybrookmedicine.edu/
+logo_path: null
+city: "Stony Brook"
+region: "New York"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Renaissance SOM"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

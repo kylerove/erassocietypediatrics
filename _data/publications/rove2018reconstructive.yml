@@ -1,0 +1,26 @@
+publication_id: rove2018reconstructive
+rank: 9
+title: "Prospective study of enhanced recovery after surgery protocol in children undergoing reconstructive operations"
+year: 2018
+journal: "Journal of Pediatric Urology"
+publication_type: implementation_study
+doi: "10.1016/j.jpurol.2018.01.001"
+pmid: "29398586"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/29398586/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Prospective pediatric urologic reconstruction cohort; 13 ERAS patients
+      matched 2:1 to 26 historical controls
+    pediatric_eras_relevance: >-
+      Direct pediatric reconstructive-urology ERAS evidence
+    why_selected: >-
+      Landmark pediatric-urology implementation preceding multicenter PURSUE
+      work
+    limitations: >-
+      Very small single-center nonrandomized cohort; reported length-of-stay
+      reduction was not statistically significant
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

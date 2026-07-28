@@ -1,0 +1,15 @@
+meeting_id: 6
+location: Hotel Marriott
+city: Lisbon
+region: null
+country: Portugal
+datetime: "2023-05-31 09:00"
+timezone: Europe/Lisbon
+meeting_url: https://erassociety.org/event/9th-eras-world-congress-may-31st-june-2nd-2023-in-lisbon-portugal/
+translations:
+  en:
+    title: ERAS Pediatrics Subspecialty Session
+    parent_meeting: 9th ERAS World Congress
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

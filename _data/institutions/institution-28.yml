@@ -1,0 +1,16 @@
+institution_id: 28
+name: "Great Ormond Street Hospital for Children"
+organization_type: childrens_hospital
+website: https://www.gosh.nhs.uk
+logo_path: null
+city: "London"
+region: null
+country: "United Kingdom"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "GOSH"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

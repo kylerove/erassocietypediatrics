@@ -1,0 +1,323 @@
+meeting_id: 3
+sessions:
+- session_id: m3-s01
+  session_type: introduction
+  date: '2025-09-17'
+  start_time: '14:00'
+  end_time: '14:05'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: Welcome
+      details: null
+- session_id: m3-s02
+  session_type: introduction
+  date: '2025-09-17'
+  start_time: '14:05'
+  end_time: '14:10'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: Introductions
+      details: null
+- session_id: m3-s03
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '14:10'
+  end_time: '14:15'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Pediatric Surgery (colorectal, pectus, appy, bariatric, oncology)
+      details: null
+- session_id: m3-s04
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '14:15'
+  end_time: '14:20'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 35
+    role: speaker
+  translations:
+    en:
+      title: Urology Protocols (recon, non-recon, stones, gyn)
+      details: null
+- session_id: m3-s05
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '14:20'
+  end_time: '14:25'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: ENT protocol (microtia, cleft palate)
+      details: null
+- session_id: m3-s06
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '14:25'
+  end_time: '14:30'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: Plastics (alveolar bone graft, breast surgery)
+      details: null
+- session_id: m3-s07
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '14:30'
+  end_time: '14:35'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 36
+    role: speaker
+  translations:
+    en:
+      title: ERAS implementation in ambulatory surgery
+      details: null
+- session_id: m3-s08
+  session_type: panel
+  date: '2025-09-17'
+  start_time: '14:35'
+  end_time: '14:50'
+  track: pediatrics
+  location: Sala Lisbona
+  translations:
+    en:
+      title: Panel discussion and Q&A
+      details: null
+- session_id: m3-s09
+  session_type: break
+  date: '2025-09-17'
+  start_time: '14:50'
+  end_time: '15:00'
+  track: pediatrics
+  location: Sala Lisbona
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m3-s10
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '15:00'
+  end_time: '15:10'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 35
+    role: speaker
+  translations:
+    en:
+      title: QI 101 (Kotter's 9 steps, identify stakeholders, obtain buy in)
+      details: null
+- session_id: m3-s11
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '15:10'
+  end_time: '15:25'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 37
+    role: speaker
+  translations:
+    en:
+      title: Error Traps in Implementation
+      details: null
+- session_id: m3-s12
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '15:25'
+  end_time: '15:40'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 38
+    role: speaker
+  translations:
+    en:
+      title: How local context matters for ERAS implementation
+      details: null
+- session_id: m3-s13
+  session_type: panel
+  date: '2025-09-17'
+  start_time: '15:40'
+  end_time: '15:50'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 1
+    role: moderator
+  - contributor_id: 3
+    role: panelist
+  - contributor_id: 39
+    role: panelist
+  - contributor_id: 37
+    role: panelist
+  - contributor_id: 38
+    role: panelist
+  translations:
+    en:
+      title: Panel discussion and Q&A
+      details: null
+- session_id: m3-s14
+  session_type: break
+  date: '2025-09-17'
+  start_time: '15:50'
+  end_time: '16:00'
+  track: pediatrics
+  location: Sala Lisbona
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m3-s15
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '16:00'
+  end_time: '16:10'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: 'Data collection and auditing: Not too much, not too little, just right!'
+      details: null
+- session_id: m3-s16
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '16:10'
+  end_time: '16:20'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Providing feedback to teams (to whom, how much info, and frequency)
+      details: null
+- session_id: m3-s17
+  session_type: panel
+  date: '2025-09-17'
+  start_time: '16:20'
+  end_time: '16:50'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 3
+    role: moderator
+  - contributor_id: 1
+    role: panelist
+  - contributor_id: 2
+    role: panelist
+  - contributor_id: 29
+    role: panelist
+  translations:
+    en:
+      title: Panel discussion
+      details: null
+- session_id: m3-s18
+  session_type: break
+  date: '2025-09-17'
+  start_time: '16:50'
+  end_time: '17:00'
+  track: pediatrics
+  location: Sala Lisbona
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m3-s19
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '17:00'
+  end_time: '17:10'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  - contributor_id: 2
+    role: speaker
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Society Involvement—we need help and international representation consider open nomination for at large members to join our leadership
+      details: null
+- session_id: m3-s20
+  session_type: presentation
+  date: '2025-09-17'
+  start_time: '17:10'
+  end_time: '17:15'
+  track: pediatrics
+  location: Sala Lisbona
+  contributors:
+  - contributor_id: 22
+    role: speaker
+  translations:
+    en:
+      title: White Papers / Guidelines Development
+      details: null
+- session_id: m3-s21
+  session_type: discussion
+  date: '2025-09-17'
+  start_time: '17:15'
+  end_time: '17:30'
+  track: pediatrics
+  location: Sala Lisbona
+  translations:
+    en:
+      title: Q+A and Networking
+      details: null
+- session_id: m3-s22
+  session_type: oral_abstract
+  date: '2025-09-18'
+  track: main-congress
+  location: Sala 500
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Implementation Yields Success — Results of the Enhanced Recovery in Children Undergoing Surgery (ENRICH-US) Randomized Controlled Trial
+      details: null
+- session_id: m3-s23
+  session_type: oral_abstract
+  date: '2025-09-18'
+  track: main-congress
+  location: Sala 500
+  translations:
+    en:
+      title: 'Enhancing Recovery After Surgery (ERAS) in Pediatric Care: Adaptation and Implementation of the STRONGkids Nutritional Screening Tool in Ambulatory Care Setting Before Spinal Fusion Surgery'
+      details: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

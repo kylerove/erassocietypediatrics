@@ -1,0 +1,16 @@
+institution_id: 25
+name: "Montreal Children's Hospital"
+organization_type: childrens_hospital
+website: https://montrealchildrenshospital.ca
+logo_path: null
+city: "Montréal"
+region: "Québec"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Montreal Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

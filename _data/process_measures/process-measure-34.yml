@@ -1,0 +1,10 @@
+process_measure_id: 34
+process_measure_number: 12
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Other
+    process_measure_description: Additional institution-specific postoperative pathway element.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

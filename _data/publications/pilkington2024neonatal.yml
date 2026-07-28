@@ -1,0 +1,26 @@
+publication_id: pilkington2024neonatal
+rank: 2
+title: "Enhanced Recovery After Surgery (ERAS) Society Recommendations for Neonatal Perioperative Care"
+year: 2024
+journal: "JAMA Surgery"
+publication_type: practice_guideline
+doi: "10.1001/jamasurg.2024.2044"
+pmid: "39083294"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/39083294/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      ERAS® Society practice guideline for neonates in NICUs undergoing major
+      noncardiac surgery; 16 recommendations in 11 domains
+    pediatric_eras_relevance: >-
+      Direct pediatric and neonatal ERAS guideline
+    why_selected: >-
+      Most current broad neonatal ERAS guidance and applicable beyond one
+      diagnosis or procedure
+    limitations: >-
+      Evidence quality varied; insufficient evidence prevented recommendations
+      for nasogastric tubes, Foley catheters, and central lines
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

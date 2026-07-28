@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 46
+translations:
+  en:
+    protocol_process_measure_logic_description: steroid admin and ondansetron/granisetron admin on MAR between anesthesia start and stop events
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

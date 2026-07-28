@@ -1,0 +1,10 @@
+process_measure_id: 20
+process_measure_number: 1
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Early extubation
+    process_measure_description: Patient was extubated within timeline specified by protocol
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

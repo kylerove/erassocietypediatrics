@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 72
+translations:
+  en:
+    protocol_process_measure_logic_description: postop RN documents position or activity that indicates out of bed before or on POD 1
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,16 @@
+institution_id: 15
+name: "Emory University School of Medicine"
+organization_type: medical_school
+website: https://med.emory.edu/
+logo_path: null
+city: "Atlanta"
+region: "Georgia"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Emory"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

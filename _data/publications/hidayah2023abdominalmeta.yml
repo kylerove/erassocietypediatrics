@@ -1,0 +1,25 @@
+publication_id: hidayah2023abdominalmeta
+rank: 7
+title: "Enhanced recovery after surgery in children undergoing abdominal surgery: meta-analysis"
+year: 2023
+journal: "BJS Open"
+publication_type: meta_analysis
+doi: "10.1093/bjsopen/zrac147"
+pmid: "36662629"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/36662629/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Meta-analysis of 12 pediatric abdominal-surgery studies
+    pediatric_eras_relevance: >-
+      Direct pediatric abdominal ERAS synthesis
+    why_selected: >-
+      Broad abdominal evidence with multiple databases, random-effects
+      analysis, and pediatric-versus-adolescent subgroup findings
+    limitations: >-
+      Search ended in January 2021; pathways and operations were heterogeneous
+      and predominantly observational
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

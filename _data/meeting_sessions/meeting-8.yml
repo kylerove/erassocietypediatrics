@@ -1,0 +1,89 @@
+meeting_id: 8
+sessions:
+- session_id: m8-s01
+  session_type: other
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 34
+    role: moderator
+  translations:
+    en:
+      title: 'Pediatric Enhanced Recovery Pathways: Lessons Learned and Tips for Successful Implementation'
+      details: null
+- session_id: m8-s04
+  session_type: presentation
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 25
+    role: speaker
+  translations:
+    en:
+      title: 'Pediatric Enhanced Recovery Pathways: Implementation and Outcomes'
+      details: null
+- session_id: m8-s05
+  session_type: presentation
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: 'Preoperative Enhanced Recovery Elements: Evidence and Tips for Success'
+      details: null
+- session_id: m8-s06
+  session_type: presentation
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 26
+    role: speaker
+  translations:
+    en:
+      title: 'Intraoperative Enhanced Recovery Elements: Evidence and Tips for Success'
+      details: null
+- session_id: m8-s03
+  session_type: presentation
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 5
+    role: speaker
+  translations:
+    en:
+      title: 'Postoperative Enhanced Recovery Elements and Pain Control: Evidence and Tips for Success'
+      details: null
+- session_id: m8-s02
+  session_type: presentation
+  date: '2021-10-09'
+  start_time: '07:45'
+  end_time: '08:45'
+  track: pediatric-anesthesia
+  location: Upper 5AB
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: 'Pediatric Enhanced Recovery Pathways: A Surgeon’s Perspective'
+      details: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

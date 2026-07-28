@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 16
+translations:
+  en:
+    protocol_process_measure_logic_description: bath/shower documented by RN within 24 hours of in room, mupirocin [10 doses or home med + 6 doses], CHG 4% [2 doses or home med + 1 dose]
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

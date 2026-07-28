@@ -1,0 +1,23 @@
+contributor_id: 13
+display_name: "Nicholas G. Cost"
+given_name: "Nicholas"
+middle_name: "G."
+family_name: "Cost"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Associate Professor"
+  - "Chair, Pediatric Urology"
+  - "Ponzio Family Chair"
+institution_id:
+  - 1
+  - 2
+email: nicholas.cost@childrenscolorado.org
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/21164
+pubmed_url: https://www.ncbi.nlm.nih.gov/myncbi/1XGVf5M2RIe5i/bibliography/public/
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "NOT APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

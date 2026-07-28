@@ -1,0 +1,13 @@
+resource_id: 4
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/gynecology_eras.pdf
+file_type: application/pdf
+author_date: "2024-08-29"
+translations:
+  en:
+    title: Gynecology ERAS Inpatient Nurse and Patient Education Flyer
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

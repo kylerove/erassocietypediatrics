@@ -117,8 +117,13 @@ module ErasSite
     def validate_protocol(record, path)
       integer_array(record["institution_id"], "institution_id", path, nonempty: true)
       nullable_string(record["contraindications"], "contraindications", path)
-      date_string(record["start_date"], "start_date", path)
-      date_string(record["last_revision_date"], "last_revision_date", path)
+      if record["approved"] == "APPROVED"
+        date_string(record["start_date"], "start_date", path)
+        date_string(record["last_revision_date"], "last_revision_date", path)
+      else
+        nullable_date(record["start_date"], "start_date", path)
+        nullable_date(record["last_revision_date"], "last_revision_date", path)
+      end
       controlled(record["assignment_model"], "assignment_model", Schema::ASSIGNMENT_MODELS, path)
       integer_array(record["surgery_champion_id"], "surgery_champion_id", path)
       integer_array(record["anesthesiology_champion_id"], "anesthesiology_champion_id", path)
@@ -203,9 +208,14 @@ module ErasSite
     end
 
     def validate_meeting(record, path)
-      %w[location city country timezone].each { |key| string(record[key], key, path, blank: false) }
+      if record["approved"] == "APPROVED"
+        %w[location city country timezone].each { |key| string(record[key], key, path, blank: false) }
+        datetime_string(record["datetime"], "datetime", path)
+      else
+        %w[location city country timezone].each { |key| nullable_string(record[key], key, path) }
+        nullable_datetime(record["datetime"], "datetime", path)
+      end
       nullable_string(record["region"], "region", path) if record.key?("region")
-      datetime_string(record["datetime"], "datetime", path)
       timezone(record["timezone"], "timezone", path)
       integer_array(record["contributor_id"], "contributor_id", path) if record.key?("contributor_id")
       integer_array(record["resource_id"], "resource_id", path) if record.key?("resource_id")
@@ -468,6 +478,10 @@ module ErasSite
 
     def nullable_date(value, field, path)
       date_string(value, field, path) unless value.nil?
+    end
+
+    def nullable_datetime(value, field, path)
+      datetime_string(value, field, path) unless value.nil?
     end
 
     def datetime_string(value, field, path)

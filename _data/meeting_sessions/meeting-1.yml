@@ -1,0 +1,222 @@
+meeting_id: 1
+sessions:
+- session_id: m1-s01
+  session_type: introduction
+  date: '2021-06-18'
+  start_time: '08:00'
+  end_time: '08:05'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Introduction
+      details: null
+- session_id: m1-s02
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:05'
+  end_time: '08:15'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: 'ERAS in children: what, why, and how to start?'
+      details: null
+- session_id: m1-s03
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:15'
+  end_time: '08:25'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: ERAS Multidisciplinary Preop Clinic
+      details: null
+- session_id: m1-s04
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:25'
+  end_time: '08:30'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Scheduling ERAS cases tips and tricks
+      details: null
+- session_id: m1-s05
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:30'
+  end_time: '08:35'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: ERAS Research & Quality Improvement
+      details: null
+- session_id: m1-s06
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:35'
+  end_time: '08:40'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Educating families about ERAS
+      details: null
+- session_id: m1-s07
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '08:40'
+  end_time: '08:45'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Preop—What you need to worry about
+      details: null
+- session_id: m1-s08
+  session_type: discussion
+  date: '2021-06-18'
+  start_time: '08:45'
+  end_time: '08:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Q&A
+      details: null
+- session_id: m1-s09
+  session_type: break
+  date: '2021-06-18'
+  start_time: '08:50'
+  end_time: '09:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m1-s10
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '09:00'
+  end_time: '09:15'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: Achieving the intraop goals of ERAS
+      details: null
+- session_id: m1-s11
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '09:15'
+  end_time: '09:30'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: How to approach the in-hospital postop recovery period in an ERAS patient
+      details: null
+- session_id: m1-s12
+  session_type: presentation
+  date: '2021-06-18'
+  start_time: '09:30'
+  end_time: '09:40'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Taking care of the patient in front of you—nursing perspective
+      details: null
+- session_id: m1-s13
+  session_type: discussion
+  date: '2021-06-18'
+  start_time: '09:40'
+  end_time: '09:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Q&A
+      details: null
+- session_id: m1-s14
+  session_type: break
+  date: '2021-06-18'
+  start_time: '09:50'
+  end_time: '10:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m1-s15
+  session_type: panel
+  date: '2021-06-18'
+  start_time: '10:00'
+  end_time: '10:20'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 1
+    role: moderator
+  - contributor_id: 2
+    role: panelist
+  translations:
+    en:
+      title: 'Panel #1: Perioperative pain management'
+      details: null
+- session_id: m1-s16
+  session_type: panel
+  date: '2021-06-18'
+  start_time: '10:20'
+  end_time: '10:40'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 2
+    role: moderator
+  translations:
+    en:
+      title: 'Panel #2: Perioperative fluid management'
+      details: null
+- session_id: m1-s17
+  session_type: discussion
+  date: '2021-06-18'
+  start_time: '10:40'
+  end_time: '10:55'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Q&A
+      details: null
+- session_id: m1-s18
+  session_type: closing
+  date: '2021-06-18'
+  start_time: '10:55'
+  end_time: '11:00'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: Closing Remarks
+      details: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

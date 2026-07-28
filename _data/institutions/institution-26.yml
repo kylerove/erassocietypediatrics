@@ -1,0 +1,16 @@
+institution_id: 26
+name: "McGill University"
+organization_type: university
+website: https://www.mcgill.ca/
+logo_path: null
+city: "Montréal"
+region: "Québec"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "McGill"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,10 @@
+process_measure_id: 14
+process_measure_number: 7
+phase_of_care: intraop
+translations:
+  en:
+    process_measure_label: Laparoscopic or robot-assisted
+    process_measure_description: Procedure was done with minimally-invasive assistance
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

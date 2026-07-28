@@ -1,0 +1,15 @@
+meeting_id: 3
+location: Lingotto Conference Centre
+city: Turin
+region: null
+country: Italy
+datetime: "2025-09-17 14:00"
+timezone: Europe/Rome
+meeting_url: https://erassociety.org/event/11th-eras-world-congress-september-17-19th-2025-turin-italy/
+translations:
+  en:
+    title: ERAS Society Pediatric Forum
+    parent_meeting: 11th ERAS World Congress
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

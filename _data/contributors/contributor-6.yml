@@ -1,0 +1,22 @@
+contributor_id: 6
+display_name: "Martin A. Koyle"
+given_name: "Martin"
+middle_name: "A."
+family_name: "Koyle"
+credentials: "MD, MSc, MMgmt, MBA(cert.), FAAP, FACS, FRCSC, FRCS(Eng.)"
+title:
+  - "Adjunct Professor of Urology"
+  - "Professor Emeritus"
+institution_id:
+  - 7
+  - 8
+email: null
+orcid: null
+professional_profile_url: https://med.umn.edu/urology/news/martin-koyle-md-voted-chairman-elect-american-academy-pediatrics-section-urology
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Koyle+MA%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

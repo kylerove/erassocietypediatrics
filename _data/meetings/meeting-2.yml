@@ -1,0 +1,15 @@
+meeting_id: 2
+location: Zoom
+city: "Aurora"
+region: "Colorado"
+country: "United States of America"
+datetime: "2022-06-17 08:00"
+timezone: America/Denver
+meeting_url: https://ce.childrenscolorado.org/content/eras-society%C2%AE-pediatrics-virtual-meeting
+translations:
+  en:
+    title: ERAS Society Pediatrics Virtual Meeting
+    parent_meeting: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

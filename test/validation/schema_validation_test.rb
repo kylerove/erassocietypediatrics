@@ -77,11 +77,77 @@ class SchemaValidationTest < Minitest::Test
     assert_validation_error(/approved protocols requires nonblank translations\.en\.description/) { validate! }
   end
 
+  def test_protocol_dates_may_be_null_only_while_not_approved
+    build_complete_repository
+    protocol = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
+    content = File.read(protocol)
+                  .sub("start_date: \"2024-01-01\"\nlast_revision_date: \"2026-03-31\"", "start_date: null\nlast_revision_date: null")
+                  .sub("approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"", "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null")
+    File.write(protocol, content)
+
+    join = File.join(@tmpdir, "_data/protocol_process_measures/protocol-process-measure-1.yml")
+    File.write(
+      join,
+      File.read(join).sub(
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
+      )
+    )
+    validate!
+
+    File.write(
+      protocol,
+      File.read(protocol).sub(
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null",
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\""
+      )
+    )
+    assert_validation_error(/start_date must be a quoted YYYY-MM-DD string/) { validate! }
+  end
+
   def test_invalid_iana_timezone_fails
     build_complete_repository
     path = File.join(@tmpdir, "_data/meetings/meeting-1.yml")
     File.write(path, File.read(path).sub("America/Denver", "America/Definitely_Not_A_Zone"))
     assert_validation_error(/does not resolve to a known IANA timezone/) { validate! }
+  end
+
+  def test_meeting_source_unknown_fields_may_be_null_only_while_not_approved
+    build_complete_repository
+    meeting = File.join(@tmpdir, "_data/meetings/meeting-1.yml")
+    content = File.read(meeting)
+                  .sub(
+                    "location: Congress venue\ncity: Denver\nregion: Colorado\ncountry: United States\ndatetime: \"2026-09-17 09:00\"\ntimezone: America/Denver",
+                    "location: null\ncity: null\nregion: null\ncountry: null\ndatetime: null\ntimezone: null"
+                  )
+                  .sub(
+                    "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
+                    "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
+                  )
+    File.write(meeting, content)
+
+    agenda = File.join(@tmpdir, "_data/meeting_sessions/meeting-1.yml")
+    File.write(
+      agenda,
+      File.read(agenda).sub(
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
+      )
+    )
+    validate!
+
+    File.write(
+      meeting,
+      File.read(meeting).sub(
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null",
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\""
+      )
+    )
+    error = assert_validation_error(/location must be a string/) { validate! }
+    assert_match(/city must be a string/, error.message)
+    assert_match(/country must be a string/, error.message)
+    assert_match(/datetime must be a quoted YYYY-MM-DD HH:MM string/, error.message)
+    assert_match(/timezone must be a string/, error.message)
   end
 
   def test_session_translation_rejects_unconfigured_locale_and_liquid

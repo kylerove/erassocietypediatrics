@@ -1,0 +1,23 @@
+contributor_id: 18
+display_name: "James Jaggers"
+given_name: "James"
+middle_name: null
+family_name: "Jaggers"
+credentials: "MD"
+title:
+  - "Professor"
+  - "Barton-Elliman Chair and Chief, Pediatric Cardiac Surgery"
+  - "Co-Medical Director, Heart Institute"
+institution_id:
+  - 1
+  - 2
+email: james.jaggers@cuanschutz.edu
+orcid: "0000-0003-2934-3368"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/10729
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Jaggers+J%5BAuthor%5D
+translations:
+  en:
+    specialty: "Congenital Cardiothoracic Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

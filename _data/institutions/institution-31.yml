@@ -1,0 +1,16 @@
+institution_id: 31
+name: "Children's Mercy Kansas City"
+organization_type: childrens_hospital
+website: https://www.childrensmercy.org/
+logo_path: null
+city: "Kansas City"
+region: "Missouri"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Children's Mercy"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

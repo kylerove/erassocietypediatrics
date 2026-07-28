@@ -1,0 +1,13 @@
+resource_id: 30
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_patient_checklist_pediatric_surgery_chco_spanish.pdf
+file_type: application/pdf
+author_date: "2020-01-09"
+translations:
+  en:
+    title: ERAS Patient Checklist (Pediatric Surgery, Spanish)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

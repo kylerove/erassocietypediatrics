@@ -1,0 +1,16 @@
+institution_id: 7
+name: "University of Minnesota Medical School"
+organization_type: medical_school
+website: https://med.umn.edu/
+logo_path: null
+city: "Minneapolis"
+region: "Minnesota"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "University of Minnesota"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

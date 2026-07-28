@@ -1,0 +1,10 @@
+process_measure_id: 12
+process_measure_number: 5
+phase_of_care: intraop
+translations:
+  en:
+    process_measure_label: Intraop normothermia
+    process_measure_description: Patient kept between 36–37.9˚C between procedure start and stop times
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

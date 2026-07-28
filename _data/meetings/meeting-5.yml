@@ -1,0 +1,15 @@
+meeting_id: 5
+location: Hotel Meliá Castilla — Doblón
+city: Madrid
+region: null
+country: Spain
+datetime: "2022-06-01 13:00"
+timezone: Europe/Madrid
+meeting_url: https://erassociety.org/event/eras-2022-congress-in-madrid/
+translations:
+  en:
+    title: ERAS Pediatrics Break Out Session
+    parent_meeting: 8th ERAS World Congress
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

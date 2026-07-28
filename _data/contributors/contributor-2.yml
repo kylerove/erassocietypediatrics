@@ -1,0 +1,22 @@
+contributor_id: 2
+display_name: "Megan A. Brockel"
+given_name: "Megan"
+middle_name: "A."
+family_name: "Brockel"
+credentials: "MD"
+title:
+  - "Professor"
+  - "Co-Chair, Children's Hospital Colorado ERAS Committee"
+institution_id:
+  - 1
+  - 2
+email: megan.brockel@childrenscolorado.org
+orcid: "0000-0002-5420-5795"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/19763
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Brockel+MA%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

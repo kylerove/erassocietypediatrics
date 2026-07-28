@@ -1,0 +1,125 @@
+meeting_id: 5
+sessions:
+- session_id: m5-s01
+  session_type: introduction
+  date: '2022-06-01'
+  start_time: '13:00'
+  end_time: '13:15'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 5
+    role: chair
+  translations:
+    en:
+      title: Introduction and overview of pediatric ERAS
+      details: null
+- session_id: m5-s02
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '13:15'
+  end_time: '13:45'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 5
+    role: speaker
+  translations:
+    en:
+      title: Incorporating ERAS elements to pediatrics
+      details: null
+- session_id: m5-s03
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '13:45'
+  end_time: '14:15'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: ERAS for pediatric urologic surgery
+      details: null
+- session_id: m5-s04
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '14:15'
+  end_time: '14:45'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 24
+    role: speaker
+  translations:
+    en:
+      title: ERAS for pediatric general surgery
+      details: null
+- session_id: m5-s05
+  session_type: discussion
+  date: '2022-06-01'
+  start_time: '14:45'
+  end_time: '15:00'
+  track: pediatrics
+  location: Doblón
+  translations:
+    en:
+      title: Questions and discussion
+      details: null
+- session_id: m5-s06
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '15:00'
+  end_time: '15:30'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 22
+    role: speaker
+  translations:
+    en:
+      title: ERAS for neonatal surgery
+      details: null
+- session_id: m5-s07
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '15:30'
+  end_time: '16:00'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Pain management for pediatric ERAS
+      details: null
+- session_id: m5-s08
+  session_type: presentation
+  date: '2022-06-01'
+  start_time: '16:00'
+  end_time: '16:30'
+  track: pediatrics
+  location: Doblón
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: ERAS for pediatric orthopedic surgery
+      details: null
+- session_id: m5-s09
+  session_type: discussion
+  date: '2022-06-01'
+  start_time: '16:30'
+  end_time: '17:00'
+  track: pediatrics
+  location: Doblón
+  translations:
+    en:
+      title: Questions, discussion and future directions
+      details: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

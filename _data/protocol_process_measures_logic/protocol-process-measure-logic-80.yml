@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 80
+translations:
+  en:
+    protocol_process_measure_logic_description: crystalloid fluid order by non-anesthesia provider discontinued or TKOed [< 20 mL/hr] prior to end of POD 2, if patient is discharged prior to or on POD 2, then measure is met
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

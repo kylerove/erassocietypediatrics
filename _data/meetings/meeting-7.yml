@@ -1,0 +1,15 @@
+meeting_id: 7
+location: Hotel IPV Palace Málaga
+city: Málaga
+region: null
+country: Spain
+datetime: "2024-09-18 13:30"
+timezone: Europe/Madrid
+meeting_url: https://erassociety.org/event/10th-eras-world-congress-september-18-20th-2024-malaga-spain/
+translations:
+  en:
+    title: ERAS Pediatrics Subspecialty Session
+    parent_meeting: 10th ERAS World Congress
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

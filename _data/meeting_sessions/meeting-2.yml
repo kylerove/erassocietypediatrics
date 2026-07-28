@@ -1,0 +1,251 @@
+meeting_id: 2
+sessions:
+- session_id: m2-s01
+  session_type: introduction
+  date: '2022-06-17'
+  start_time: '08:00'
+  end_time: '08:15'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Welcome & Schedule Overview
+      details: null
+- session_id: m2-s02
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '08:15'
+  end_time: '08:25'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: 'Patient Reported Outcome Measures: How to Integrate Into Practice'
+      details: null
+- session_id: m2-s03
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '08:25'
+  end_time: '08:35'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 27
+    role: speaker
+  translations:
+    en:
+      title: ERAS For Ambulatory Surgery
+      details: null
+- session_id: m2-s04
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '08:35'
+  end_time: '08:45'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 23
+    role: speaker
+  translations:
+    en:
+      title: Financial Impact of ERAS Implementation
+      details: null
+- session_id: m2-s05
+  session_type: discussion
+  date: '2022-06-17'
+  start_time: '08:45'
+  end_time: '08:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Open Q&A
+      details: null
+- session_id: m2-s06
+  session_type: break
+  date: '2022-06-17'
+  start_time: '08:50'
+  end_time: '09:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m2-s07
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '09:00'
+  end_time: '09:15'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 22
+    role: speaker
+  translations:
+    en:
+      title: Developing ERAS Guidelines for Pediatric Surgery
+      details: null
+- session_id: m2-s08
+  session_type: panel
+  date: '2022-06-17'
+  start_time: '09:15'
+  end_time: '09:45'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 4
+    role: moderator
+  translations:
+    en:
+      title: Pediatrics ERAS Implementation
+      details: Implementation experience, barriers, coordination, engaging skeptics, and sustaining momentum were planning themes.
+- session_id: m2-s09
+  session_type: discussion
+  date: '2022-06-17'
+  start_time: '09:45'
+  end_time: '09:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Open Q&A
+      details: null
+- session_id: m2-s10
+  session_type: break
+  date: '2022-06-17'
+  start_time: '09:50'
+  end_time: '10:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m2-s11
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '10:00'
+  end_time: '10:15'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 5
+    role: speaker
+  translations:
+    en:
+      title: Presidential Address
+      details: null
+- session_id: m2-s12
+  session_type: panel
+  date: '2022-06-17'
+  start_time: '10:15'
+  end_time: '10:45'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 25
+    role: panelist
+  - contributor_id: 26
+    role: panelist
+  translations:
+    en:
+      title: Multimodal Analgesia Panel
+      details: Planning themes included new blocks, liposomal bupivacaine, gabapentin, resistant surgical teams, and continuity of pain care from intraoperative through home.
+- session_id: m2-s13
+  session_type: discussion
+  date: '2022-06-17'
+  start_time: '10:45'
+  end_time: '10:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Open Q&A
+      details: null
+- session_id: m2-s14
+  session_type: break
+  date: '2022-06-17'
+  start_time: '10:50'
+  end_time: '11:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m2-s15
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '11:00'
+  end_time: '11:10'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: 'ERAS and Data Science: How to Practically Make It Work'
+      details: Defining data science, using available resources to audit ERAS protocols, and starting small without a dedicated analytics team.
+- session_id: m2-s16
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '11:10'
+  end_time: '11:20'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Nursing and Advanced Practitioner Providers Are Key Stakeholders in ERAS
+      details: Roles in implementation and change management and barriers for nursing and APPs across clinic, OR, and inpatient settings.
+- session_id: m2-s17
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '11:20'
+  end_time: '11:30'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 24
+    role: speaker
+  translations:
+    en:
+      title: Recent Pediatrics ERAS Literature Highlights
+      details: null
+- session_id: m2-s18
+  session_type: presentation
+  date: '2022-06-17'
+  start_time: '11:30'
+  end_time: '11:45'
+  track: main
+  location: Zoom
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Research Updates in Pediatrics ERAS
+      details: null
+- session_id: m2-s19
+  session_type: discussion
+  date: '2022-06-17'
+  start_time: '11:45'
+  end_time: '11:50'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Open Q&A
+      details: null
+- session_id: m2-s20
+  session_type: closing
+  date: '2022-06-17'
+  start_time: '11:50'
+  end_time: '12:00'
+  track: main
+  location: Zoom
+  translations:
+    en:
+      title: Closing Remarks & Evaluation Overview
+      details: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

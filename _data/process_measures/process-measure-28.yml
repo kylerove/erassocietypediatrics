@@ -1,0 +1,10 @@
+process_measure_id: 28
+process_measure_number: 9
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Postop opioid minimization
+    process_measure_description: Received < 0.15 mg/kg/day IV morphine equivalents over POD 0 after PACU to POD 3 through midnight
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

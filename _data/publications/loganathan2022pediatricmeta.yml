@@ -1,0 +1,26 @@
+publication_id: loganathan2022pediatricmeta
+rank: 4
+title: "Implementation and outcomes of enhanced recovery protocols in pediatric surgery: a systematic review and meta-analysis"
+year: 2022
+journal: "Pediatric Surgery International"
+publication_type: systematic_review_and_meta_analysis
+doi: "10.1007/s00383-021-05008-8"
+pmid: "34524519"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/34524519/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Sixteen studies and 1,723 pediatric patients across surgical settings
+    pediatric_eras_relevance: >-
+      Broad direct pediatric ERAS synthesis
+    why_selected: >-
+      Broad quantitative synthesis reporting shorter length of stay, earlier
+      feeding, and reduced opioids without increased complications or
+      readmissions
+    limitations: >-
+      Substantial heterogeneity in operations, pathway elements, adherence, and
+      mostly nonrandomized source studies limits causal certainty
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

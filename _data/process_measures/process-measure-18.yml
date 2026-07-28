@@ -1,0 +1,10 @@
+process_measure_id: 18
+process_measure_number: 11
+phase_of_care: intraop
+translations:
+  en:
+    process_measure_label: Neuromuscular blockade reversal
+    process_measure_description: Received neuromuscular blockade reversal defined by protocol
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

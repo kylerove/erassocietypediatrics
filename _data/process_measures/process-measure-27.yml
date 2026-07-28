@@ -1,0 +1,10 @@
+process_measure_id: 27
+process_measure_number: 8
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Early D/C of excess drains
+    process_measure_description: Any excess drains were removed by POD indicated by protocol
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

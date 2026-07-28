@@ -1,0 +1,22 @@
+contributor_id: 12
+display_name: "Heiko Yang"
+given_name: "Heiko"
+middle_name: null
+family_name: "Yang"
+credentials: "MD, PhD"
+title:
+  - "Assistant Professor"
+institution_id:
+  - 2
+  - 18
+  - 1
+email: heiko.yang@cuanschutz.edu
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/39779
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Yang+H%5BAuthor%5D+urology+stone
+translations:
+  en:
+    specialty: "Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

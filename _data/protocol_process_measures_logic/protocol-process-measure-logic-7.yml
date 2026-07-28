@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 7
+translations:
+  en:
+    protocol_process_measure_logic_description: no hyper/hypoosmotic bowel prep admins on MAR in 36 hours prior to in room event and preop RN documents home regimen performed without special changes [if applicable]
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

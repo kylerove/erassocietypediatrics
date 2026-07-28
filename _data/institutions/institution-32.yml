@@ -1,0 +1,16 @@
+institution_id: 32
+name: "McGovern Medical School at UTHealth Houston"
+organization_type: medical_school
+website: https://med.uth.edu/
+logo_path: null
+city: "Houston"
+region: "Texas"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "McGovern Medical School"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,20 @@
+contributor_id: 24
+display_name: "Kurt F. Heiss"
+given_name: "Kurt"
+middle_name: "F."
+family_name: "Heiss"
+credentials: "MD"
+title:
+  - "Professor of Surgery Emeritus"
+institution_id:
+  - 15
+email: null
+orcid: null
+professional_profile_url: https://med.emory.edu/departments/surgery/specialties-and-programs/pediatric-surgery/faculty.html
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Heiss+KF%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

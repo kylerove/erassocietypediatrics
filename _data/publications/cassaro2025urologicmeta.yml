@@ -1,0 +1,25 @@
+publication_id: cassaro2025urologicmeta
+rank: 8
+title: "Enhanced recovery after urological reconstructive surgery in pediatric patients: a systematic review and meta-analysis"
+year: 2025
+journal: "Pediatric Surgery International"
+publication_type: systematic_review_and_meta_analysis
+doi: "10.1007/s00383-025-06017-7"
+pmid: "40205204"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/40205204/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Ten studies and 1,410 pediatric reconstructive-urology patients
+    pediatric_eras_relevance: >-
+      Direct pediatric reconstructive-urology ERAS synthesis
+    why_selected: >-
+      Most current quantitative synthesis aligned with the site's
+      pediatric-urology protocols
+    limitations: >-
+      Abstract describes a PubMed-only search; pooled studies were heterogeneous
+      and largely nonrandomized
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

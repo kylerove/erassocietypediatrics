@@ -1,0 +1,13 @@
+resource_id: 36
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_cheat_sheet_colorectal.pdf
+file_type: application/pdf
+author_date: "2019-11-15"
+translations:
+  en:
+    title: ERAS Cheat Sheet (Colorectal)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

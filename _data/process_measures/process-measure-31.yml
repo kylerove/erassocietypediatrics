@@ -1,0 +1,10 @@
+process_measure_id: 31
+process_measure_number: 1
+phase_of_care: home
+translations:
+  en:
+    process_measure_label: Opioid prescription
+    process_measure_description: Followed protocol-driven indications for outpatient opioid prescription at discharge
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

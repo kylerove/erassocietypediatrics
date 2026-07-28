@@ -1,0 +1,16 @@
+institution_id: 30
+name: "Seattle Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.seattlechildrens.org/
+logo_path: null
+city: "Seattle"
+region: "Washington"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Seattle Children's"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

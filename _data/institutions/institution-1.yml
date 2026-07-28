@@ -1,0 +1,16 @@
+institution_id: 1
+name: "Children's Hospital Colorado"
+organization_type: childrens_hospital
+website: https://www.childrenscolorado.org/
+logo_path: null
+city: "Aurora"
+region: "Colorado"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "CHCO"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 89
+translations:
+  en:
+    protocol_process_measure_logic_description: no opioid totals above threshold during initial postoperative period
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

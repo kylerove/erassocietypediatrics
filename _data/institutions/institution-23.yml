@@ -1,0 +1,16 @@
+institution_id: 23
+name: "Cincinnati Children's Hospital Medical Center"
+organization_type: childrens_hospital
+website: https://www.cincinnatichildrens.org
+logo_path: null
+city: "Cincinnati"
+region: "Ohio"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "CCHMC"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

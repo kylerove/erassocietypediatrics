@@ -1,0 +1,10 @@
+process_measure_id: 5
+process_measure_number: 5
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Preop medications
+    process_measure_description: Patient received indicated preoperative medications for the specific ERAS protocol
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

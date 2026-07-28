@@ -1,0 +1,16 @@
+institution_id: 4
+name: "Northwestern University Feinberg School of Medicine"
+organization_type: medical_school
+website: https://www.feinberg.northwestern.edu/
+logo_path: null
+city: "Chicago"
+region: "Illinois"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Northwestern"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,13 @@
+resource_id: 40
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_patient_handout_colorectal_chco.pdf
+file_type: application/pdf
+author_date: "2019-11-15"
+translations:
+  en:
+    title: ERAS Patient Handout (Colorectal)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

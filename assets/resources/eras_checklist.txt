@@ -1,0 +1,27 @@
+ERAS Checklist
+
+[ ] sponsors
+[ ] surgeon champion(s)
+[ ] anesthesiology champion(s)
+[ ] meet, find alignment and get buy in
+    - periop nursing (clinic, preop, OR, PACU, floor)
+    - surgeons
+    - anesthesiology
+    - periop leadership
+    - acute pain service
+    - any co-managing services
+[ ] process map
+
+[ ] decide what patients/surgeries
+    - need to have sufficient volume for team to become aquainted with the protocol
+
+[ ] patient facing materials / handouts / communications
+[ ] align preop drink with NPO instructions, any team members communicating with family preoperatively
+[ ] document and standardize preop ERAS teaching, set expectations for pain, diet, movement, recovery
+
+[ ] decide how to idenfify ERAS cases (opt in vs opt out)
+[ ] order sets
+[ ] standardized preop education documentation
+    - consider leveraging EMR to track
+    - embed discrete data to track education, preop drink, postop cares within standard of care workflows
+    - create report to audit key process measures

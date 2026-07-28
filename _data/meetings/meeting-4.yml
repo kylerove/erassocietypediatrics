@@ -1,0 +1,15 @@
+meeting_id: 4
+location: Suntec Singapore Convention & Exhibition Centre — Room 324, Level 3
+city: Singapore
+region: null
+country: Singapore
+datetime: "2026-05-14 14:00"
+timezone: Asia/Singapore
+meeting_url: https://erassociety.org/event/12th-eras-world-congress-14-16th-may-2026-singapore/
+translations:
+  en:
+    title: ERAS Society Paediatrics Forum
+    parent_meeting: 12th ERAS World Congress
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

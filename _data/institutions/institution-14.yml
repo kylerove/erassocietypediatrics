@@ -1,0 +1,16 @@
+institution_id: 14
+name: "University of Rochester Medical Center"
+organization_type: academic_medical_center
+website: https://www.urmc.rochester.edu/
+logo_path: null
+city: "Rochester"
+region: "New York"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "URMC"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

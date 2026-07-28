@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 14
+translations:
+  en:
+    protocol_process_measure_logic_description: aprepitant admin on MAR between in preop and out of room events [with 24 hour lookback]
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

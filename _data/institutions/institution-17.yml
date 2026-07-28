@@ -1,0 +1,16 @@
+institution_id: 17
+name: "Ariadne Labs"
+organization_type: research_institute
+website: https://www.ariadnelabs.org/
+logo_path: null
+city: "Boston"
+region: "Massachusetts"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Ariadne Labs"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

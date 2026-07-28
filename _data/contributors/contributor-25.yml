@@ -1,0 +1,23 @@
+contributor_id: 25
+display_name: "Nicholas E. Burjek"
+given_name: "Nicholas"
+middle_name: "E."
+family_name: "Burjek"
+credentials: "MD"
+title:
+  - "Medical Director, Spine Surgery Anesthesia"
+  - "Attending Physician, Anesthesiology"
+  - "Associate Professor of Anesthesiology"
+institution_id:
+  - 3
+  - 4
+email: NBurjek@luriechildrens.org
+orcid: "0000-0003-0564-3120"
+professional_profile_url: https://www.luriechildrens.org/en/doctors/burjek-nicholas-e-3784/
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,16 @@
+institution_id: 11
+name: "Children's Hospital of Richmond at VCU"
+organization_type: childrens_hospital
+website: https://www.chrichmond.org/
+logo_path: null
+city: "Richmond"
+region: "Virginia"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "CHoR at VCU"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

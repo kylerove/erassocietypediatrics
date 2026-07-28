@@ -1,0 +1,13 @@
+resource_id: 5
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/colorectal_no_colostomy_psarp.pdf
+file_type: application/pdf
+author_date: "2026-06-16"
+translations:
+  en:
+    title: PSARP ERAS Inpatient Nurse and Patient Education Flyer (No Colostomy)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

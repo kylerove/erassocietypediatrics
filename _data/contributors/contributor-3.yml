@@ -1,0 +1,24 @@
+contributor_id: 3
+display_name: "Mehul V. Raval"
+given_name: "Mehul"
+middle_name: "V."
+family_name: "Raval"
+credentials: "MD, MS, FAAP, FACS"
+title:
+  - "Professor of Surgery and Pediatrics"
+  - "Division Head, Pediatric Surgery"
+  - "Vice Chair, Quality and Safety"
+  - "Orvar Swenson Chair"
+institution_id:
+  - 3
+  - 4
+email: mraval@luriechildrens.org
+orcid: "0000-0002-9530-2233"
+professional_profile_url: https://www.luriechildrens.org/en/doctors/raval-mehul-v/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Raval+MV%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

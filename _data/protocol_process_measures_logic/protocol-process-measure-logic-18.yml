@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 18
+translations:
+  en:
+    protocol_process_measure_logic_description: prior to 1/1/2026, bath/shower documented by RN within 24 hours of in room, after 1/1/2026 bath/shower and preop CHG 2% wipe [if indicated]
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

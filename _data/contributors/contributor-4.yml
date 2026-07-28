@@ -1,0 +1,20 @@
+contributor_id: 4
+display_name: "Jessica A. George"
+given_name: "Jessica"
+middle_name: "A."
+family_name: "George"
+credentials: "MD"
+title:
+  - "Assistant Professor of Anesthesiology and Critical Care Medicine"
+institution_id:
+  - 5
+email: jgeorg24@jhmi.edu
+orcid: "0000-0002-8542-9521"
+professional_profile_url: https://anesthesiology.hopkinsmedicine.org/faculty/jessica-george/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=%22Jessica+George%22+pediatric+anesthesia
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

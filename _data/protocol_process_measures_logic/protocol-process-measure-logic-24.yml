@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 24
+translations:
+  en:
+    protocol_process_measure_logic_description: long-acting analgesia admin on MAR between in room and out of room events or anesthesia documentation of either neuraxial or appropriate peripheral nerve block
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

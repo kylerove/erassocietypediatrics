@@ -1,0 +1,16 @@
+institution_id: 10
+name: "Örebro University"
+organization_type: university
+website: https://www.oru.se/english/
+logo_path: null
+city: "Örebro"
+region: null
+country: "Sweden"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Örebro University"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,16 @@
+institution_id: 5
+name: "Johns Hopkins University School of Medicine"
+organization_type: medical_school
+website: https://www.hopkinsmedicine.org/som/
+logo_path: null
+city: "Baltimore"
+region: "Maryland"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Johns Hopkins"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

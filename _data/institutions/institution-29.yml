@@ -1,0 +1,16 @@
+institution_id: 29
+name: "UC Davis Children's Hospital"
+organization_type: childrens_hospital
+website: https://health.ucdavis.edu/children/
+logo_path: null
+city: "Sacramento"
+region: "California"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "UC Davis Children's Hospital"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

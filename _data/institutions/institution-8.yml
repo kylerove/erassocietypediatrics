@@ -1,0 +1,16 @@
+institution_id: 8
+name: "University of Toronto"
+organization_type: university
+website: https://www.utoronto.ca/
+logo_path: null
+city: "Toronto"
+region: "Ontario"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "University of Toronto"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

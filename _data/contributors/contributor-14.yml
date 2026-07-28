@@ -1,0 +1,22 @@
+contributor_id: 14
+display_name: "Jonathan Roach"
+given_name: "Jonathan"
+middle_name: null
+family_name: "Roach"
+credentials: "MD"
+title:
+  - "Associate Professor"
+  - "Medical Director of Surgical Informatics"
+institution_id:
+  - 1
+  - 2
+email: jonathan.roach@childrenscolorado.org
+orcid: "0000-0001-6648-6160"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/22701
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Roach+JP%5BAuthor%5D+pediatric+surgery
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,20 @@
+guideline_id: 2
+author_id:
+  - 30
+  - 33
+  - 22
+year: 2024
+url: https://pubmed.ncbi.nlm.nih.gov/39083294/
+resource_id: []
+publication_id: pilkington2024neonatal
+translations:
+  en:
+    title: >-
+      Enhanced Recovery After Surgery (ERAS) Society Recommendations for
+      Neonatal Perioperative Care
+    description: >-
+      ERAS® Society practice guideline for neonates in NICUs undergoing major
+      noncardiac surgery; 16 recommendations in 11 domains.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -201,6 +201,7 @@ module FixtureRepository
       translations:
         en:
           title: Example pediatric meeting
+          parent_meeting: Example annual congress
       approved: "APPROVED"
       reviewer_id: 1
       review_date: "2026-07-15"

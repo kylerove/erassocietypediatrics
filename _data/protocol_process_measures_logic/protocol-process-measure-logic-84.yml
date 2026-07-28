@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 84
+translations:
+  en:
+    protocol_process_measure_logic_description: remove urinary catheter by or on POD 1
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

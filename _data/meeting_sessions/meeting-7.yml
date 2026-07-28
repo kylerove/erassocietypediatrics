@@ -1,0 +1,175 @@
+meeting_id: 7
+sessions:
+- session_id: m7-s01
+  session_type: introduction
+  date: '2024-09-18'
+  start_time: '13:30'
+  end_time: '13:40'
+  track: pediatrics
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Introduction / Welcome ERAS Pediatrics update
+      details: null
+- session_id: m7-s02
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '13:40'
+  end_time: '13:55'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 29
+    role: speaker
+  translations:
+    en:
+      title: Appendectomy
+      details: null
+- session_id: m7-s03
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '13:55'
+  end_time: '14:10'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 30
+    role: speaker
+  translations:
+    en:
+      title: 'Neonatal ERAS Guidelines: Facilitating Unit-Wide Implementation'
+      details: null
+- session_id: m7-s04
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '14:10'
+  end_time: '14:25'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 28
+    role: speaker
+  translations:
+    en:
+      title: NUSS / Thoracotomy Updates
+      details: null
+- session_id: m7-s05
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '14:25'
+  end_time: '14:40'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 31
+    role: speaker
+  translations:
+    en:
+      title: Pediatric ERAS in South America
+      details: null
+- session_id: m7-s06
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '14:40'
+  end_time: '14:55'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 32
+    role: speaker
+  translations:
+    en:
+      title: Cleft Palate ERAS Update
+      details: null
+- session_id: m7-s07
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '14:55'
+  end_time: '15:10'
+  track: 'Session 1: Protocol Development'
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: Outpatient ERAS Updates
+      details: null
+- session_id: m7-s08
+  session_type: break
+  date: '2024-09-18'
+  start_time: '15:10'
+  end_time: '15:25'
+  track: 'Session 1: Protocol Development'
+  translations:
+    en:
+      title: Break / Networking
+      details: null
+- session_id: m7-s09
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '15:25'
+  end_time: '15:35'
+  track: 'Session 2: Anesthesiology'
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Intraoperative Fluid Management In Children
+      details: null
+- session_id: m7-s10
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '15:35'
+  end_time: '15:55'
+  track: 'Session 2: Anesthesiology'
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Multimodal Anesthesia / Pain Adjuncts
+      details: null
+- session_id: m7-s11
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '15:55'
+  end_time: '16:20'
+  track: 'Session 3: The Future'
+  contributors:
+  - contributor_id: 19
+    role: speaker
+  translations:
+    en:
+      title: 'ERAS in Congenital Cardiac Surgery: An Implementation Odyssey'
+      details: null
+- session_id: m7-s12
+  session_type: presentation
+  date: '2024-09-18'
+  start_time: '16:20'
+  end_time: '16:35'
+  track: 'Session 3: The Future'
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: Rapidly Evaluating The Uptake of ERAS Protocols
+      details: null
+- session_id: m7-s13
+  session_type: panel
+  date: '2024-09-18'
+  start_time: '16:35'
+  end_time: '17:00'
+  track: pediatrics
+  contributors:
+  - contributor_id: 2
+    role: panelist
+  - contributor_id: 1
+    role: panelist
+  - contributor_id: 4
+    role: panelist
+  translations:
+    en:
+      title: Panel Discussion Networking
+      details: What are unmet needs; what are solutions to known barriers; research questions.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

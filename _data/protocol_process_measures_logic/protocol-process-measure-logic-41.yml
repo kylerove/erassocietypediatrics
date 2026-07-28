@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 41
+translations:
+  en:
+    protocol_process_measure_logic_description: minimally-invasive assistance was documented on the surgical log
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

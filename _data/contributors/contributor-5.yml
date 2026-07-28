@@ -1,0 +1,21 @@
+contributor_id: 5
+display_name: "Andrew D. Franklin"
+given_name: "Andrew"
+middle_name: "D."
+family_name: "Franklin"
+credentials: "MD, MBA"
+title:
+  - "Associate Professor"
+  - "Medical Director, Pediatric Acute Pain Service"
+institution_id:
+  - 6
+email: andrew.franklin@vumc.org
+orcid: null
+professional_profile_url: https://www.vumc.org/anesthesiology/person/andrew-franklin-md-mba
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Franklin+AD%5BAuthor%5D+pediatric
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

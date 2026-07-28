@@ -204,7 +204,13 @@ module ErasSite
       Array(published["meetings"]).each do |meeting|
         localized = meeting.dig("translations", lang)
         next unless localized
-        description = [meeting["location"], meeting["city"], meeting["country"], meeting["datetime"]].compact.join(", ")
+        description = [
+          localized["parent_meeting"],
+          meeting["location"],
+          meeting["city"],
+          meeting["country"],
+          meeting["datetime"]
+        ].compact.join(", ")
         records << search_record(localized.fetch("title"), description, meeting["eras_url"], "meeting-#{meeting['eras_id']}", translation["meetings"])
       end
       Array(published["guidelines"]).each do |guideline|

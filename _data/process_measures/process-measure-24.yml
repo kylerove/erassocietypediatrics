@@ -1,0 +1,10 @@
+process_measure_id: 24
+process_measure_number: 5
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Early mobilization
+    process_measure_description: Patient was documented to be out of bed by specific POD
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

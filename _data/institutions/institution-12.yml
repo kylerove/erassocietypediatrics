@@ -1,0 +1,16 @@
+institution_id: 12
+name: "University of Calgary"
+organization_type: university
+website: https://www.ucalgary.ca/
+logo_path: null
+city: "Calgary"
+region: "Alberta"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "University of Calgary"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

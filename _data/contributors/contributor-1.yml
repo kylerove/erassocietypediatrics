@@ -1,0 +1,26 @@
+contributor_id: 1
+display_name: "Kyle O. Rove"
+given_name: "Kyle"
+middle_name: "O."
+family_name: "Rove"
+credentials: "MD"
+title:
+  - "Associate Professor"
+  - "Medical Director of Surgical Informatics"
+  - "Medical Director of Surgical Quality and Safety"
+  - "NSQIP-P Surgeon Champion"
+  - "Program Director, Pediatric Urology Fellowship "
+  - "Co-Chair, Children's Hospital Colorado ERAS Committee"
+institution_id:
+  - 1
+  - 2
+email: kyle.rove@childrenscolorado.org
+orcid: "0000-0002-2323-4139"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/27770
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Rove+KO%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,23 @@
+contributor_id: 17
+display_name: "José L. Díaz-Mirón"
+given_name: "José"
+middle_name: "L."
+family_name: "Díaz-Mirón"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Assistant Professor of Surgery"
+  - "Director, Clínica de Cirugía Pediátrica"
+  - "Associate Program Director, Pediatric Surgery Fellowship"
+institution_id:
+  - 1
+  - 2
+email: jose.diaz-miron@cuanschutz.edu
+orcid: "0000-0002-9947-5932"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/29452
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Diaz-Miron+J%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

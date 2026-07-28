@@ -74,7 +74,10 @@ module ErasSite
       "contributors" => { "specialty" => :string_or_null },
       "resources" => { "title" => :string_or_null },
       "guidelines" => { "title" => :string_or_null, "description" => :string_or_null },
-      "meetings" => { "title" => :string_or_null },
+      "meetings" => {
+        "title" => :string_or_null,
+        "parent_meeting" => :string_or_null
+      },
       "publications" => {
         "population_and_design" => :string_or_null,
         "pediatric_eras_relevance" => :string_or_null,

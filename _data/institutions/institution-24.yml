@@ -1,0 +1,16 @@
+institution_id: 24
+name: "Johns Hopkins Children's Center"
+organization_type: childrens_hospital
+website: https://www.hopkinsmedicine.org/johns-hopkins-childrens-center/
+logo_path: null
+city: "Baltimore"
+region: "Maryland"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Johns Hopkins Children's Center"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,10 @@
+process_measure_id: 33
+process_measure_number: 13
+phase_of_care: intraop
+translations:
+  en:
+    process_measure_label: Other
+    process_measure_description: Additional institution-specific intraoperative pathway element.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -39,6 +39,17 @@ class TranslationsTest < Minitest::Test
     assert_validation_error(/missing key.*description/) { validate! }
   end
 
+  def test_meeting_parent_title_is_required_and_may_be_null
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/meetings/meeting-1.yml")
+    content = File.read(path)
+    File.write(path, content.sub("    parent_meeting: Example annual congress\n", ""))
+    assert_validation_error(/missing key.*parent_meeting/) { validate! }
+
+    File.write(path, content.sub("parent_meeting: Example annual congress", "parent_meeting: null"))
+    validate!
+  end
+
   def test_entity_translation_siblings_preserve_null_state_and_array_shape
     build_complete_repository
     path = File.join(@tmpdir, "_data/protocols/protocol-1.yml")

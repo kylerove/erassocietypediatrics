@@ -133,7 +133,7 @@ These images are iteration references, not implementation acceptance. Structural
 ### Meetings
 
 - Generate meeting listings and detail pages from canonical files under `_data/meetings/`, with an optional approved per-meeting agenda file under `_data/meeting_sessions/`.
-- Render the agenda as a semantic ordered timeline in YAML source order. Each session shows its supplied local time or time range, the active locale's source-faithful title and optional Markdown details, linked contributors with their session roles, and optional session-specific resources. Meeting titles and each session's title and details follow the entity-translation contract.
+- Render the agenda as a semantic ordered timeline in YAML source order. Each session shows its supplied local time or time range, the active locale's source-faithful title and optional Markdown details, linked contributors with their session roles, and optional session-specific resources. Meeting titles, optional parent-meeting titles, and each session's title and details follow the entity-translation contract.
 - Resolve contributor names, credentials, institutions, and profile links from canonical files under `_data/contributors/`; do not duplicate person display data in agenda YAML.
 - Render meeting and session times in the meeting's required IANA timezone and label that timezone once with the agenda. When a session has no supplied time, retain its authored position and show `Time not listed` rather than inventing a time.
 - Never sort, merge, or correct sessions from their clock values. Overlapping, repeated, missing, or nonchronological times do not block a build; YAML list order is the display order.
@@ -379,7 +379,7 @@ Publication filenames use the exact case-sensitive BibTeX citekey, for example `
 | Contributor | `specialty` |
 | Resource | `title` |
 | Guideline | `title`, `description` |
-| Meeting | `title` |
+| Meeting | `title`, `parent_meeting` |
 | Meeting session | `title`, `details` within each `sessions[].translations.<locale>` mapping |
 | Publication | `population_and_design`, `pediatric_eras_relevance`, `why_selected`, `limitations` |
 | Process measure | `process_measure_label`, `process_measure_description` |
@@ -471,7 +471,8 @@ resource_id:
 meeting_url: https://example.org/meeting
 translations:
   en:
-    title: "ERAS® Society World Congress — Pediatric Session"
+    title: "Pediatric Session"
+    parent_meeting: "11th ERAS® Society World Congress"
 approved: "NOT APPROVED"
 reviewer_id: null
 review_date: null
@@ -481,12 +482,13 @@ Rules:
 
 - `location` is the venue or virtual platform.
 - `region` is the state, province, territory, prefecture, or other first-level subdivision and may be `null` where it does not apply.
-- `timezone` is a required IANA timezone such as `Europe/Madrid`.
-- `datetime` is the meeting's local start datetime, interpreted in `timezone`, and is used for listing order and future/past classification.
+- `location`, `city`, `country`, `datetime`, and `timezone` are required keys. While a meeting is `"NOT APPROVED"`, any source-unknown value among them may be YAML `null`; do not substitute placeholder prose or infer a fact solely to satisfy the schema. An `"APPROVED"` meeting requires nonblank `location`, `city`, and `country`, a quoted valid `datetime`, and a valid IANA `timezone` such as `Europe/Madrid`.
+- `datetime` is the meeting's quoted local start datetime, interpreted in `timezone`, and is used for listing order and future/past classification.
 - `contributor_id` is an optional ordered numeric array for organizers or other contributors attached to the meeting as a whole; do not repeat session-linked contributors solely to populate this field.
 - `resource_id` is an optional, order-preserving numeric array of resource IDs available at the meeting level. Examples include the official agenda PDF, speaker-list PDF, overview or introductory presentation, and general handout.
 - `meeting_url` is an optional generic external event URL; the schema does not use an ERAS-specific URL field or a registration URL.
-- `title` exists only under each locale in `translations`; an approved meeting requires a nonblank English title.
+- `title` and `parent_meeting` exist only under each locale in `translations`. `title` names the meeting, session, or forum represented by the record and is required in English before approval. `parent_meeting` names its umbrella congress or annual meeting when one exists and is `null` for a top-level meeting or when the source does not establish one.
+- Listings and meeting-detail pages render `parent_meeting` as context without concatenating it into `title`.
 
 Each meeting with a structured agenda uses one file named `_data/meeting_sessions/meeting-<meeting_id>.yml`:
 
@@ -755,6 +757,7 @@ Rules:
 - `resource_id` is an ordered numeric resource-ID array and may be `[]`.
 - `publication_id` is an ordered string array of BibTeX citekeys and may be `[]`. Preserve authored order, reject duplicates, and require every key to resolve case-sensitively and exactly once in the canonical bibliography. A key does not require a publication YAML record unless the citation is also selected for the top-level Publications page.
 - `contraindications` remains a language-neutral root field under the accepted translation allowlist. It may be `null` when unknown.
+- `start_date` and `last_revision_date` remain required keys. Either may be `null` only while the record is `"NOT APPROVED"` when the source material cannot establish the date; do not infer dates. Approved records require exact, quoted, valid `YYYY-MM-DD` values for both keys.
 - `last_revision_date` is informational. The site has no recurring re-review cycle, expiry, staleness warning, or automatic approval change.
 
 ### Protocol/process-measure relationships
@@ -935,7 +938,7 @@ CI must fail for:
 - duplicate DOI or PMID;
 - missing resource files or unsafe absolute paths;
 - a missing current-leader `profile_image_path`, an unsafe or missing nonblank contributor image path, a leadership portrait that is not `4:3` or is smaller than `960 × 720` px, or another bitmap master that does not meet its documented 2× target without an approved exception;
-- malformed meeting-session YAML, duplicate agenda or session IDs, an agenda filename/`meeting_id` mismatch, invalid session types or roles, a missing or blank English session title, an incomplete session locale block, invalid session date/time syntax, or unresolved session contributor/resource relationships;
+- malformed meeting or meeting-session YAML, an incomplete meeting translation lacking `title` or `parent_meeting`, duplicate agenda or session IDs, an agenda filename/`meeting_id` mismatch, invalid session types or roles, a missing or blank English session title, an incomplete session locale block, invalid session date/time syntax, or unresolved session contributor/resource relationships;
 - a project-authored visible or metadata occurrence of `ERAS Society` or `ERAS Society Pediatrics` without the registered symbol, excluding the documented source-fidelity cases for titles, quotations, filenames, paths, URLs, slugs, and citekeys;
 - an unsupported institution `organization_type`, invalid institution website, an incomplete/non-numeric/out-of-range longitude/latitude pair, or a generated contributor-map point that is not traceable to an approved contributor and approved institution relationship;
 - a nonblank institution `logo_path` that is missing, unsafe, external, path-traversing, unsupported, type-mismatched, or exposed through an unapproved institution relationship;
@@ -979,6 +982,8 @@ Meeting-session overlap, duration, and chronological consistency are explicitly 
 
 ### Milestone 3 — Content creation and research
 
+- **Status: FIRST-PASS CONTENT COMPLETE; OWNER REVIEW PENDING.** Canonical records are in their final filenames with `"NOT APPROVED"` publication gates. The Milestone 4 approval pass has not begun.
+
 - Import the owner-supplied normalized process-measure files.
 - Add the four `Other` process measures.
 - Research and draft missing people, institutions, protocols, guidelines, publications, history, meetings, and resources.
@@ -1001,6 +1006,9 @@ Meeting-session overlap, duration, and chronological consistency are explicitly 
 
 ## Requirements resolution
 
-Milestone 0 is complete, and there are no remaining requirements-blocking questions. Implementation may proceed with Milestones 1 and 2; canonical content creation remains deferred to Milestone 3.
+Milestones 0–2 are complete. Milestone 3 first-pass canonical content is complete
+and remains review-gated; owner and clinical approvals are deferred to Milestone
+4. The unresolved content facts listed in the review handoff do not reopen the
+accepted data model.
 
 The canonical domain/email alias, content facts, publication selection, meeting details, and infrastructure sizing belong to later milestones. They do not reopen the accepted data-model requirements or authorize implementation/content creation by themselves.

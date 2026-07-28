@@ -1,0 +1,10 @@
+process_measure_id: 2
+process_measure_number: 2
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Carbohydrate load
+    process_measure_description: Drank 10 mL/kg up to 350 mL RecoverAid, ClearFast, Gatorade, PowerAde, Pedialyte, or Ensure Preop or other clear carbohydrate drink between 3 and 1 hours prior to start time
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

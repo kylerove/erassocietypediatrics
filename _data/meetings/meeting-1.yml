@@ -1,0 +1,14 @@
+meeting_id: 1
+location: Zoom
+city: "Aurora"
+region: "Colorado"
+country: "United States of America"
+datetime: "2021-06-18 08:00"
+timezone: America/Denver
+translations:
+  en:
+    title: Children's Hospital Colorado ERAS Educational Meeting
+    parent_meeting: null
+approved: "NOT APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

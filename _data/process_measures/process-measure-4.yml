@@ -1,0 +1,10 @@
+process_measure_id: 4
+process_measure_number: 4
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Bowel prep
+    process_measure_description: Patient not given special bowel preparation prior to surgery
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

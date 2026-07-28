@@ -1,0 +1,13 @@
+resource_id: 18
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/eras_patient_handout_chco.pdf
+file_type: application/pdf
+author_date: "2018-10-04"
+translations:
+  en:
+    title: Urology ERAS Patient Handout (English)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

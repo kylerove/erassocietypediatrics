@@ -1,0 +1,16 @@
+institution_id: 6
+name: "Vanderbilt University Medical Center"
+organization_type: academic_medical_center
+website: https://www.vumc.org/
+logo_path: null
+city: "Nashville"
+region: "Tennessee"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "VUMC"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

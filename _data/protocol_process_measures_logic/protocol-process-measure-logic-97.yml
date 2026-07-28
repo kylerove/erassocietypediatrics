@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 97
+translations:
+  en:
+    protocol_process_measure_logic_description: no opioid prescription or ≤ 5 doses if used > 3 doses in last 72 hours prior to discharge
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

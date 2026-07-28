@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 38
+translations:
+  en:
+    protocol_process_measure_logic_description: no temperature values recorded outside range during non-cardiopulmonary bypass times
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

@@ -1,0 +1,39 @@
+protocol_id: 3
+institution_id:
+- 1
+contraindications: null
+start_date: "2020-11-13"
+last_revision_date: null
+assignment_model: opt-in
+surgery_champion_id:
+- 8
+anesthesiology_champion_id:
+- 9
+resource_id:
+- 3
+- 15
+- 16
+- 19
+- 20
+- 21
+- 22
+- 50
+publication_id: []
+translations:
+  en:
+    protocol_name: Alveolar bone graft
+    protocol_specialty: Pediatric Plastic Surgery
+    included_procedures:
+    - alveolar bone graft procedures for cleft lip-palate
+    case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
+    description: Institutional ERAS pathway for children undergoing alveolar bone grafting; revision and diagnostic scope remain under review.
+    included_stakeholders: []
+    audit_tools_resources: An automated EHR report.
+    audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
+    audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
+    audit_frequency_timing: Quarterly.
+    barriers_continued_challenges: null
+    solutions_implemented: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,36 @@
+protocol_id: 14
+institution_id:
+- 1
+contraindications: null
+start_date: "2023-05-05"
+last_revision_date: null
+assignment_model: opt-in
+surgery_champion_id:
+- 18
+anesthesiology_champion_id:
+- 19
+resource_id:
+- 13
+- 15
+- 16
+- 19
+- 43
+publication_id: []
+translations:
+  en:
+    protocol_name: Cardiac operations
+    protocol_specialty: Congenital Cardiothoracic Surgery
+    included_procedures:
+    - cardiac/cardiothoracic operations at discretion of congenital cardiothoracic surgery and anesthesiology teams, including cases involving sternotomy, thoracotomy, cardiopulmonary bypass
+    case_identification: manual opt in in electronic case scheduling form based on suitability decision by cardiac anesthesia advanced practice provider
+    description: Institutional ERAS pathway for selected pediatric cardiac and cardiothoracic operations; eligible operations and CPB, sternotomy, thoracotomy, and ICU conditions remain under review.
+    included_stakeholders: []
+    audit_tools_resources: An automated EHR report.
+    audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
+    audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
+    audit_frequency_timing: Quarterly.
+    barriers_continued_challenges: null
+    solutions_implemented: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -1,0 +1,10 @@
+process_measure_id: 6
+process_measure_number: 6
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Infection prevention
+    process_measure_description: Preoperative infection prevention bundle elements completed
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

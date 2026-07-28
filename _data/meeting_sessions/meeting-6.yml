@@ -1,0 +1,163 @@
+meeting_id: 6
+sessions:
+- session_id: m6-s01
+  session_type: introduction
+  date: '2023-05-31'
+  start_time: '09:00'
+  end_time: '09:10'
+  track: pediatrics
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Welcome
+      details: Introduction
+- session_id: m6-s02
+  session_type: presentation
+  date: '2023-05-31'
+  start_time: '09:10'
+  end_time: '09:20'
+  track: pediatrics
+  contributors:
+  - contributor_id: 2
+    role: speaker
+  translations:
+    en:
+      title: Group needs assessment
+      details: null
+- session_id: m6-s03
+  session_type: other
+  date: '2023-05-31'
+  start_time: '09:20'
+  end_time: '10:10'
+  track: pediatrics
+  translations:
+    en:
+      title: Implementation, sustainability, and education
+      details: Three 10-minute lectures followed by 15 minutes for Q&A.
+- session_id: m6-s04
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: Implementation — starting with the leadership team
+      details: null
+- session_id: m6-s05
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 25
+    role: speaker
+  translations:
+    en:
+      title: Sustainability — timing of meetings, audits, and literature review
+      details: null
+- session_id: m6-s06
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 4
+    role: speaker
+  translations:
+    en:
+      title: Education — patients, staff, and when revisions are made ways to disseminate
+      details: null
+- session_id: m6-s07
+  session_type: break
+  date: '2023-05-31'
+  start_time: '10:10'
+  end_time: '10:25'
+  track: pediatrics
+  translations:
+    en:
+      title: Break
+      details: null
+- session_id: m6-s08
+  session_type: presentation
+  date: '2023-05-31'
+  start_time: '10:25'
+  end_time: '10:45'
+  track: pediatrics
+  contributors:
+  - contributor_id: 26
+    role: speaker
+  translations:
+    en:
+      title: The latest and greatest updates on analgesic and regional techniques as part of a multi-modal approach
+      details: null
+- session_id: m6-s09
+  session_type: other
+  date: '2023-05-31'
+  start_time: '10:45'
+  end_time: '11:30'
+  track: pediatrics
+  translations:
+    en:
+      title: ERAS pathways for outpatient / 23 hr pediatric surgeries
+      details: Three 10-minute lectures followed by 10 minutes for Q&A.
+- session_id: m6-s10
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 3
+    role: speaker
+  translations:
+    en:
+      title: General pediatric surgery updates
+      details: null
+- session_id: m6-s11
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 27
+    role: speaker
+  translations:
+    en:
+      title: ENT
+      details: null
+- session_id: m6-s12
+  session_type: presentation
+  date: '2023-05-31'
+  track: pediatrics
+  contributors:
+  - contributor_id: 28
+    role: speaker
+  translations:
+    en:
+      title: NUSS
+      details: null
+- session_id: m6-s13
+  session_type: presentation
+  date: '2023-05-31'
+  start_time: '11:30'
+  end_time: '11:50'
+  track: pediatrics
+  contributors:
+  - contributor_id: 1
+    role: speaker
+  translations:
+    en:
+      title: Informatics implementation of ERAS
+      details: null
+- session_id: m6-s14
+  session_type: closing
+  date: '2023-05-31'
+  start_time: '11:50'
+  end_time: '12:00'
+  track: pediatrics
+  translations:
+    en:
+      title: Closing remarks and future directions
+      details: Website development and increasing social media presence on Facebook and Instagram.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

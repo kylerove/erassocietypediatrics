@@ -1,0 +1,34 @@
+protocol_id: 13
+institution_id:
+- 1
+contraindications: null
+start_date: "2026-09-01"
+last_revision_date: null
+assignment_model: opt-in
+surgery_champion_id:
+- 17
+anesthesiology_champion_id: []
+resource_id:
+- 14
+- 15
+- 16
+- 19
+publication_id: []
+translations:
+  en:
+    protocol_name: Pectus
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - open or minimally-invasive pectus excavatum repair
+    case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
+    description: Institutional ERAS pathway for pediatric pectus excavatum repair; operative-technique and revision boundaries remain under review.
+    included_stakeholders: []
+    audit_tools_resources: An automated EHR report.
+    audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
+    audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
+    audit_frequency_timing: Quarterly.
+    barriers_continued_challenges: null
+    solutions_implemented: null
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

@@ -78,6 +78,39 @@ class AssetsTest < Minitest::Test
     refute_match(/approved|reviewer_id/, json)
   end
 
+  def test_meeting_parent_title_is_searchable
+    site = Struct.new(:data).new(
+      {
+        "eras" => {
+          "published" => {
+            "meetings" => [
+              {
+                "eras_id" => "8",
+                "eras_url" => "/meetings/example/",
+                "location" => "Upper 5AB",
+                "city" => "San Diego",
+                "country" => "United States",
+                "datetime" => "2021-10-09 07:45",
+                "translations" => {
+                  "en" => {
+                    "title" => "Pediatric Enhanced Recovery Pathways",
+                    "parent_meeting" => "ANESTHESIOLOGY® 2021"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "translations" => [{ "language" => "en", "meetings" => "Meetings" }]
+      }
+    )
+
+    record = ErasSite::AssetsGenerator.new.send(:entity_search_records, site, "en").fetch(0)
+
+    assert_equal "Pediatric Enhanced Recovery Pathways", record.fetch("title")
+    assert_includes record.fetch("description"), "ANESTHESIOLOGY® 2021"
+  end
+
   def test_font_awesome_font_is_a_material_subset_of_declared_icons
     stylesheet = File.read(
       File.expand_path("../assets/vendor/fontawesome/fontawesome-solid.min.css", __dir__)

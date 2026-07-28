@@ -1,0 +1,16 @@
+institution_id: 27
+name: "The Hospital for Sick Children"
+organization_type: childrens_hospital
+website: https://www.sickkids.ca/
+logo_path: null
+city: "Toronto"
+region: "Ontario"
+country: "Canada"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "SickKids"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

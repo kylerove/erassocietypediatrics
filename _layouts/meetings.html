@@ -18,7 +18,7 @@ layout: default
               {% assign localized = meeting.translations[active_language] %}
               <article class="meeting-card">
                 <time datetime="{{ meeting.datetime | replace: ' ', 'T' }}">{{ meeting.datetime }}</time>
-                <div><h3>{{ localized.title }}</h3><p>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</p></div>
+                <div>{% if localized.parent_meeting %}<p>{{ localized.parent_meeting }}</p>{% endif %}<h3>{{ localized.title }}</h3><p>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</p></div>
                 <a class="text-link" href="{{ meeting.eras_url | relative_url }}">{{ translation.meeting_details }}</a>
               </article>
             {% endfor %}
@@ -33,7 +33,7 @@ layout: default
               {% assign localized = meeting.translations[active_language] %}
               <article class="meeting-card">
                 <time datetime="{{ meeting.datetime | replace: ' ', 'T' }}">{{ meeting.datetime }}</time>
-                <div><h3>{{ localized.title }}</h3><p>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</p></div>
+                <div>{% if localized.parent_meeting %}<p>{{ localized.parent_meeting }}</p>{% endif %}<h3>{{ localized.title }}</h3><p>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</p></div>
                 <a class="text-link" href="{{ meeting.eras_url | relative_url }}">{{ translation.meeting_details }}</a>
               </article>
             {% endfor %}

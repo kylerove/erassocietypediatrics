@@ -1,0 +1,10 @@
+process_measure_id: 3
+process_measure_number: 3
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Avoid prolonged fasting
+    process_measure_description: Ate regular (baseline) diet night before and avoided prolonged clear-liquid diet
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

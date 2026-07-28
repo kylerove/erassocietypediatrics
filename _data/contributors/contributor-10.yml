@@ -1,0 +1,23 @@
+contributor_id: 10
+display_name: "Patricia Huguelet"
+given_name: "Patricia"
+middle_name: null
+family_name: "Huguelet"
+credentials: "MD"
+title:
+  - "Professor"
+  - "Section Chief, Pediatric and Adolescent Gynecology"
+  - "Fellowship Program Director"
+institution_id:
+  - 1
+  - 2
+email: patricia.huguelet@childrenscolorado.org
+orcid: "0000-0002-6739-7626"
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/10830
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Huguelet+PS%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric and Adolescent Gynecology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"

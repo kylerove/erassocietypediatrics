@@ -1,0 +1,16 @@
+institution_id: 20
+name: "Stony Brook Medicine"
+organization_type: health_system
+website: https://www.stonybrookmedicine.edu/
+logo_path: null
+city: "Stony Brook"
+region: "New York"
+country: "United States"
+longitude: null
+latitude: null
+translations:
+  en:
+    short_name: "Stony Brook Medicine"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-27"
