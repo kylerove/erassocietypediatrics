@@ -20,6 +20,13 @@ module ErasSite
     WEBP_RIFF = "RIFF".b.freeze
     WEBP_TYPE = "WEBP".b.freeze
     MAX_HEADER_BYTES = 1_048_576
+    FORBIDDEN_SVG_ELEMENTS = %w[embed foreignObject iframe image object script].freeze
+    FORBIDDEN_CSS_PATTERNS = [
+      /@import/i,
+      /expression\s*\(/i,
+      /javascript\s*:/i,
+      /data\s*:/i
+    ].freeze
     JPEG_START_OF_FRAME = [
       0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7,
       0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF
@@ -136,6 +143,44 @@ module ErasSite
       root && root.name == "svg"
     rescue REXML::ParseException
       false
+    end
+
+    def safe_svg?(path)
+      text = File.binread(path, MAX_HEADER_BYTES).force_encoding(Encoding::UTF_8)
+      return false unless text.valid_encoding?
+      return false if text.match?(/<!DOCTYPE|<\?xml-stylesheet/i)
+
+      document = REXML::Document.new(text)
+      root = document.root
+      return false unless root && root.name == "svg"
+
+      safe_svg_element?(root)
+    rescue Errno::ENOENT, Errno::EACCES, IOError, REXML::ParseException
+      false
+    end
+
+    def safe_svg_element?(element)
+      return false if FORBIDDEN_SVG_ELEMENTS.include?(element.name)
+
+      element.attributes.each_attribute do |attribute|
+        name = attribute.expanded_name
+        value = attribute.value.to_s
+        return false if name.match?(/\Aon/i)
+        return false if name.match?(/(?:\A|:)href\z/i) && !value.start_with?("#")
+        return false if name == "style" && unsafe_svg_css?(value)
+      end
+
+      return false if element.name == "style" && unsafe_svg_css?(element.texts.join)
+
+      element.elements.all? { |child| safe_svg_element?(child) }
+    end
+
+    def unsafe_svg_css?(value)
+      return true if FORBIDDEN_CSS_PATTERNS.any? { |pattern| value.match?(pattern) }
+
+      value.scan(/url\(\s*(['"]?)(.*?)\1\s*\)/i).any? do |_quote, target|
+        !target.start_with?("#")
+      end
     end
 
     def webp?(bytes)

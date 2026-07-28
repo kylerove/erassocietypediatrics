@@ -599,6 +599,8 @@ module ErasSite
         add(path, "#{field} extension declares #{expected} but file bytes are #{info.format}")
       elsif info.bitmap? && (!info.width || !info.height)
         add(path, "#{field} has malformed or unsupported #{info.format} image headers")
+      elsif info.format == :svg && !ImageInspector.safe_svg?(absolute)
+        add(path, "#{field} SVG contains executable, external, or raster content")
       end
     end
 

@@ -43,6 +43,36 @@ class ImageValidationTest < Minitest::Test
     assert_validation_error(/logo_mark_path extension declares svg but file bytes are png/) { validate! }
   end
 
+  def test_institution_svg_rejects_scripts_and_event_handlers
+    build_complete_repository
+    write(
+      "assets/images/institutions/example.svg",
+      '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script><path onclick="alert(2)" d="M0 0"/></svg>'
+    )
+
+    assert_validation_error(/logo_path SVG contains executable, external, or raster content/) { validate! }
+  end
+
+  def test_institution_svg_rejects_external_and_embedded_raster_images
+    build_complete_repository
+    write(
+      "assets/images/institutions/example.svg",
+      '<svg xmlns="http://www.w3.org/2000/svg"><image href="data:image/png;base64,AAAA"/></svg>'
+    )
+
+    assert_validation_error(/logo_path SVG contains executable, external, or raster content/) { validate! }
+  end
+
+  def test_institution_svg_allows_local_gradient_references
+    build_complete_repository
+    write(
+      "assets/images/institutions/example.svg",
+      '<svg xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g"/></defs><path style="fill:url(#g)" d="M0 0"/></svg>'
+    )
+
+    validate!
+  end
+
   def test_current_leader_portrait_requires_exact_four_by_three_ratio
     build_complete_repository
     write("assets/images/contributors/leader.png", png_bytes(960, 800))
