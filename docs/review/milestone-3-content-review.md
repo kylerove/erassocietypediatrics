@@ -78,9 +78,8 @@ The reproducible importers are:
 ### 1. Contributors and institutions
 
 - Review the 39 canonical identities, credentials, current titles, specialties,
-  affiliations, and profile URLs. The research ledger covers 38 normalized
-  identities; contributor 33 was added through the separately owner-reviewed
-  meeting intake.
+  affiliations, and profile URLs. The research ledger covers all 39 normalized
+  identities.
 - Decide whether the populated public emails should remain before approving a
   contributor. No profile images were imported.
 - Review Robert Moore's Stony Brook title conflict. The draft uses the academic
@@ -90,6 +89,12 @@ The reproducible importers are:
   evidence, not a confirmed current title.
 - Carla Hoeck is represented as a pediatric pain nurse practitioner; her public
   profile does not establish cleft-palate specialization.
+- David de Beer is represented as a Great Ormond Street Hospital consultant
+  anaesthetist. His earlier canonical record had
+  inadvertently copied Carla Hoeck's credentials and title; the corrected
+  record has been reset to `NOT APPROVED`, and its unsupported email has been
+  removed. Guidelines 1 and 2 list him as an author and have also been reset to
+  `NOT APPROVED` until the corrected contributor record is approved.
 - Confirm the direct institutional URLs still missing for Primary Children's
   Hospital and Montreal Children's Hospital.
 
@@ -532,6 +537,27 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   approved; do not invent one.
 - Remaining launch decisions include the public contact, logo/co-branding,
   first additional language and reviewer, and operational account parameters.
+
+## Current validation blockers
+
+The unit suite passes. The full governed build intentionally remains blocked by
+two unresolved approval dependencies:
+
+- All 324 protocol/process-measure relationships were explicitly approved by
+  reviewer 1 on `2026-07-27`, while their 14 parent protocols remain
+  `NOT APPROVED`. Reverting those relationships would contradict the recorded
+  approval instruction. Approving the protocols now would be premature because
+  all linked downloadable resources and contributors 9, 12, and 13 still
+  require review.
+- Approved current-leadership terms resolve to contributors 1, 2, and 3, but
+  those contributors do not yet have the required exact-`4:3`, minimum
+  `960 × 720` profile images. Supply approved portrait masters or record an
+  explicit requirements exception; do not substitute scraped or generated
+  likenesses.
+
+At the 2026-07-28 validation date, these produce 329 issues: 324 dependency
+failures and five current-leadership portrait failures because overlapping
+terms reference some leaders more than once.
 
 ## Approval order for Milestone 4
 

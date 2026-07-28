@@ -1,5 +1,5 @@
 institution_id: 18
-name: " UCHealth University of Colorado Hospital"
+name: "UCHealth University of Colorado Hospital"
 organization_type: academic_medical_center
 website: https://www.uchealth.org/locations/uchealth-university-of-colorado-hospital-uch/
 logo_path: null
@@ -12,5 +12,5 @@ translations:
   en:
     short_name: "UCH"
 approved: "NOT APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+reviewer_id: null
+review_date: null

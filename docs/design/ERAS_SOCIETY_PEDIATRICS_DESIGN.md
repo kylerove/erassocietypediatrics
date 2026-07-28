@@ -2,11 +2,16 @@
 
 ## Document status
 
-- Status: requirements complete; design-prototype review in progress
+- Status: requirements complete; Milestones 0–2 implemented; Milestone 3 owner review in progress
 - Product name: ERAS® Society Pediatrics
-- Implementation status: site implementation is not authorized by this document; design prototyping is authorized
-- Current phase: iterate the Porto structural prototype and SVG identity; content creation remains deferred
-- Next phase after prototype approval and implementation authorization: implement the foundation and schemas, then begin content creation
+- Implementation status: the project owner's request to complete Milestones 1 and 2 authorized implementation of the reviewed structural prototype
+- Current phase: review the first-pass canonical content and its publication dependencies
+- Next phase: record human approvals in place and integrate only dependency-complete approved content
+
+The implementation directive is the recorded authorization and structural-prototype
+acceptance for the Milestone 2 sequence. A separate screenshot-by-screenshot
+signoff artifact was not captured; future visual revisions remain subject to
+owner review.
 
 This document defines the website requirements. It intentionally does not create, normalize, approve, or publish site content. Where it conflicts with earlier drafts, this concise version controls.
 
@@ -965,6 +970,7 @@ Meeting-session overlap, duration, and chronological consistency are explicitly 
 
 ### Milestone 1 — Repository and schema foundation
 
+- **Status: COMPLETE.**
 - Remove obsolete PUB identity and unused copied assets.
 - Pin the Jekyll toolchain.
 - Add empty canonical YAML/BibTeX directory structures, safe loaders, validators, and tests.
@@ -978,6 +984,9 @@ Meeting-session overlap, duration, and chronological consistency are explicitly 
 
 ### Milestone 2 — Shell, localization, and brand
 
+- **Status: COMPLETE.** The project owner's instruction to complete Milestones
+  1 and 2 supplied implementation authorization for the reviewed structural
+  prototype.
 - After explicit prototype approval, implement the Porto-based shell, responsive components, contributor map, search, Polyglot structure, translations dictionary, language selector, logo family, favicons, and generated social cards using the linked review images as structural references.
 
 ### Milestone 3 — Content creation and research

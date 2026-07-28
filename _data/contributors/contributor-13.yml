@@ -19,5 +19,5 @@ translations:
   en:
     specialty: "Pediatric Urology"
 approved: "NOT APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+reviewer_id: null
+review_date: null

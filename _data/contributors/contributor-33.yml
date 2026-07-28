@@ -3,18 +3,18 @@ display_name: "David de Beer"
 given_name: "David"
 middle_name: null
 family_name: "de Beer"
-credentials: "MS, CPNP-AC/PC"
+credentials: "MB, ChB"
 title:
-  - "Pediatric Pain Nurse Practitioner"
+  - "Consultant Anaesthetist"
 institution_id:
   - 28
-email: David.DeBeer@gosh.nhs.uk
+email: null
 orcid: null
-professional_profile_url: https://www.gosh.com.kw/consultants/dr-david-de-beer
+professional_profile_url: https://www.gosh.nhs.uk/wards-and-departments/departments/clinical-specialties/anaesthesia-information-parents-and-visitors/meet-anaesthesia-team/
 pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?sort=date&term=de+Beer+D&cauthor_id=32385680
 translations:
   en:
     specialty: "Pediatric Anesthesiology"
-approved: "APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null
