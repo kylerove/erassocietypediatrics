@@ -8,6 +8,6 @@ author_date: "2018-10-04"
 translations:
   en:
     title: Urology ERAS Patient Handout (English)
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

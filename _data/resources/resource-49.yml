@@ -8,6 +8,6 @@ author_date: "2026-06-30"
 translations:
   en:
     title: Pediatric Oncology ERAS Audit Report (Q2 2026)
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

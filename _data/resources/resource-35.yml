@@ -9,6 +9,6 @@ author_date: "2022-06-20"
 translations:
   en:
     title: CHOA/CHCO Gynecology ERAS Protocol
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

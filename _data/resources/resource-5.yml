@@ -8,6 +8,6 @@ author_date: "2026-06-16"
 translations:
   en:
     title: PSARP ERAS Inpatient Nurse and Patient Education Flyer (No Colostomy)
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

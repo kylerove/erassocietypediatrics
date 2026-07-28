@@ -8,6 +8,6 @@ author_date: "2018-04-12"
 translations:
   en:
     title: Quality of Recovery 9 (Version 2)
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

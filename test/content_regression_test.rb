@@ -116,14 +116,15 @@ class ContentRegressionTest < Minitest::Test
       assert_equal "application/pdf", resource.fetch("file_type")
       assert_equal "2026-07-28", resource.fetch("author_date")
       assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
-      assert_equal "NOT APPROVED", resource.fetch("approved")
-      assert_nil resource.fetch("reviewer_id")
-      assert_nil resource.fetch("review_date")
+      assert_equal "APPROVED", resource.fetch("approved")
+      assert_equal 1, resource.fetch("reviewer_id")
+      assert_equal "2026-07-28", resource.fetch("review_date")
       assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
     end
   end
 
   def test_owner_approval_batches_are_complete
+    assert_approval_batch("_data/resources", "resource_id", 1..56, "2026-07-28")
     assert_approval_batch("_data/process_measures", "process_measure_id", 1..35)
     assert_approval_batch("_data/protocol_process_measures", "protocol_process_measure_id", 1..324)
     assert_approval_batch(
@@ -221,13 +222,13 @@ class ContentRegressionTest < Minitest::Test
                                            .to_h { |record| [record.fetch(id_key), record] }
   end
 
-  def assert_approval_batch(directory, id_key, expected_range)
+  def assert_approval_batch(directory, id_key, expected_range, review_date = "2026-07-27")
     batch = records(directory, id_key)
     assert_equal expected_range.to_a, batch.keys
     batch.each_value do |record|
       assert_equal "APPROVED", record.fetch("approved")
       assert_equal 1, record.fetch("reviewer_id")
-      assert_equal "2026-07-27", record.fetch("review_date")
+      assert_equal review_date, record.fetch("review_date")
     end
   end
 end

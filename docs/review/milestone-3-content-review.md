@@ -9,7 +9,10 @@ Surgery resources mapped to Oncology, two Gynecology protocol resources, and
 the three urology protocols and the Oncology protocol. The July 28 update also
 restores the meeting 3 speaker relationships from the owner-supplied Turin
 outline. This is the Milestone 3 handoff for owner and clinical review. It is
-not an approval record.
+not itself an approval record. On July 28, 2026, the project owner approved all
+56 canonical resource records as reviewer 1; the in-place metadata in those
+records is the approval record. The cautions below remain tracked as
+post-approval remediation items.
 
 Approval state is recorded in each final canonical file. Records marked
 `approved: "NOT APPROVED"` are excluded from public entity indexes and detail
@@ -31,7 +34,7 @@ created.
 | Guidelines | 2 | `_data/guidelines/guideline-1.yml` and `guideline-2.yml` |
 | Meetings | 8 | `_data/meetings/meeting-1.yml` through `meeting-8.yml` |
 | Meeting agendas | 8 files / 123 sessions | `_data/meeting_sessions/meeting-1.yml` through `meeting-8.yml` |
-| Downloadable resources | 56 files pending approval | `_data/resources/resource-1.yml` through `resource-56.yml`; files under `assets/resources/` |
+| Downloadable resources | 56 files approved by reviewer 1 on 2026-07-28 | `_data/resources/resource-1.yml` through `resource-56.yml`; files under `assets/resources/` |
 
 There are 640 new canonical entity YAML files. The bibliography is
 `_references/references.bib`. Thin review routes are in `_protocols/` and
@@ -263,6 +266,10 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
 
 ### 7. Downloadable resources
 
+- Resources 1–56 were approved in place by reviewer 1 on `2026-07-28`.
+  Remediation notes remain below because any future binary or factual change
+  resets the affected record to `NOT APPROVED` for re-review.
+
 - Fourteen owner-supplied Children's Hospital Colorado inpatient nurse and
   patient education flyers were copied to their final snake-case asset paths
   and mapped one-to-one to the applicable protocols:
@@ -404,7 +411,8 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   tall canvases. No direct patient identifiers or patient-specific values were
   found. They do contain operational Epic order identifiers and an Acute Pain
   Service phone number. They are untagged and unsearchable, so an accessible
-  text equivalent or remediated export is required before approval.
+  text equivalent or remediated export remains required before production
+  release.
 
 - The audit reports are byte-for-byte copies attributed to institution 1,
   Children's Hospital Colorado, with `author_date: "2026-06-30"` from the
@@ -418,15 +426,16 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   open actions, or additional actions. The reports do display clinician
   surnames, named-provider case counts as low as one, and outcomes for small
   protocol cohorts. Institutional privacy, performance-reporting, and
-  small-cell disclosure review is required before public approval; access
-  control or suppression may be appropriate.
+  small-cell disclosure review remains required before production release;
+  access control or suppression may be appropriate despite owner approval.
 - The PSARP No Colostomy report has no cases, adherence data, outcomes, or
   process rows, yet its empty surgeon and anesthesiologist charts display
-  generic bars labeled `100`. Confirm or replace that report before approval
-  because the placeholder presentation may be misleading.
+  generic bars labeled `100`. Confirm or replace that report before production
+  release because the placeholder presentation may be misleading.
 - All 13 audit reports are untagged and exceptionally dense, with process
   definitions and trend-chart labels that require substantial zoom. Accessible
-  remediation or an equivalent accessible summary is required before approval.
+  remediation or an equivalent accessible summary remains required before
+  production release.
 
 - Each flyer is attributed to institution 1, Children's Hospital Colorado.
   The resource date is the flyer’s visible `Last updated` date. No individual
@@ -437,7 +446,7 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   its `2023-07-26` resource date is the source file’s creation/modification
   date. Quality of Recovery 9 names Kyle Rove in its original core metadata and
   uses its `2018-04-12` modified date. Confirm both attributions and dates
-  before approval.
+  during future metadata review.
 - The public Quality of Recovery 9 derivative removes personal author,
   last-modifier, company, and revision-session metadata. It also corrects the
   source’s cross-renderer response-heading alignment and adds descriptions to
@@ -466,7 +475,8 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
 - The three ENT resources are attributed to institution 1, have no named
   individual authors, and use the source filename and PDF metadata date
   `2022-08-12`. The intake sheet retains a visible template footer dated
-  `2020-05-22`; confirm the intended author date before approval. All are
+  `2020-05-22`; confirm the intended author date during future metadata review.
+  All are
   byte-for-byte copies of blank source files with no entered patient data,
   interactive fields, scripts, attachments, signatures, or encryption. They
   are tagged PDFs. The patient checklist contains an active Amazon URI
@@ -507,12 +517,14 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   with five visible slides, no hidden slides or notes, and no comments, macros,
   embedded objects, external links, or patient data. The core title names both
   CHOA and CHCO, but only CHCO has a canonical provenance relationship here;
-  confirm the institutional attribution and permission before approval.
+  confirm the institutional attribution and permission during future
+  provenance review.
 - The two Gynecology sources require clinical reconciliation. For example, the
   PDF specifies preoperative acetaminophen at 15 mg/kg and carbohydrate loading
   between three and two hours before the start time, while the PowerPoint
   specifies 10 mg/kg and two hours before surgery. Confirm whether both dated
-  versions remain valid or replace the superseded resource before approval.
+  versions remain valid or replace the superseded resource in a future
+  remediated version.
 - The six Colorectal resources are attributed to institution 1 and have no
   named individual authors. Resources 36–40 use their PDF metadata date
   `2019-11-15`; resource 41 has the same visible `Updated 2019-11-15` date.
@@ -524,8 +536,8 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   timing and extends beyond ACE/Malone care to bladder-spasm and reconstruction
   guidance. Two independent renderers reproduce source-authored white overlays
   that obscure parts of the `Intra-op` and `Post-op` headings and one bullet.
-  Re-export the source and clinically confirm its protocol-7-only scope before
-  approval.
+  Re-export the source and clinically confirm its protocol-7-only scope in a
+  future remediated version.
 - The bilingual Colorectal handouts require rights confirmation for their
   identifiable photographs and review of their printed phone number, HTTP ERAS
   URL, ClearFast wording, and uncited `30% or more` recovery claim. The Spanish
@@ -541,7 +553,8 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   Colorectal patient checklists. Six retain a source-authored second page
   containing only the maintenance footer: Cardiac, Oncology, Pectus, Urology
   Non-Reconstruction, Urologic Reconstruction, and Upper Tract Endoscopy.
-- Accessibility review remains required before approval. Bariatric, Microtia,
+- Accessibility remediation remains required before production release.
+  Bariatric, Microtia,
   Urology Non-Reconstruction, both urology patient handouts, and the pre-op
   checklist, plastics patient checklist, and plastics patient handout are not
   tagged PDFs; neither are the four bariatric resources. The Spanish handout
@@ -572,23 +585,25 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
 
 ## Current validation blockers
 
-The unit suite passes. The full governed build intentionally remains blocked by
-two unresolved approval dependencies:
+The unit suite passes. The full governed build intentionally remains blocked
+until the remaining approval dependencies are resolved:
 
+- Resources 1–56 were explicitly approved by reviewer 1 on `2026-07-28`, while
+  contributor 1—the canonical record for reviewer 1—remains `NOT APPROVED`.
+  This produces 56 reviewer-dependency issues; resources 15 and 16 also
+  attribute authorship to contributor 1 and produce two additional dependency
+  issues. Contributor approval is a separate owner action and was not inferred.
 - All 324 protocol/process-measure relationships were explicitly approved by
   reviewer 1 on `2026-07-27`, while their 14 parent protocols remain
   `NOT APPROVED`. Reverting those relationships would contradict the recorded
-  approval instruction. Approving the protocols now would be premature because
-  all linked downloadable resources and contributors 9, 12, and 13 still
-  require review.
+  approval instruction. The linked resources are now approved, while other
+  protocol dependencies still require separate review.
 - Exact-`4:3`, `1200 × 900` portrait masters now exist for current
   contributors 1, 2, and 3. Their contributor records require fresh owner
   approval because the image paths were added after the prior review.
 
-A clean-copy validation with only contributors 1–3 reapproved confirms that the
-portrait requirement then passes and exactly 324 protocol-parent dependency
-issues remain. Their pending state in the working tree temporarily affects
-every approved record that depends on them.
+The approval metadata above was entered exactly as instructed without silently
+expanding approval to contributors or protocols.
 
 ## Approval order for Milestone 4
 
@@ -596,7 +611,7 @@ every approved record that depends on them.
 2. Leadership history and About prose.
 3. Process measures and logic records.
 4. Bibliography, publications, and guideline records.
-5. Downloadable resources linked from protocols.
+5. Downloadable resources linked from protocols — completed `2026-07-28`.
 6. Protocols and protocol/process-measure relationships.
 7. Meetings and meeting-session files.
 
