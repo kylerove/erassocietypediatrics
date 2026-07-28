@@ -199,13 +199,11 @@ canonical pass:
 - Paul A. Merguerian (new contributor 36): ambulatory-surgery implementation.
 - Christian M. Taylor (new contributor 37): Error Traps and the 15:40 panel.
 - Martin L. Blakely (new contributor 38): local context and the 15:40 panel.
-- Todd A. Glenski (new contributor 39, provisional surname normalization): the
-  15:40 panel.
 - Sherif G.S. Emil (existing contributor 29): the 16:20 panel.
 
 New institution records 29–32 cover UC Davis Children's Hospital, Seattle
 Children's Hospital, Children's Mercy Kansas City, and McGovern Medical School
-at UTHealth Houston. All five new contributors and four institutions remain
+at UTHealth Houston. All four new contributors and four institutions remain
 `NOT APPROVED`. The meeting 3 agenda approval was reset after these factual
 changes.
 
@@ -213,9 +211,9 @@ The official final congress program remains authoritative for the established
 session titles and timing. At the owner's direction, the supplied outline
 governs speaker relationships where the sources differ. Its pages 3–4 are
 invitation lists and were not treated as speaker or attendance evidence.
-`Glenski` is normalized to Todd A. Glenski because current Children's Mercy
-anesthesiology and ERAS material supports that match, but it requires explicit
-owner approval.
+Although the supplied outline lists `Glenski` for the 15:40 panel, the owner
+confirmed that Todd Glenski did not attend or present. He is therefore omitted
+from the canonical session and contributor data.
 
 #### Lisbon 2023
 

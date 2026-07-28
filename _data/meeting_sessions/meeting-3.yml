@@ -174,8 +174,6 @@ sessions:
     role: moderator
   - contributor_id: 3
     role: panelist
-  - contributor_id: 39
-    role: panelist
   - contributor_id: 37
     role: panelist
   - contributor_id: 38

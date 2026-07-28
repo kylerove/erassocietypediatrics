@@ -156,7 +156,7 @@ class ContentRegressionTest < Minitest::Test
       "m3-s10" => [[35, "speaker"]],
       "m3-s11" => [[37, "speaker"]],
       "m3-s12" => [[38, "speaker"]],
-      "m3-s13" => [[1, "moderator"], [3, "panelist"], [39, "panelist"], [37, "panelist"], [38, "panelist"]],
+      "m3-s13" => [[1, "moderator"], [3, "panelist"], [37, "panelist"], [38, "panelist"]],
       "m3-s17" => [[3, "moderator"], [1, "panelist"], [2, "panelist"], [29, "panelist"]]
     }
 
@@ -168,10 +168,9 @@ class ContentRegressionTest < Minitest::Test
         35 => "Yvonne Y. Chan",
         36 => "Paul A. Merguerian",
         37 => "Christian M. Taylor",
-        38 => "Martin L. Blakely",
-        39 => "Todd A. Glenski"
+        38 => "Martin L. Blakely"
       },
-      contributors.slice(35, 36, 37, 38, 39).transform_values { |record| record.fetch("display_name") }
+      contributors.slice(35, 36, 37, 38).transform_values { |record| record.fetch("display_name") }
     )
   end
 
