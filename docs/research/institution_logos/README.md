@@ -20,9 +20,9 @@ trademark notation and must be visually checked against the source.
 
 The source ledger identifies a first-party candidate or an explicit acquisition
 gap for every canonical institution. After the owner documented partnership
-authorization, 45 self-contained vector assets were ingested for 26
+authorization, 46 self-contained vector assets were ingested for 26
 institutions. Twenty-five institution records now reference at least one usable
-asset, and all 25 populate both display roles. Eight records reuse one approved
+asset, and all 25 populate both display roles. Seven records reuse one approved
 asset for both paths. The current University of Rochester Medicine lockup is
 stored but remains unwired because its visible identity does not exactly match
 the canonical record name. The reverse Örebro lockup is stored, while its
@@ -47,7 +47,9 @@ University of Colorado Hospital record. The owner-selected Johns Hopkins
 Medicine lockup and dome mark represent the Johns Hopkins University School of
 Medicine record. The owner-supplied Stony Brook University parent lockup and
 shield represent the Stony Brook Medicine record; the separate Renaissance
-School of Medicine record retains its exact school lockup.
+School of Medicine record retains its exact school lockup. The owner-supplied
+Cincinnati Children's pair replaces the prior standalone icon that had filled
+both display roles.
 
 ## Ledger fields
 

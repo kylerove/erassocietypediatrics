@@ -61,3 +61,8 @@ Medicine at Stony Brook University record retains its exact school lockup.
 Nonvisual Adobe Illustrator metadata was removed from the parent lockup, and
 the shield's Display-P3 colors were normalized to the exact sRGB colors in the
 lockup.
+
+The owner supplied a distinct Cincinnati Children's lockup and standalone
+symbol. These replace the prior public monochrome icon that had filled both
+display roles. The supplied files' Display-P3 palettes were converted to
+equivalent sRGB values without changing geometry.
