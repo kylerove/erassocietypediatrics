@@ -2,7 +2,8 @@ institution_id: 20
 name: "Stony Brook Medicine"
 organization_type: health_system
 website: https://www.stonybrookmedicine.edu/
-logo_path: null
+logo_path: assets/images/institutions/stony-brook-medicine-lockup.svg
+logo_mark_path: assets/images/institutions/stony-brook-medicine-mark.svg
 city: "Stony Brook"
 region: "New York"
 country: "United States"

@@ -54,3 +54,10 @@ were likewise converted to equivalent sRGB values without altering geometry.
 The owner supplied a distinct McGill University shield-and-wordmark lockup and
 standalone shield. The external DTD was removed from the lockup, and the mark's
 Display-P3 colors were normalized to the exact sRGB colors in the lockup.
+
+The owner supplied a Stony Brook University parent lockup and standalone shield
+for the Stony Brook Medicine record. The separate Renaissance School of
+Medicine at Stony Brook University record retains its exact school lockup.
+Nonvisual Adobe Illustrator metadata was removed from the parent lockup, and
+the shield's Display-P3 colors were normalized to the exact sRGB colors in the
+lockup.
