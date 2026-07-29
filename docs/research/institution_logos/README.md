@@ -20,14 +20,13 @@ trademark notation and must be visually checked against the source.
 
 The source ledger identifies a first-party candidate or an explicit acquisition
 gap for every canonical institution. After the owner documented partnership
-authorization, 28 self-contained vector assets were ingested for 17
-institutions. Fifteen institution records now reference at least one usable
-asset, and all 15 populate both display roles. Six records reuse one approved
-asset for both paths. Current University of Rochester Medicine and UCHealth
-system lockups are stored but remain unwired because their visible identities
-do not exactly match the canonical record scope. The reverse Örebro lockup is
-stored, while its full-color mark fills both display roles on the site's white
-surfaces.
+authorization, 35 self-contained vector assets were ingested for 21
+institutions. Twenty institution records now reference at least one usable
+asset, and all 20 populate both display roles. Eight records reuse one approved
+asset for both paths. The current University of Rochester Medicine lockup is
+stored but remains unwired because its visible identity does not exactly match
+the canonical record name. The reverse Örebro lockup is stored, while its
+full-color mark fills both display roles on the site's white surfaces.
 
 On 2026-07-28, the project owner documented that the site is a partnership with
 the represented institutions and is authorized to use both full and standalone
@@ -39,6 +38,12 @@ gaps remain.
 When no distinct standalone artwork exists, both YAML fields reference the same
 approved vector asset. Cropping is limited to an unchanged view of an existing
 symbol in an authorized vector source; marks are not redrawn.
+
+On 2026-07-29, the owner supplied and selected additional assets. The University
+of Colorado Anschutz parent-campus lockup and CU mark represent the University
+of Colorado School of Medicine record. The owner-supplied UCHealth wordmark,
+which is byte-identical to the stored first-party asset, represents the
+University of Colorado Hospital record.
 
 ## Ledger fields
 
@@ -67,13 +72,9 @@ checksum verification and are removed after each ingestion pass.
 
 ## Identity and naming decisions still required
 
-- Institution 13's current website and vector artwork belong to the Alberta
-  Children's Hospital Foundation, not the hospital or Alberta Health Services.
 - Institution 14's canonical name is University of Rochester Medical Center,
   while the organization announced the University of Rochester Medicine name
   and identity in April 2026.
-- Institution 18 has a public UCHealth system lockup, but no facility-specific
-  University of Colorado Hospital vector lockup was found.
 - Institution 22's current site combines a parent University of Utah Health
   logo with live HTML school text; the school-specific vector found in a
   first-party PDF predates the current site identity.

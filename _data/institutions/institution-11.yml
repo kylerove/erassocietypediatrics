@@ -2,7 +2,8 @@ institution_id: 11
 name: "Children's Hospital of Richmond at VCU"
 organization_type: childrens_hospital
 website: https://www.chrichmond.org/
-logo_path: null
+logo_path: assets/images/institutions/childrens-hospital-of-richmond-at-vcu-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-hospital-of-richmond-at-vcu-mark.svg
 city: "Richmond"
 region: "Virginia"
 country: "United States"

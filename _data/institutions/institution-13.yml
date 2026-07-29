@@ -2,7 +2,8 @@ institution_id: 13
 name: "Alberta Children's Hospital"
 organization_type: childrens_hospital
 website: https://www.childrenshospital.ab.ca
-logo_path: null
+logo_path: assets/images/institutions/alberta-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/alberta-childrens-hospital-lockup.svg
 city: "Calgary"
 region: "Alberta"
 country: "Canada"

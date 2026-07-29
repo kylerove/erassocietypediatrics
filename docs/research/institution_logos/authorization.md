@@ -16,3 +16,23 @@ This authorization permits ingestion of matching institutional artwork. It does
 not resolve identity mismatches or justify substituting a parent organization,
 foundation, campaign, health system, or obsolete identity for the canonical
 institution. Exact source provenance and checksums remain required.
+
+## Owner-selected assets received 2026-07-29
+
+The project owner supplied 11 SVG files for the following records:
+
+- Children's Hospital Colorado;
+- University of Colorado School of Medicine;
+- Ann & Robert H. Lurie Children's Hospital of Chicago;
+- Children's Hospital of Richmond at VCU;
+- Alberta Children's Hospital;
+- UCHealth University of Colorado Hospital; and
+- The Hospital for Sick Children.
+
+The supplied UCHealth file is byte-identical to the stored official UCHealth
+system wordmark and confirms that identity for the University of Colorado
+Hospital record. The supplied University of Colorado lockup visibly says
+“University of Colorado Anschutz”; the owner selected that parent-campus
+identity for the University of Colorado School of Medicine record. The two VCU
+files visibly identify Children's Hospital of Richmond at VCU and do not apply
+to the separate Virginia Commonwealth University School of Medicine record.

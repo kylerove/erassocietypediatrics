@@ -2,7 +2,8 @@ institution_id: 18
 name: "UCHealth University of Colorado Hospital"
 organization_type: academic_medical_center
 website: https://www.uchealth.org/locations/uchealth-university-of-colorado-hospital-uch/
-logo_path: null
+logo_path: assets/images/institutions/uchealth-university-of-colorado-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/uchealth-university-of-colorado-hospital-lockup.svg
 city: "Aurora"
 region: "Colorado"
 country: "United States"

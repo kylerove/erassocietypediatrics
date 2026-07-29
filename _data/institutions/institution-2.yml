@@ -2,7 +2,8 @@ institution_id: 2
 name: "University of Colorado School of Medicine"
 organization_type: medical_school
 website: https://medschool.cuanschutz.edu/
-logo_path: null
+logo_path: assets/images/institutions/university-of-colorado-school-of-medicine-lockup.svg
+logo_mark_path: assets/images/institutions/university-of-colorado-school-of-medicine-mark.svg
 city: "Aurora"
 region: "Colorado"
 country: "United States"
