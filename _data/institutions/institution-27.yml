@@ -3,6 +3,7 @@ name: "The Hospital for Sick Children"
 organization_type: childrens_hospital
 website: https://www.sickkids.ca/
 logo_path: assets/images/institutions/the-hospital-for-sick-children-lockup.svg
+logo_mark_path: assets/images/institutions/the-hospital-for-sick-children-lockup.svg
 city: "Toronto"
 region: "Ontario"
 country: "Canada"

@@ -27,10 +27,12 @@ slide. A ZIP from an official brand portal is also acceptable; retain the
 portal's original filename inside the ZIP.
 
 If a PDF contains multiple pages or logos, add a text file with the same base
-name that identifies the page and exact variant to use. If an institution does
-not have a distinct standalone mark, add
-`<institution-id>-<institution-slug>-no-separate-mark.txt` with a short
-explanation.
+name that identifies the page and exact variant to use. If the institution
+supplies one approved logo rather than separate lockup and mark artwork, supply
+that file once using the `lockup` basename. The same normalized asset will
+populate both `logo_path` and `logo_mark_path`. A companion
+`<institution-id>-<institution-slug>-no-separate-mark.txt` may be added to make
+that intent explicit.
 
 ## What happens after a file is added
 
@@ -45,8 +47,9 @@ The intake process:
 5. writes the normalized output to
    `assets/images/institutions/<institution-slug>-lockup.svg` or
    `assets/images/institutions/<institution-slug>-mark.svg`;
-6. records the source checksum and updates the institution's `logo_path` or
-   `logo_mark_path`.
+6. records the source checksum and updates the institution's `logo_path` and
+   `logo_mark_path`; when no separate variant exists, both fields reference the
+   same asset.
 
 See `missing_logo_intake.csv` for the variants still needed and their exact
 expected intake filenames.

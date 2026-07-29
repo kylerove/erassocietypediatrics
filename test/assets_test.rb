@@ -3,6 +3,7 @@
 require_relative "test_helper"
 require "csv"
 require "rexml/document"
+require "yaml"
 require_relative "../_plugins/eras_assets"
 
 class AssetsTest < Minitest::Test
@@ -182,6 +183,19 @@ class AssetsTest < Minitest::Test
       assert_includes layout, "institution.logo_mark_path | default: institution.logo_path"
     end
     assert_includes institutions, "institution.logo_path | default: institution.logo_mark_path"
+  end
+
+  def test_institutions_populate_both_logo_roles_together
+    root = File.expand_path("..", __dir__)
+
+    Dir[File.join(root, "_data/institutions/institution-*.yml")].each do |path|
+      institution = YAML.safe_load_file(path, permitted_classes: [Date], aliases: false)
+      has_lockup = institution["logo_path"].is_a?(String)
+      has_mark = institution["logo_mark_path"].is_a?(String)
+
+      assert_equal has_lockup, has_mark,
+                   "#{File.basename(path)} must populate both logo display roles or neither"
+    end
   end
 
   def test_institution_logo_inventory_is_documented_and_self_contained

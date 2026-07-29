@@ -4,11 +4,12 @@ This directory records the first-party vector-logo research completed on
 2026-07-28 for all 32 canonical institution records. It is excluded from the
 generated Jekyll site by `_config.yml`.
 
-The implementation distinguishes two optional assets:
+The implementation distinguishes two display roles:
 
-- `logo_path`: the institution's official text-bearing lockup or signature.
-- `logo_mark_path`: an official standalone symbol that the institution permits
-  to be used without its wordmark.
+- `logo_path`: the institution's official text-bearing lockup, signature, or
+  only approved logo.
+- `logo_mark_path`: an official standalone symbol when one exists; otherwise it
+  references the same approved logo as `logo_path`.
 
 The canonical filename convention is `<institution-slug>-lockup.<ext>` and
 `<institution-slug>-mark.<ext>`. SVG is preferred. EPS or vector PDF source
@@ -21,10 +22,12 @@ The source ledger identifies a first-party candidate or an explicit acquisition
 gap for every canonical institution. After the owner documented partnership
 authorization, 28 self-contained vector assets were ingested for 17
 institutions. Fifteen institution records now reference at least one usable
-asset. Current University of Rochester Medicine and UCHealth system lockups are
-stored but remain unwired because their visible identities do not exactly match
-the canonical record scope. The reverse Örebro lockup is stored, while its
-full-color mark is used on the site's white surfaces.
+asset, and all 15 populate both display roles. Six records reuse one approved
+asset for both paths. Current University of Rochester Medicine and UCHealth
+system lockups are stored but remain unwired because their visible identities
+do not exactly match the canonical record scope. The reverse Örebro lockup is
+stored, while its full-color mark fills both display roles on the site's white
+surfaces.
 
 On 2026-07-28, the project owner documented that the site is a partnership with
 the represented institutions and is authorized to use both full and standalone
@@ -33,9 +36,8 @@ matches the canonical institution and a valid vector source is available.
 Authenticated-download, missing-file, obsolete-identity, and identity-mismatch
 gaps remain.
 
-When no distinct standalone artwork is available, templates use the
-text-bearing lockup or the adjacent institution name until the authorized mark
-master is supplied. Cropping is limited to an unchanged view of the existing
+When no distinct standalone artwork exists, both YAML fields reference the same
+approved vector asset. Cropping is limited to an unchanged view of an existing
 symbol in an authorized vector source; marks are not redrawn.
 
 ## Ledger fields
@@ -85,8 +87,9 @@ The project-level partnership authorization covers:
 
 1. repository storage and public website display;
 2. reuse in ERAS Society Pediatrics templates;
-3. the exact supplied lockup file; and
-4. a supplied, sanctioned standalone mark, if one exists.
+3. the exact supplied lockup or single approved logo file; and
+4. a supplied, sanctioned standalone mark, if one exists, with the single
+   logo reused for both display roles otherwise.
 
 Where official files require an institutional login or brand portal, acquire the
 original vector package through an authorized user rather than relying on an

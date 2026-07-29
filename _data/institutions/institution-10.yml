@@ -2,7 +2,7 @@ institution_id: 10
 name: "Örebro University"
 organization_type: university
 website: https://www.oru.se/english/
-logo_path: null
+logo_path: assets/images/institutions/orebro-university-mark.svg
 logo_mark_path: assets/images/institutions/orebro-university-mark.svg
 city: "Örebro"
 region: null
