@@ -46,3 +46,7 @@ for use on the site's white surfaces.
 The owner subsequently supplied distinct Johns Hopkins Children's Center
 lockup and standalone dome-mark SVGs. Their Display-P3 colors were converted to
 equivalent sRGB values for compatibility with the site's rendering pipeline.
+
+The owner also supplied a Johns Hopkins Medicine lockup and dome mark for the
+Johns Hopkins University School of Medicine record. Their Display-P3 colors
+were likewise converted to equivalent sRGB values without altering geometry.

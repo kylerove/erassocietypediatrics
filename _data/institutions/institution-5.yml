@@ -2,7 +2,8 @@ institution_id: 5
 name: "Johns Hopkins University School of Medicine"
 organization_type: medical_school
 website: https://www.hopkinsmedicine.org/som/
-logo_path: null
+logo_path: assets/images/institutions/johns-hopkins-university-school-of-medicine-lockup.svg
+logo_mark_path: assets/images/institutions/johns-hopkins-university-school-of-medicine-mark.svg
 city: "Baltimore"
 region: "Maryland"
 country: "United States"
