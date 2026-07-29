@@ -42,3 +42,7 @@ Northwestern Academic N mark and Northwestern wordmark for the Northwestern
 University Feinberg School of Medicine record. The white reverse wordmark was
 converted uniformly to the Northwestern purple supplied in the companion mark
 for use on the site's white surfaces.
+
+The owner subsequently supplied distinct Johns Hopkins Children's Center
+lockup and standalone dome-mark SVGs. Their Display-P3 colors were converted to
+equivalent sRGB values for compatibility with the site's rendering pipeline.
