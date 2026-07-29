@@ -37,7 +37,8 @@ identity for the University of Colorado School of Medicine record. The two VCU
 files visibly identify Children's Hospital of Richmond at VCU and do not apply
 to the separate Virginia Commonwealth University School of Medicine record.
 
-Later on 2026-07-29, the owner supplied a percent-encoded inline SVG of the
-Northwestern Academic N mark for the Northwestern University Feinberg School of
-Medicine record. The mark fills both display roles until a distinct
-text-bearing Feinberg lockup is supplied.
+Later on 2026-07-29, the owner supplied percent-encoded inline SVGs of the
+Northwestern Academic N mark and Northwestern wordmark for the Northwestern
+University Feinberg School of Medicine record. The white reverse wordmark was
+converted uniformly to the Northwestern purple supplied in the companion mark
+for use on the site's white surfaces.
