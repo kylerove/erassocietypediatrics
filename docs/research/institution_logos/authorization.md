@@ -50,3 +50,7 @@ equivalent sRGB values for compatibility with the site's rendering pipeline.
 The owner also supplied a Johns Hopkins Medicine lockup and dome mark for the
 Johns Hopkins University School of Medicine record. Their Display-P3 colors
 were likewise converted to equivalent sRGB values without altering geometry.
+
+The owner supplied a distinct McGill University shield-and-wordmark lockup and
+standalone shield. The external DTD was removed from the lockup, and the mark's
+Display-P3 colors were normalized to the exact sRGB colors in the lockup.

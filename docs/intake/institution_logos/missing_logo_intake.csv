@@ -15,5 +15,3 @@ institution_id,institution_name,variant,expected_intake_basename,current_state,n
 "20","Stony Brook Medicine","mark","20-stony-brook-medicine-mark","original_master_preferred","Supply the authorized standalone shield or mark master."
 "22","Spencer Fox Eccles School of Medicine at the University of Utah","lockup","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-lockup","current_school_master_missing","The current site composes parent branding and HTML text; supply the exact current school lockup."
 "22","Spencer Fox Eccles School of Medicine at the University of Utah","mark","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-mark","current_school_master_missing","Supply the school-authorized standalone mark."
-"26","McGill University","lockup","26-mcgill-university-lockup","official_download_gated","Supply the university lockup rather than a faculty subbrand."
-"26","McGill University","mark","26-mcgill-university-mark","official_download_gated","Supply the authorized standalone university mark."
