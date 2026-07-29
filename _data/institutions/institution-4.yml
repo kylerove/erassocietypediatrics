@@ -2,7 +2,8 @@ institution_id: 4
 name: "Northwestern University Feinberg School of Medicine"
 organization_type: medical_school
 website: https://www.feinberg.northwestern.edu/
-logo_path: null
+logo_path: assets/images/institutions/northwestern-university-feinberg-school-of-medicine-mark.svg
+logo_mark_path: assets/images/institutions/northwestern-university-feinberg-school-of-medicine-mark.svg
 city: "Chicago"
 region: "Illinois"
 country: "United States"

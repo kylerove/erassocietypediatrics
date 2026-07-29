@@ -36,3 +36,8 @@ Hospital record. The supplied University of Colorado lockup visibly says
 identity for the University of Colorado School of Medicine record. The two VCU
 files visibly identify Children's Hospital of Richmond at VCU and do not apply
 to the separate Virginia Commonwealth University School of Medicine record.
+
+Later on 2026-07-29, the owner supplied a percent-encoded inline SVG of the
+Northwestern Academic N mark for the Northwestern University Feinberg School of
+Medicine record. The mark fills both display roles until a distinct
+text-bearing Feinberg lockup is supplied.

@@ -20,9 +20,9 @@ trademark notation and must be visually checked against the source.
 
 The source ledger identifies a first-party candidate or an explicit acquisition
 gap for every canonical institution. After the owner documented partnership
-authorization, 35 self-contained vector assets were ingested for 21
-institutions. Twenty institution records now reference at least one usable
-asset, and all 20 populate both display roles. Eight records reuse one approved
+authorization, 36 self-contained vector assets were ingested for 22
+institutions. Twenty-one institution records now reference at least one usable
+asset, and all 21 populate both display roles. Nine records reuse one approved
 asset for both paths. The current University of Rochester Medicine lockup is
 stored but remains unwired because its visible identity does not exactly match
 the canonical record name. The reverse Örebro lockup is stored, while its

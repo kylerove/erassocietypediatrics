@@ -1,6 +1,5 @@
 institution_id,institution_name,variant,expected_intake_basename,current_state,notes
 "4","Northwestern University Feinberg School of Medicine","lockup","4-northwestern-university-feinberg-school-of-medicine-lockup","official_download_gated","Supply the preferred current Feinberg vector package."
-"4","Northwestern University Feinberg School of Medicine","mark","4-northwestern-university-feinberg-school-of-medicine-mark","official_download_gated","Supply the authorized Academic N or other approved standalone mark."
 "5","Johns Hopkins University School of Medicine","lockup","5-johns-hopkins-university-school-of-medicine-lockup","official_download_gated","Supply the current School of Medicine lockup from the Johns Hopkins brand portal."
 "5","Johns Hopkins University School of Medicine","mark","5-johns-hopkins-university-school-of-medicine-mark","official_download_gated","Supply the authorized standalone mark master."
 "6","Vanderbilt University Medical Center","lockup","6-vanderbilt-university-medical-center-lockup","missing_master","The researched template-process PDF contained instructions but no extractable logo artwork."
