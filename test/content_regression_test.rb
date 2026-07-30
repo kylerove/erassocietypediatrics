@@ -104,6 +104,25 @@ class ContentRegressionTest < Minitest::Test
     refute_includes protocols.fetch(12).fetch("resource_id"), 19
   end
 
+  def test_rachel_anthony_is_a_chco_bariatric_surgery_champion
+    contributor = yaml("_data/contributors/contributor-39.yml")
+    assert_equal 39, contributor.fetch("contributor_id")
+    assert_equal "Rachel Anthony", contributor.fetch("display_name")
+    assert_equal "CPNP, CBN", contributor.fetch("credentials")
+    assert_equal [1], contributor.fetch("institution_id")
+    assert_equal "rachel.anthony@childrenscolorado.org", contributor.fetch("email")
+    assert_equal "Bariatric Surgery", contributor.dig("translations", "en", "specialty")
+    assert_equal "NOT APPROVED", contributor.fetch("approved")
+    assert_nil contributor.fetch("reviewer_id")
+    assert_nil contributor.fetch("review_date")
+
+    protocol = yaml("_data/protocols/protocol-12.yml")
+    assert_equal [15, 39], protocol.fetch("surgery_champion_id")
+    assert_equal "NOT APPROVED", protocol.fetch("approved")
+    assert_nil protocol.fetch("reviewer_id")
+    assert_nil protocol.fetch("review_date")
+  end
+
   def test_requested_protocol_references_resolve_to_exact_pubmed_ids
     protocols = records("_data/protocols", "protocol_id")
     bibliography = BibTeX.open(File.join(ROOT, "_references/references.bib"))

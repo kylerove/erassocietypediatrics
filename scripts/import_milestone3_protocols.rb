@@ -131,7 +131,7 @@ SOURCE_PROTOCOLS = [
     slug: "bariatric-operations",
     source_id: "bariatric_eras",
     start_date: "2019-11-01",
-    surgery_champion_ids: [15],
+    surgery_champion_ids: [15, 39],
     anesthesiology_champion_ids: [16],
     publication_ids: ["derderian2020bariatric"],
     relationship_count: 24

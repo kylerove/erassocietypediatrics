@@ -30,7 +30,7 @@ created.
 | Protocol/process-measure relationships | 324 | `_data/protocol_process_measures/protocol-process-measure-1.yml` through `protocol-process-measure-324.yml` |
 | Process measures | 35 | `_data/process_measures/process-measure-1.yml` through `process-measure-35.yml` |
 | Institution-specific logic statements | 99 | `_data/protocol_process_measures_logic/protocol-process-measure-logic-1.yml` through `protocol-process-measure-logic-99.yml` |
-| Contributors | 38 | `_data/contributors/contributor-1.yml` through `contributor-38.yml` |
+| Contributors | 39 | `_data/contributors/contributor-1.yml` through `contributor-39.yml` |
 | Leadership assignments | 14 | `_data/leader_history/leader-history-1.yml` through `leader-history-14.yml` |
 | Institutions | 32 | `_data/institutions/institution-1.yml` through `institution-32.yml` |
 | Curated publications | 10 | `_data/publications/<citekey>.yml` |
@@ -39,7 +39,7 @@ created.
 | Meeting agendas | 8 files / 123 sessions | `_data/meeting_sessions/meeting-1.yml` through `meeting-8.yml` |
 | Downloadable resources | 60 files total; resources 1–56 approved by reviewer 1 on 2026-07-28; resources 57–60 awaiting review | `_data/resources/resource-1.yml` through `resource-60.yml`; files under `assets/resources/` |
 
-There are 644 new canonical entity YAML files. The bibliography is
+There are 645 new canonical entity YAML files. The bibliography is
 `_references/references.bib`. Thin review routes are in `_protocols/` and
 `_meetings/`. First-pass organizational history prose is in
 `about/index-en.md`.
@@ -90,6 +90,11 @@ The reproducible importers are:
   identities.
 - Decide whether the populated public emails should remain before approving a
   contributor.
+- Rachel Anthony, CPNP, CBN, is recorded as contributor 39 with Children's
+  Hospital Colorado and as an additional surgery champion for protocol 12,
+  Bariatric Operations. Her title and public professional profile were not
+  supplied; both her contributor record and the changed protocol remain
+  `NOT APPROVED` pending review.
 - Contributor portraits for Kyle O. Rove, Megan A. Brockel, and Mehul V. Raval
   were recovered from the owner-supplied legacy site in commit `dca33cc` and
   deterministically prepared as `1200 × 900` JPEG masters. Only the existing
