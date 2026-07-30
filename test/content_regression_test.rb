@@ -26,17 +26,17 @@ class ContentRegressionTest < Minitest::Test
   }.freeze
 
   PROTOCOL_RESOURCES = {
-    1 => [1, 15, 16, 19, 23, 24, 25, 47],
-    2 => [2, 15, 16, 19, 20, 21, 22, 51],
-    3 => [3, 15, 16, 19, 20, 21, 22, 50],
-    4 => [4, 15, 16, 19, 34, 35, 48],
+    1 => [1, 15, 16, 19, 23, 24, 25, 47, 59],
+    2 => [2, 15, 16, 19, 20, 21, 22, 51, 58],
+    3 => [3, 15, 16, 19, 20, 21, 22, 50, 58],
+    4 => [4, 15, 16, 19, 34, 35, 48, 57],
     5 => [5, 15, 16, 19, 46],
     6 => [6, 15, 16, 19, 45],
     7 => [7, 15, 16, 19, 36, 37, 38, 39, 40, 41, 44],
-    8 => [8, 15, 16, 17, 18, 19, 53, 56],
-    9 => [9, 15, 16, 17, 18, 19, 52, 55],
-    10 => [10, 15, 16, 17, 18, 19, 54, 55],
-    11 => [11, 15, 16, 19, 30, 31, 32, 33, 49, 55],
+    8 => [8, 15, 16, 17, 18, 19, 53, 56, 60],
+    9 => [9, 15, 16, 17, 18, 19, 52, 55, 60],
+    10 => [10, 15, 16, 17, 18, 19, 54, 55, 60],
+    11 => [11, 15, 16, 19, 30, 31, 32, 33, 49, 55, 60],
     12 => [12, 15, 16, 26, 27, 28, 29, 42],
     13 => [14, 15, 16, 19],
     14 => [13, 15, 16, 19, 43]
@@ -54,6 +54,36 @@ class ContentRegressionTest < Minitest::Test
       path: "assets/resources/urology_reconstruction_postop_order_set.pdf",
       title: "Urology Reconstruction Postoperative Order Set",
       sha256: "d864f9e547e4726ffd2c07d1394319b3e97210ca70bbec39ffc6ebf42b7a1c66"
+    }
+  }.freeze
+  ANESTHESIA_GUIDE_RESOURCES = {
+    57 => {
+      author_ids: [2, 10],
+      path: "assets/resources/anesthetic_guidelines_pediatric_adolescent_gynecology_2020.docx",
+      date: "2020-03-01",
+      title: "Anesthetic Guidelines for Pediatric and Adolescent Gynecology (March 2020)",
+      sha256: "f629dac091ac4d7cb83f561937643cb5e631d621907170cfd509a2edce6275ee"
+    },
+    58 => {
+      author_ids: [2, 9],
+      path: "assets/resources/anesthetic_guidelines_plastic_surgery_2021.docx",
+      date: "2021-05-06",
+      title: "Plastic Surgery ERAS Anesthetic Guidelines (May 2021)",
+      sha256: "b74c4f817f358009e4ad09db9ee94abe26074aa1060f5cd532c29ecff3585693"
+    },
+    59 => {
+      author_ids: [2, 7, 1],
+      path: "assets/resources/anesthetic_guidelines_microtia_2022.docx",
+      date: "2022-08-18",
+      title: "Anesthetic Guidelines for ERAS Patients with Microtia (2022)",
+      sha256: "40ca9ebdd04b8d7a3c42ba4568b18682d7ae69a12f40f02bfa27afa5a89e8c00"
+    },
+    60 => {
+      author_ids: [2, 1],
+      path: "assets/resources/anesthetic_guidelines_urology_2025.docx",
+      date: "2025-07-03",
+      title: "Anesthetic Guidelines for ERAS in Urologic Patients (2025)",
+      sha256: "2ea720fa1a846cd45b1665a52177da090638a516c9351e75878adba62bec684a"
     }
   }.freeze
 
@@ -123,8 +153,29 @@ class ContentRegressionTest < Minitest::Test
     end
   end
 
+  def test_anesthesia_guide_resources_match_owner_files_and_await_review
+    resources = records("_data/resources", "resource_id")
+
+    ANESTHESIA_GUIDE_RESOURCES.each do |resource_id, expected|
+      resource = resources.fetch(resource_id)
+      assert_equal expected.fetch(:author_ids), resource.fetch("author_id")
+      assert_equal [1], resource.fetch("institution_id")
+      assert_equal expected.fetch(:path), resource.fetch("file_path")
+      assert_equal(
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        resource.fetch("file_type")
+      )
+      assert_equal expected.fetch(:date), resource.fetch("author_date")
+      assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
+      assert_equal "NOT APPROVED", resource.fetch("approved")
+      assert_nil resource.fetch("reviewer_id")
+      assert_nil resource.fetch("review_date")
+      assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
+    end
+  end
+
   def test_owner_approval_batches_are_complete
-    assert_approval_batch("_data/resources", "resource_id", 1..56, "2026-07-28")
+    assert_approval_batch("_data/resources", "resource_id", 1..56, "2026-07-28", allow_extra: true)
     assert_approval_batch("_data/process_measures", "process_measure_id", 1..35)
     assert_approval_batch("_data/protocol_process_measures", "protocol_process_measure_id", 1..324)
     assert_approval_batch(
@@ -222,10 +273,16 @@ class ContentRegressionTest < Minitest::Test
                                            .to_h { |record| [record.fetch(id_key), record] }
   end
 
-  def assert_approval_batch(directory, id_key, expected_range, review_date = "2026-07-27")
+  def assert_approval_batch(directory, id_key, expected_range, review_date = "2026-07-27", allow_extra: false)
     batch = records(directory, id_key)
-    assert_equal expected_range.to_a, batch.keys
-    batch.each_value do |record|
+    expected_ids = expected_range.to_a
+    if allow_extra
+      assert_empty expected_ids - batch.keys
+    else
+      assert_equal expected_ids, batch.keys
+    end
+    expected_ids.each do |id|
+      record = batch.fetch(id)
       assert_equal "APPROVED", record.fetch("approved")
       assert_equal 1, record.fetch("reviewer_id")
       assert_equal review_date, record.fetch("review_date")

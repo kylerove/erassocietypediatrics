@@ -1,18 +1,21 @@
 # Milestone 3 first-pass content review
 
-Prepared July 16, 2026 and updated July 28, 2026 with the inpatient education
+Prepared July 16, 2026 and updated July 30, 2026 with the inpatient education
 flyer, shared get-started resource, urology patient-handout, pre-op checklist,
 plastics resource intake, ENT resource intake, bariatric resource intake, and
 colorectal resource intake. The inventory also includes bilingual Pediatric
 Surgery resources mapped to Oncology, two Gynecology protocol resources, and
 13 protocol audit reports. Two postoperative order-set resources are mapped to
-the three urology protocols and the Oncology protocol. The July 28 update also
-restores the meeting 3 speaker relationships from the owner-supplied Turin
-outline. This is the Milestone 3 handoff for owner and clinical review. It is
-not itself an approval record. On July 28, 2026, the project owner approved all
-56 canonical resource records as reviewer 1; the in-place metadata in those
-records is the approval record. The cautions below remain tracked as
-post-approval remediation items.
+the three urology protocols and the Oncology protocol. Four detailed CHCO
+anesthesia guides are mapped to the Gynecology, Plastic Surgery, Microtia,
+Urology, and cross-service Oncology protocols. The July 28 update also restores
+the meeting 3 speaker relationships from the owner-supplied Turin outline. This
+is the Milestone 3 handoff for owner and clinical review. It is not itself an
+approval record. On July 28, 2026, the project owner approved resources 1–56 as
+reviewer 1; the in-place metadata in those records is the approval record.
+Resources 57–60 and every protocol changed by their new relationships remain
+`NOT APPROVED` pending review. The cautions below remain tracked as remediation
+items.
 
 Approval state is recorded in each final canonical file. Records marked
 `approved: "NOT APPROVED"` are excluded from public entity indexes and detail
@@ -34,9 +37,9 @@ created.
 | Guidelines | 2 | `_data/guidelines/guideline-1.yml` and `guideline-2.yml` |
 | Meetings | 8 | `_data/meetings/meeting-1.yml` through `meeting-8.yml` |
 | Meeting agendas | 8 files / 123 sessions | `_data/meeting_sessions/meeting-1.yml` through `meeting-8.yml` |
-| Downloadable resources | 56 files approved by reviewer 1 on 2026-07-28 | `_data/resources/resource-1.yml` through `resource-56.yml`; files under `assets/resources/` |
+| Downloadable resources | 60 files total; resources 1–56 approved by reviewer 1 on 2026-07-28; resources 57–60 awaiting review | `_data/resources/resource-1.yml` through `resource-60.yml`; files under `assets/resources/` |
 
-There are 640 new canonical entity YAML files. The bibliography is
+There are 644 new canonical entity YAML files. The bibliography is
 `_references/references.bib`. Thin review routes are in `_protocols/` and
 `_meetings/`. First-pass organizational history prose is in
 `about/index-en.md`.
@@ -414,6 +417,43 @@ program. Do not merge either SPA event into canonical ASA meeting 8.
   text equivalent or remediated export remains required before production
   release.
 
+- Four owner-supplied CHCO anesthesia guides are appended to the relevant
+  protocol resource lists:
+
+  | Resource | Protocols | Final asset |
+  | --- | --- | --- |
+  | 57 — Anesthetic Guidelines for Pediatric and Adolescent Gynecology (March 2020) | 4 — Laparotomy and laparoscopic cases | `assets/resources/anesthetic_guidelines_pediatric_adolescent_gynecology_2020.docx` |
+  | 58 — Plastic Surgery ERAS Anesthetic Guidelines (May 2021) | 2 — Breast operations; 3 — Alveolar bone graft | `assets/resources/anesthetic_guidelines_plastic_surgery_2021.docx` |
+  | 59 — Anesthetic Guidelines for ERAS Patients with Microtia (2022) | 1 — Microtia | `assets/resources/anesthetic_guidelines_microtia_2022.docx` |
+  | 60 — Anesthetic Guidelines for ERAS in Urologic Patients (2025) | 8 — Urologic Reconstruction; 9 — Urology Non-Reconstruction; 10 — Upper Tract Endoscopy; 11 — Oncology operations | `assets/resources/anesthetic_guidelines_urology_2025.docx` |
+
+- The four DOCX files are byte-for-byte copies of the owner-supplied sources.
+  Their SHA-256 digests are recorded in `test/content_regression_test.rb`.
+  LibreOffice rendering produced 2, 2, 2, and 5 pages, respectively, with no
+  clipping or overlapping content. Structural inspection found no macros,
+  comments, tracked changes, embedded objects, or external relationships.
+- Resource 57 uses `author_date: "2020-03-01"` as a month-normalized
+  representation of the visible “March 2020” revision; the source does not
+  establish day-level precision.
+- Resource 58 maps existing contributor relationships for Megan A. Brockel and
+  Patrick Fernandez. Its visible author line also names Masaracchia and Mason,
+  who do not yet have contributor records; confirm their full identities and
+  create those records before approving the author mapping as complete.
+- Resource 59 contains 15 visibly highlighted text runs, including scopolamine
+  and regional-anesthesia details. Resolve whether the highlighting represents
+  draft edits and complete current clinical and layout review before approval.
+- Resource 60 explicitly covers reconstruction, pyeloplasty or ureteral
+  reimplantation, upper-tract urolithiasis, and oncologic procedures. Its
+  Oncology mapping therefore follows the guide's clinical scope despite the
+  urologic title; confirm that cross-service use is intended. Page 4 has dense,
+  misaligned nested bullets and page 5 begins with a carried-over sentence
+  fragment, so an accessible, corrected derivative is required for public
+  release.
+- Resources 57–60 require current clinical, institutional, accessibility, and
+  metadata review before approval. Adding each resource relationship changed
+  the corresponding protocol record, so protocols 1–4 and 8–11 were reset to
+  `NOT APPROVED` under the approval contract.
+
 - The audit reports are byte-for-byte copies attributed to institution 1,
   Children's Hospital Colorado, with `author_date: "2026-06-30"` from the
   visible reporting-period end date. Each is a one-page dashboard labeled Q2
@@ -596,8 +636,8 @@ until the remaining approval dependencies are resolved:
 - All 324 protocol/process-measure relationships were explicitly approved by
   reviewer 1 on `2026-07-27`, while their 14 parent protocols remain
   `NOT APPROVED`. Reverting those relationships would contradict the recorded
-  approval instruction. The linked resources are now approved, while other
-  protocol dependencies still require separate review.
+  approval instruction. Resources 1–56 are approved; resources 57–60 and their
+  new protocol relationships require separate review.
 - Exact-`4:3`, `1200 × 900` portrait masters now exist for current
   contributors 1, 2, and 3. Their contributor records require fresh owner
   approval because the image paths were added after the prior review.
@@ -611,7 +651,8 @@ expanding approval to contributors or protocols.
 2. Leadership history and About prose.
 3. Process measures and logic records.
 4. Bibliography, publications, and guideline records.
-5. Downloadable resources linked from protocols — completed `2026-07-28`.
+5. Downloadable resources linked from protocols — resources 1–56 completed
+   `2026-07-28`; resources 57–60 pending.
 6. Protocols and protocol/process-measure relationships.
 7. Meetings and meeting-session files.
 

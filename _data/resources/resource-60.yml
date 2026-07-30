@@ -1,0 +1,15 @@
+resource_id: 60
+author_id:
+  - 2
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/anesthetic_guidelines_urology_2025.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2025-07-03"
+translations:
+  en:
+    title: Anesthetic Guidelines for ERAS in Urologic Patients (2025)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

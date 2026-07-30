@@ -1,0 +1,16 @@
+resource_id: 59
+author_id:
+  - 2
+  - 7
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/anesthetic_guidelines_microtia_2022.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2022-08-18"
+translations:
+  en:
+    title: Anesthetic Guidelines for ERAS Patients with Microtia (2022)
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null
