@@ -9,7 +9,5 @@ institution_id,institution_name,variant,expected_intake_basename,current_state,n
 "14","University of Rochester Medical Center","mark","14-university-of-rochester-medical-center-mark","canonical_name_decision_pending","A 2026 University of Rochester Medicine lockup is stored but not wired; supply its mark and confirm the canonical rename."
 "16","ERAS® Society","lockup","16-eras-society-lockup","missing_vector_master","Supply the Society's original vector lockup."
 "16","ERAS® Society","mark","16-eras-society-mark","missing_vector_master","Supply the Society's original standalone vector mark."
-"19","Virginia Commonwealth University School of Medicine","lockup","19-virginia-commonwealth-university-school-of-medicine-lockup","official_download_gated","Supply the current School of Medicine lockup from the VCU brand portal."
-"19","Virginia Commonwealth University School of Medicine","mark","19-virginia-commonwealth-university-school-of-medicine-mark","official_download_gated","Supply the authorized standalone VCU mark."
 "22","Spencer Fox Eccles School of Medicine at the University of Utah","lockup","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-lockup","current_school_master_missing","The current site composes parent branding and HTML text; supply the exact current school lockup."
 "22","Spencer Fox Eccles School of Medicine at the University of Utah","mark","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-mark","current_school_master_missing","Supply the school-authorized standalone mark."

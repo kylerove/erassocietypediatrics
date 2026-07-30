@@ -2,7 +2,8 @@ institution_id: 19
 name: "Virginia Commonwealth University School of Medicine"
 organization_type: medical_school
 website: https://medschool.vcu.edu/
-logo_path: null
+logo_path: assets/images/institutions/virginia-commonwealth-university-school-of-medicine-lockup.svg
+logo_mark_path: assets/images/institutions/virginia-commonwealth-university-school-of-medicine-mark.svg
 city: "Richmond"
 region: "Virginia"
 country: "United States"
@@ -11,6 +12,6 @@ latitude: null
 translations:
   en:
     short_name: "VCU"
-approved: "APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

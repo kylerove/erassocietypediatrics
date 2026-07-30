@@ -66,3 +66,12 @@ The owner supplied a distinct Cincinnati Children's lockup and standalone
 symbol. These replace the prior public monochrome icon that had filled both
 display roles. The supplied files' Display-P3 palettes were converted to
 equivalent sRGB values without changing geometry.
+
+On 2026-07-30, the owner supplied a distinct VCU seal-and-wordmark lockup and
+standalone seal for the Virginia Commonwealth University School of Medicine
+record. The lockup visibly says “VCU” without a School of Medicine subtitle;
+the owner explicitly identified this parent-brand set for the school record.
+The earlier Children's Hospital of Richmond at VCU assets remain mapped only
+to that separate hospital record. The standalone seal's Display-P3 palette was
+normalized to the exact sRGB colors in the companion lockup without changing
+geometry.
