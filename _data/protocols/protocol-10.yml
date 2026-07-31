@@ -29,12 +29,12 @@ translations:
     - ureteroscopy
     - percutaneous nephrolithotomy
     case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
-    description: Institutional ERAS pathway for pediatric upper-tract stone and endoscopic procedures, including explicitly documented percutaneous nephrolithotomy conditions; broader procedure scope remains under review.
+    description: Institutional ERAS pathway for pediatric upper-tract stone and endoscopic procedures, including explicitly documented percutaneous nephrolithotomy conditions.
     included_stakeholders: []
     audit_tools_resources: An automated EHR report.
     audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
     audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
-    audit_frequency_timing: Quarterly.
+    audit_frequency_timing: Quarterly
     barriers_continued_challenges: null
     solutions_implemented: null
 approved: "NOT APPROVED"

@@ -73,7 +73,7 @@ class ContentRegressionTest < Minitest::Test
       sha256: "b74c4f817f358009e4ad09db9ee94abe26074aa1060f5cd532c29ecff3585693"
     },
     59 => {
-      author_ids: [2, 7, 1],
+      author_ids: [2, 7],
       path: "assets/resources/anesthetic_guidelines_microtia_2022.docx",
       date: "2022-08-18",
       title: "Anesthetic Guidelines for ERAS Patients with Microtia (2022)",
@@ -125,7 +125,7 @@ class ContentRegressionTest < Minitest::Test
       assert_equal PROTOCOL_RESOURCES.fetch(id), protocol.fetch("resource_id"), "protocol #{id} resources"
       assert_equal AUDIT_PEOPLE, protocol.dig("translations", "en", "audit_people"), "protocol #{id} audit people"
       assert_equal AUDIT_REPORTS, protocol.dig("translations", "en", "audit_reports"), "protocol #{id} audit reports"
-      assert_equal "Quarterly.", protocol.dig("translations", "en", "audit_frequency_timing"), "protocol #{id} audit frequency"
+      assert_equal "Quarterly", protocol.dig("translations", "en", "audit_frequency_timing"), "protocol #{id} audit frequency"
     end
 
     assert_equal 1, protocols.fetch(12).fetch("resource_id").count { |id| [19, 29].include?(id) }
@@ -139,10 +139,10 @@ class ContentRegressionTest < Minitest::Test
     assert_equal "CPNP, CBN", contributor.fetch("credentials")
     assert_equal [1], contributor.fetch("institution_id")
     assert_equal "rachel.anthony@childrenscolorado.org", contributor.fetch("email")
-    assert_equal "Bariatric Surgery", contributor.dig("translations", "en", "specialty")
-    assert_equal "NOT APPROVED", contributor.fetch("approved")
-    assert_nil contributor.fetch("reviewer_id")
-    assert_nil contributor.fetch("review_date")
+    assert_equal "Pediatric and Bariatric Surgery", contributor.dig("translations", "en", "specialty")
+    assert_equal "APPROVED", contributor.fetch("approved")
+    assert_equal 1, contributor.fetch("reviewer_id")
+    assert_equal "2026-07-30", contributor.fetch("review_date")
 
     protocol = yaml("_data/protocols/protocol-12.yml")
     assert_equal [15, 39], protocol.fetch("surgery_champion_id")
@@ -200,7 +200,7 @@ class ContentRegressionTest < Minitest::Test
     end
   end
 
-  def test_anesthesia_guide_resources_match_owner_files_and_await_review
+  def test_anesthesia_guide_resources_match_owner_files_and_owner_approval
     resources = records("_data/resources", "resource_id")
 
     ANESTHESIA_GUIDE_RESOURCES.each do |resource_id, expected|
@@ -214,9 +214,9 @@ class ContentRegressionTest < Minitest::Test
       )
       assert_equal expected.fetch(:date), resource.fetch("author_date")
       assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
-      assert_equal "NOT APPROVED", resource.fetch("approved")
-      assert_nil resource.fetch("reviewer_id")
-      assert_nil resource.fetch("review_date")
+      assert_equal "APPROVED", resource.fetch("approved")
+      assert_equal 1, resource.fetch("reviewer_id")
+      assert_equal "2026-07-30", resource.fetch("review_date")
       assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
     end
   end
@@ -308,7 +308,7 @@ class ContentRegressionTest < Minitest::Test
 
   def test_meeting_8_parent_title_and_ordered_roster
     meeting = yaml("_data/meetings/meeting-8.yml")
-    assert_equal "ANESTHESIOLOGY® 2021", meeting.dig("translations", "en", "parent_meeting")
+    assert_equal "ANESTHESIOLOGY® 2021 Annual Meeting", meeting.dig("translations", "en", "parent_meeting")
 
     sessions = yaml("_data/meeting_sessions/meeting-8.yml").fetch("sessions")
     roster = sessions.map do |session|

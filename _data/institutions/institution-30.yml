@@ -11,7 +11,7 @@ longitude: null
 latitude: null
 translations:
   en:
-    short_name: "Seattle Children's"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+    short_name: "SCH"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

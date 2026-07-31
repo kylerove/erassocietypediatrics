@@ -14,7 +14,7 @@ professional_profile_url: null
 pubmed_url: null
 translations:
   en:
-    specialty: "Bariatric Surgery"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+    specialty: "Pediatric and Bariatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-30"

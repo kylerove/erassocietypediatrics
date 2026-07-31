@@ -15,6 +15,6 @@ translations:
     description: >-
       ERAS® Society practice guideline for neonates in NICUs undergoing major
       noncardiac surgery; 16 recommendations in 11 domains.
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

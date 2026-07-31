@@ -10,12 +10,12 @@ institution_id:
   - 32
 profile_image_path: assets/images/contributors/martin-blakely.jpg
 email: Martin.L.Blakely@uth.tmc.edu
-orcid: null
+orcid: "0009-0004-6441-1834"
 professional_profile_url: https://med.uth.edu/pediatricsurgery/2022/10/28/martin-l-blakely-md/
 pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Blakely+ML%5BAuthor%5D
 translations:
   en:
     specialty: "Pediatric Surgery"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

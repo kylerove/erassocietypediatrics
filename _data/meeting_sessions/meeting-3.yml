@@ -316,6 +316,6 @@ sessions:
     en:
       title: 'Enhancing Recovery After Surgery (ERAS) in Pediatric Care: Adaptation and Implementation of the STRONGkids Nutritional Screening Tool in Ambulatory Care Setting Before Spinal Fusion Surgery'
       details: null
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

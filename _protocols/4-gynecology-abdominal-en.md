@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Laparotomy and laparoscopic cases ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for pediatric gynecologic abdominal procedures performed through laparotomy or laparoscopy, with procedure and setting boundaries still under review.
+description: Institutional ERAS pathway for pediatric gynecologic abdominal procedures performed through laparotomy or laparoscopy.
 permalink: "/protocols/chco-pediatric-and-adolescent-gynecology-laparotomy-and-laparoscopic-cases/"
 lang: en
 translation_key: protocol-4

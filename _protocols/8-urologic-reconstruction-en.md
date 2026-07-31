@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Urologic Reconstruction ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for complex pediatric urologic reconstruction, including operations involving bowel; the final procedure list remains under review.
+description: Institutional ERAS pathway for complex pediatric urologic reconstruction, including operations involving bowel.
 permalink: "/protocols/chco-pediatric-urology-urologic-reconstruction/"
 lang: en
 translation_key: protocol-8

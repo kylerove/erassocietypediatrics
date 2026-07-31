@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Colostomy Takedowns and Malone ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for colostomy takedown and Malone procedures; the status of related ACE, cecostomy, Chait, and revision procedures remains under review.
+description: Institutional ERAS pathway for colostomy takedown and Malone procedures.
 permalink: "/protocols/chco-pediatric-colorectal-colostomy-takedowns-and-malone/"
 lang: en
 translation_key: protocol-7

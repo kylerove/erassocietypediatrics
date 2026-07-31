@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Pectus ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for pediatric pectus excavatum repair; operative-technique and revision boundaries remain under review.
+description: Institutional ERAS pathway for pediatric pectus excavatum repair.
 permalink: "/protocols/chco-pediatric-surgery-pectus/"
 lang: en
 translation_key: protocol-13

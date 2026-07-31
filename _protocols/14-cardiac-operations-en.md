@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Cardiac operations ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for selected pediatric cardiac and cardiothoracic operations; eligible operations and CPB, sternotomy, thoracotomy, and ICU conditions remain under review.
+description: Institutional ERAS pathway for selected pediatric cardiac and cardiothoracic operations.
 permalink: "/protocols/chco-congenital-cardiothoracic-surgery-cardiac-operations/"
 lang: en
 translation_key: protocol-14

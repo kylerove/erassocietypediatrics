@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Microtia ERAS Protocol (Children's Hospital Colorado)
-description: Institutional ERAS pathway for children undergoing microtia surgery
+description: Institutional ERAS pathway for children undergoing microtia surgery.
 permalink: "/protocols/chco-pediatric-otolaryngology-microtia/"
 lang: en
 translation_key: protocol-1

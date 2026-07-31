@@ -18,6 +18,6 @@ pubmed_url: null
 translations:
   en:
     specialty: "Pediatric Anesthesiology"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

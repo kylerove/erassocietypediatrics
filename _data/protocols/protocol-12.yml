@@ -29,12 +29,12 @@ translations:
     - Roux-en-Y gastric bypass
     - vertical sleeve gastrectomy
     case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
-    description: Institutional ERAS pathway for pediatric bariatric operations, with current source evidence for sleeve gastrectomy and Roux-en-Y gastric bypass; revision and conversion scope remains under review.
+    description: Institutional ERAS pathway for pediatric bariatric operations, with current source evidence for sleeve gastrectomy and Roux-en-Y gastric bypass.
     included_stakeholders: []
     audit_tools_resources: An automated EHR report.
     audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
     audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
-    audit_frequency_timing: Quarterly.
+    audit_frequency_timing: Quarterly
     barriers_continued_challenges: >-
       Resolved: Families could find it confusing to maintain the otherwise
       sugar-free liquid diet while also giving full-sugar Gatorade or Powerade

@@ -16,6 +16,6 @@ pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Taylor+CM%5BAuthor%5D+pediatri
 translations:
   en:
     specialty: "Pediatric Anesthesiology"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-07-28"

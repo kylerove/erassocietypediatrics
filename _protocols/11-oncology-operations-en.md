@@ -1,7 +1,7 @@
 ---
 layout: protocol
 title: Oncology operations ERAS Protocol (Children's Hospital Colorado)
-description: Cross-service institutional ERAS pathway for selected pediatric abdominal or retroperitoneal oncologic resections; the qualifying operation list remains under review.
+description: Cross-service institutional ERAS pathway for selected pediatric abdominal or retroperitoneal oncologic resections.
 permalink: "/protocols/chco-pediatric-urology-and-pediatric-surgery-oncology-operations/"
 lang: en
 translation_key: protocol-11
