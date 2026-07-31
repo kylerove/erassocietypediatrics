@@ -62,7 +62,7 @@ class FrontMatterTest < Minitest::Test
       layout: protocol
       title: Wrong protocol title
       description: A route description.
-      permalink: /protocols/urology-non-reconstruction/
+      permalink: /protocols/ech-pediatric-urology-urology-non-reconstruction/
       lang: en
       translation_key: protocol-1
       protocol_id: 1
@@ -72,7 +72,7 @@ class FrontMatterTest < Minitest::Test
         - title: Protocols
           permalink: /protocols/
         - title: Wrong title
-          permalink: /protocols/urology-non-reconstruction/
+          permalink: /protocols/ech-pediatric-urology-urology-non-reconstruction/
       toc: true
       ---
     MARKDOWN
@@ -99,11 +99,30 @@ class FrontMatterTest < Minitest::Test
     File.write(institution, File.read(institution).sub("short_name: ECH", "short_name: null"))
     write(
       "_protocols/1-urology-non-reconstruction-en.md",
-      protocol_page(breadcrumb_title: "Urology Non-Reconstruction ERAS Protocol (Example Children's Hospital)")
+      protocol_page(
+        breadcrumb_title: "Urology Non-Reconstruction ERAS Protocol (Example Children's Hospital)",
+        permalink: "/protocols/example-children-s-hospital-pediatric-urology-urology-non-reconstruction/"
+      )
     )
     write("protocols-en.md", valid_page("Protocols", "/protocols/", "protocols", layout: "protocols"))
 
     validate!
+  end
+
+  def test_protocol_permalink_matches_canonical_institution_specialty_and_name
+    build_complete_repository
+    page = protocol_page(
+      breadcrumb_title: "Urology Non-Reconstruction ERAS Protocol (ECH)"
+    ).gsub(
+      "/protocols/ech-pediatric-urology-urology-non-reconstruction/",
+      "/protocols/1/"
+    )
+    write("_protocols/1-urology-non-reconstruction-en.md", page)
+    write("protocols-en.md", valid_page("Protocols", "/protocols/", "protocols", layout: "protocols"))
+
+    assert_validation_error(
+      %r{protocol permalink must be `/protocols/ech-pediatric-urology-urology-non-reconstruction/`}
+    ) { validate! }
   end
 
   def test_meeting_page_title_matches_canonical_localized_title
@@ -144,13 +163,16 @@ class FrontMatterTest < Minitest::Test
 
   private
 
-  def protocol_page(breadcrumb_title:)
+  def protocol_page(
+    breadcrumb_title:,
+    permalink: "/protocols/ech-pediatric-urology-urology-non-reconstruction/"
+  )
     <<~MARKDOWN
       ---
       layout: protocol
       title: Urology Non-Reconstruction ERAS Protocol (Example Children's Hospital)
       description: A route description for the institution-provided protocol.
-      permalink: /protocols/urology-non-reconstruction/
+      permalink: #{permalink}
       lang: en
       translation_key: protocol-1
       protocol_id: 1
@@ -160,7 +182,7 @@ class FrontMatterTest < Minitest::Test
         - title: Protocols
           permalink: /protocols/
         - title: #{breadcrumb_title}
-          permalink: /protocols/urology-non-reconstruction/
+          permalink: #{permalink}
       toc: true
       ---
     MARKDOWN

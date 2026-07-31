@@ -3,6 +3,7 @@
 require "csv"
 require "fileutils"
 require "yaml"
+require_relative "../lib/eras_site/protocol_permalink"
 
 SOURCE_PROTOCOLS = [
   {
@@ -437,7 +438,11 @@ SOURCE_PROTOCOLS.each do |spec|
   write_exclusive(File.join(protocol_directory, "protocol-#{spec.fetch(:id)}.yml"), explicit_yaml(record))
 
   protocol_name = applicability.fetch("protocol_name")
-  permalink = "/protocols/#{spec.fetch(:id)}/"
+  permalink = ErasSite::ProtocolPermalink.build(
+    institution_names: ["CHCO"],
+    specialty: applicability.fetch("specialty"),
+    protocol_name: protocol_name
+  )
   front_matter = {
     "layout" => "protocol",
     "title" => "#{protocol_name} ERAS Protocol (Children's Hospital Colorado)",

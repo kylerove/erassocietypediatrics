@@ -281,6 +281,15 @@ Author the common keys in the order shown below for readable reviews and predict
 | `breadcrumbs` | Ordered list of mappings | Defines the complete localized trail. Every item contains exactly `title` and a root-relative, locale-neutral `permalink`; the first item represents Home at `/` with a localized title, and the last item's permalink equals the page permalink. Ancestors render as links and the current item does not. The home file contains only its own Home item, which is not visibly rendered. |
 | `toc` | Boolean | Explicitly enables or suppresses the accessible in-page outline/table of contents, including layout-generated anchored sections. Use YAML `true` or `false`, never a quoted string. |
 
+Protocol-detail permalinks are derived as
+`/protocols/<institution-short-name>-<protocol-specialty>-<protocol-name>/`.
+Use the canonical English values, include linked institutions in stored
+`institution_id` order, and fall back to an institution's language-neutral
+full name only when its English `short_name` is blank. Normalize each component
+to lowercase ASCII kebab-case, join the components with one hyphen, and use the
+result unchanged for every translation sibling and the final breadcrumb.
+Validation rejects a protocol route that drifts from this rule.
+
 Two page-type keys extend, but do not replace, that common set:
 
 | Key | Requirement | Purpose and rules |

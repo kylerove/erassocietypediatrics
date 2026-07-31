@@ -6,6 +6,7 @@ require_relative "bibliography_validator"
 require_relative "citation_validator"
 require_relative "entity_validator"
 require_relative "front_matter_validator"
+require_relative "protocol_permalink"
 require_relative "reverse_index"
 require_relative "result"
 require_relative "ui_translations_validator"
@@ -420,15 +421,18 @@ module ErasSite
     end
 
     def validate_protocol_page_title(page, protocol, records)
+      institution_ids = Array(protocol.data["institution_id"])
+      institutions = institution_ids.filter_map do |id|
+        records.fetch("institutions").fetch(id.to_s, nil)
+      end
+      validate_protocol_page_permalink(page, protocol, institution_ids, institutions)
+
       name = protocol.data.dig("translations", page.locale, "protocol_name")
       unless name.is_a?(String) && !name.strip.empty?
         collector.add(page.relative_path, "protocol page requires a complete canonical `#{page.locale}` translation")
         return
       end
 
-      institutions = Array(protocol.data["institution_id"]).filter_map do |id|
-        records.fetch("institutions").fetch(id.to_s, nil)
-      end
       institution_names = institutions.filter_map { |institution| institution.data["name"] }
       expected = "#{name} ERAS Protocol"
       expected += " (#{institution_names.join('; ')})" unless institution_names.empty?
@@ -447,6 +451,32 @@ module ErasSite
       if !final_breadcrumb.is_a?(Hash) || final_breadcrumb["title"] != expected_breadcrumb
         collector.add(page.relative_path, "protocol final breadcrumb title must be `#{expected_breadcrumb}`")
       end
+    end
+
+    def validate_protocol_page_permalink(page, protocol, institution_ids, institutions)
+      return if institution_ids.empty? || institutions.length != institution_ids.length
+
+      institution_names = institutions.map do |institution|
+        short_name = institution.data.dig("translations", "en", "short_name")
+        short_name = nil unless short_name.is_a?(String) && !short_name.strip.empty?
+        short_name || institution.data["name"]
+      end
+      expected = ProtocolPermalink.build(
+        institution_names: institution_names,
+        specialty: protocol.data.dig("translations", "en", "protocol_specialty"),
+        protocol_name: protocol.data.dig("translations", "en", "protocol_name")
+      )
+      unless expected
+        collector.add(
+          page.relative_path,
+          "protocol permalink requires canonical English institution names, protocol_specialty, and protocol_name"
+        )
+        return
+      end
+
+      return if page.data["permalink"] == expected
+
+      collector.add(page.relative_path, "protocol permalink must be `#{expected}`")
     end
 
     def build_approved_indexes(records)
