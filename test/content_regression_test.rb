@@ -2,6 +2,7 @@
 
 require_relative "test_helper"
 require "bibtex"
+require "csv"
 require "digest"
 require "yaml"
 
@@ -218,6 +219,38 @@ class ContentRegressionTest < Minitest::Test
       assert image.bitmap?
       assert_equal 1200, image.width
       assert_equal 900, image.height
+    end
+  end
+
+  def test_researched_contributor_portraits_match_the_provenance_ledger
+    contributors = records("_data/contributors", "contributor_id")
+    ledger = CSV.read(
+      File.join(ROOT, "docs/research/contributor_images/profile_image_sources.csv"),
+      headers: true
+    )
+    ingested = ledger.select { |row| row.fetch("status") == "ingested" }
+    unresolved = ledger.select do |row|
+      row.fetch("status") == "no_usable_official_portrait_found"
+    end
+
+    assert_equal 32, ingested.length
+    ingested.each do |row|
+      contributor_id = Integer(row.fetch("contributor_id"), 10)
+      relative_path = row.fetch("output_path")
+      assert_equal relative_path, contributors.fetch(contributor_id).fetch("profile_image_path")
+
+      absolute_path = File.join(ROOT, relative_path)
+      image = ErasSite::ImageInspector.inspect(absolute_path)
+      assert image.bitmap?
+      assert_equal row.fetch("output_dimensions"), "#{image.width}x#{image.height}"
+      assert_equal image.width * 3, image.height * 4
+      assert_equal row.fetch("output_sha256"), Digest::SHA256.file(absolute_path).hexdigest
+    end
+
+    assert_equal [24, 31, 32, 33], unresolved.map { |row| Integer(row.fetch("contributor_id"), 10) }
+    unresolved.each do |row|
+      contributor = contributors.fetch(Integer(row.fetch("contributor_id"), 10))
+      refute contributor.key?("profile_image_path")
     end
   end
 

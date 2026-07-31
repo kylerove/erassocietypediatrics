@@ -7,6 +7,7 @@ credentials: "CPNP, CBN"
 title: []
 institution_id:
   - 1
+profile_image_path: assets/images/contributors/rachel-anthony.jpg
 email: rachel.anthony@childrenscolorado.org
 orcid: null
 professional_profile_url: null
