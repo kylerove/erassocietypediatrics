@@ -91,7 +91,17 @@ class ContributorInstitutionMapTest < Minitest::Test
     assert_equal ["1"], marker_ids(result.output_path)
   end
 
-  def test_rejects_an_unapproved_institution_referenced_by_an_approved_contributor
+  def test_rejects_a_missing_institution_referenced_by_an_approved_contributor
+    fixture = create_fixture("missing-institution")
+    write_contributor(fixture[:contributors], 1, [999])
+
+    result = run_map(fixture)
+
+    refute result.status.success?
+    assert_match(/reference missing institution_id value\(s\): 999/, result.stderr)
+  end
+
+  def test_omits_and_warns_for_an_approved_contributor_with_an_unapproved_institution
     fixture = create_fixture("unapproved-institution")
     write_contributor(fixture[:contributors], 1, [1])
     write_institution(
@@ -105,8 +115,33 @@ class ContributorInstitutionMapTest < Minitest::Test
 
     result = run_map(fixture)
 
-    refute result.status.success?
-    assert_match(/not APPROVED: 1/, result.stderr)
+    assert_success result
+    assert_empty marker_ids(result.output_path)
+    assert_match(
+      /omitting approved contributor record\(s\) with unapproved institution dependencies: 1 \(institution_id 1\)/,
+      result.stderr
+    )
+  end
+
+  def test_withholds_the_entire_contributor_but_keeps_independently_represented_institutions
+    fixture = create_fixture("dependency-complete-contributors")
+    write_contributor(fixture[:contributors], 1, [1, 2])
+    write_contributor(fixture[:contributors], 2, [1])
+    write_institution(fixture[:institutions], 1, name: "Mapped", latitude: "1", longitude: "1")
+    write_institution(
+      fixture[:institutions],
+      2,
+      name: "Unavailable",
+      latitude: "2",
+      longitude: "2",
+      approved: "NOT APPROVED"
+    )
+
+    result = run_map(fixture)
+
+    assert_success result
+    assert_equal ["1"], marker_ids(result.output_path)
+    assert_match(/1 \(institution_id 2\)/, result.stderr)
   end
 
   def test_omits_and_warns_for_a_represented_institution_without_coordinates

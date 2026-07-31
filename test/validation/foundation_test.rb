@@ -11,9 +11,15 @@ class FoundationTest < Minitest::Test
     result = validate!
 
     assert_equal ErasSite::Schema::ENTITIES.map(&:key), result.approved_indexes.keys
+    assert_equal ErasSite::Schema::ENTITIES.map(&:key), result.published_indexes.keys
+    assert_equal ErasSite::Schema::ENTITIES.map(&:key), result.withheld_approved_records.keys
     assert_equal %w[1 2], result.approved_indexes.fetch("contributors").keys
+    assert_equal %w[1 2], result.published_indexes.fetch("contributors").keys
     refute result.approved_indexes.fetch("contributors").key?("3")
     assert result.approved_indexes.frozen?
+    assert result.published_indexes.frozen?
+    assert result.withheld_approved_records.frozen?
+    assert result.withheld_approved_records.values.all?(&:empty?)
     assert result.approved_indexes.fetch("protocols").fetch("1").frozen?
     assert_equal ["paper1"], result.bibliography_citekeys
   end
@@ -77,11 +83,103 @@ class FoundationTest < Minitest::Test
     assert_validation_error(/references missing institutions ID 999/) { validate! }
   end
 
-  def test_approved_record_cannot_depend_on_unapproved_entity
+  def test_approved_record_with_unapproved_dependency_is_withheld_with_its_cascade
     build_complete_repository
     path = File.join(@tmpdir, "_data/resources/resource-1.yml")
     File.write(path, File.read(path).sub("author_id:\n  - 2", "author_id:\n  - 3"))
-    assert_validation_error(/depends on unapproved contributors ID 3/) { validate! }
+
+    result = validate!
+
+    assert result.approved_indexes.fetch("resources").key?("1")
+    refute result.published_indexes.fetch("resources").key?("1")
+    refute result.published_indexes.fetch("guidelines").key?("1")
+    refute result.published_indexes.fetch("meetings").key?("1")
+    refute result.published_indexes.fetch("meeting_sessions").key?("1")
+    refute result.published_indexes.fetch("protocols").key?("1")
+    refute result.published_indexes.fetch("protocol_process_measures").key?("1")
+    refute result.liquid_payload.fetch("entities").fetch("protocols").key?("1")
+    refute result.entity_page_publishable?("protocol_id" => 1)
+    refute result.entity_page_publishable?("meeting_id" => 1)
+
+    resource = result.withheld_approved_records.dig("resources", "1")
+    assert_equal "_data/resources/resource-1.yml", resource.fetch("path")
+    assert_equal(
+      [
+        {
+          "field" => "author_id",
+          "target_type" => "contributors",
+          "target_id" => 3,
+          "reason" => "not_approved"
+        }
+      ],
+      resource.fetch("dependencies")
+    )
+    join_dependency = result.withheld_approved_records
+                            .dig("protocol_process_measures", "1", "dependencies")
+                            .find { |dependency| dependency.fetch("target_type") == "protocols" }
+    assert_equal "dependency_withheld", join_dependency.fetch("reason")
+    assert result.withheld_approved_records.dig("resources", "1").frozen?
+  end
+
+  def test_unapproved_reviewer_is_an_existing_nonpublic_reference
+    build_complete_repository
+    reviewer = File.join(@tmpdir, "_data/contributors/contributor-1.yml")
+    File.write(
+      reviewer,
+      File.read(reviewer).sub(
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
+      )
+    )
+
+    result = validate!
+
+    refute result.approved_indexes.fetch("contributors").key?("1")
+    assert result.published_indexes.fetch("protocols").key?("1")
+    assert result.published_indexes.fetch("resources").key?("1")
+    assert result.withheld_approved_records.values.all?(&:empty?)
+    refute result.contributor_relationships.key?("1")
+  end
+
+  def test_reviewer_id_must_still_resolve
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/process_measures/process-measure-1.yml")
+    File.write(path, File.read(path).sub("reviewer_id: 1", "reviewer_id: 999"))
+
+    assert_validation_error(/reviewer_id references missing contributors ID 999/) { validate! }
+  end
+
+  def test_approved_join_publishes_automatically_after_its_parent_is_approved
+    build_complete_repository
+    protocol = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
+    original = File.read(protocol)
+    File.write(
+      protocol,
+      original.sub(
+        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
+        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
+      )
+    )
+
+    pending = validate!
+    assert pending.approved_indexes.fetch("protocol_process_measures").key?("1")
+    refute pending.published_indexes.fetch("protocol_process_measures").key?("1")
+    dependency = pending.withheld_approved_records
+                        .dig("protocol_process_measures", "1", "dependencies", 0)
+    assert_equal(
+      {
+        "field" => "protocol_id",
+        "target_type" => "protocols",
+        "target_id" => 1,
+        "reason" => "not_approved"
+      },
+      dependency
+    )
+
+    File.write(protocol, original)
+    published = validate!
+    assert published.published_indexes.fetch("protocol_process_measures").key?("1")
+    refute published.withheld_approved_records.fetch("protocol_process_measures").key?("1")
   end
 
   def test_invalid_approval_metadata_fails

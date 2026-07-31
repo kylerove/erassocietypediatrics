@@ -25,15 +25,15 @@ module ErasSite
       "resources" => "resource"
     }.freeze
 
-    attr_reader :approved, :build_date
+    attr_reader :published, :build_date
 
-    def initialize(approved_indexes, build_date:)
-      @approved = approved_indexes
+    def initialize(published_indexes, build_date:)
+      @published = published_indexes
       @build_date = build_date.is_a?(Date) ? build_date : build_date.to_date
     end
 
     def build
-      index = approved.fetch("contributors", {}).keys.each_with_object({}) do |contributor_id, memo|
+      index = published.fetch("contributors", {}).keys.each_with_object({}) do |contributor_id, memo|
         memo[contributor_id.to_s] = { "role_keys" => [], "role_sources" => {} }
       end
 
@@ -111,8 +111,8 @@ module ErasSite
       end
 
       records("meeting_sessions").each do |meeting_id, agenda|
-        # Approved indexes contain only publishable agendas, and repository
-        # validation requires their approved parent meeting.
+        # Published indexes contain only dependency-complete agendas, including
+        # a publishable parent meeting and every referenced contributor/resource.
         Array(agenda["sessions"]).each do |session|
           Array(session["contributors"]).each do |relationship|
             declared_role = relationship["role"]
@@ -205,7 +205,7 @@ module ErasSite
     end
 
     def records(entity_type)
-      approved.fetch(entity_type, {})
+      published.fetch(entity_type, {})
     end
 
     def deep_freeze(value)

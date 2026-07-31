@@ -16,6 +16,37 @@ module ErasSite
 
   class RepositoryValidator
     TIMEZONE_ENV_MUTEX = Mutex.new
+    PUBLIC_DEPENDENCY_FIELDS = {
+      "resources" => {
+        "author_id" => "contributors",
+        "institution_id" => "institutions"
+      }.freeze,
+      "guidelines" => {
+        "author_id" => "contributors",
+        "resource_id" => "resources"
+      }.freeze,
+      "meetings" => {
+        "contributor_id" => "contributors",
+        "resource_id" => "resources"
+      }.freeze,
+      "contributors" => {
+        "institution_id" => "institutions"
+      }.freeze,
+      "leader_history" => {
+        "leader_id" => "contributors"
+      }.freeze,
+      "protocols" => {
+        "institution_id" => "institutions",
+        "surgery_champion_id" => "contributors",
+        "anesthesiology_champion_id" => "contributors",
+        "resource_id" => "resources"
+      }.freeze,
+      "protocol_process_measures" => {
+        "protocol_id" => "protocols",
+        "process_measure_id" => "process_measures",
+        "protocol_process_measure_logic_id" => "protocol_process_measures_logic"
+      }.freeze
+    }.freeze
 
     attr_reader :source, :config, :collector, :locales, :timezone_name, :build_date
 
@@ -58,9 +89,15 @@ module ErasSite
       collector.raise_if_any!
 
       approved = build_approved_indexes(records)
-      relationships = ContributorReverseIndex.new(approved, build_date: build_date).build
+      published, withheld = build_published_indexes(records, approved)
+      validate_current_leader_images(records, published)
+      collector.raise_if_any!
+
+      relationships = ContributorReverseIndex.new(published, build_date: build_date).build
       FoundationResult.new(
         approved_indexes: approved,
+        published_indexes: published,
+        withheld_approved_records: withheld,
         contributor_relationships: relationships,
         pages: pages,
         ui_translations: ui_translations,
@@ -235,70 +272,80 @@ module ErasSite
         typed_records.each_value do |loaded|
           reviewer = loaded.data["reviewer_id"]
           validate_fk(loaded, "reviewer_id", reviewer, "contributors", records) unless reviewer.nil?
+          public_dependencies(loaded).each do |dependency|
+            validate_fk(
+              loaded,
+              dependency.fetch(:field),
+              dependency.fetch(:target_id),
+              dependency.fetch(:target_type),
+              records
+            )
+          end
         end
       end
 
-      each_record(records, "resources") do |loaded|
-        validate_fk(loaded, "author_id", loaded.data["author_id"], "contributors", records)
-        validate_fk(loaded, "institution_id", loaded.data["institution_id"], "institutions", records)
-      end
       each_record(records, "guidelines") do |loaded|
-        validate_fk(loaded, "author_id", loaded.data["author_id"], "contributors", records)
-        validate_fk(loaded, "resource_id", loaded.data["resource_id"], "resources", records)
         validate_citekeys(loaded, "publication_id", loaded.data["publication_id"], bibliography)
-      end
-      each_record(records, "meetings") do |loaded|
-        validate_fk(loaded, "contributor_id", loaded.data["contributor_id"], "contributors", records)
-        validate_fk(loaded, "resource_id", loaded.data["resource_id"], "resources", records)
-      end
-      each_record(records, "meeting_sessions") do |loaded|
-        validate_fk(loaded, "meeting_id", loaded.data["meeting_id"], "meetings", records)
-        Array(loaded.data["sessions"]).each_with_index do |session, index|
-          next unless session.is_a?(Hash)
-          contributors = Array(session["contributors"]).filter_map do |relationship|
-            relationship["contributor_id"] if relationship.is_a?(Hash)
-          end
-          validate_fk(loaded, "sessions[#{index}].contributors", contributors, "contributors", records)
-          validate_fk(loaded, "sessions[#{index}].resource_id", session["resource_id"], "resources", records)
-        end
       end
       each_record(records, "publications") do |loaded|
         validate_citekeys(loaded, "publication_id", loaded.data["publication_id"], bibliography)
         validate_publication_bibliography_metadata(loaded, bibliography[loaded.id])
       end
-      each_record(records, "contributors") do |loaded|
-        validate_fk(loaded, "institution_id", loaded.data["institution_id"], "institutions", records)
-      end
-      each_record(records, "leader_history") do |loaded|
-        validate_fk(loaded, "leader_id", loaded.data["leader_id"], "contributors", records)
-      end
       each_record(records, "protocols") do |loaded|
-        validate_fk(loaded, "institution_id", loaded.data["institution_id"], "institutions", records)
-        validate_fk(loaded, "surgery_champion_id", loaded.data["surgery_champion_id"], "contributors", records)
-        validate_fk(loaded, "anesthesiology_champion_id", loaded.data["anesthesiology_champion_id"], "contributors", records)
-        validate_fk(loaded, "resource_id", loaded.data["resource_id"], "resources", records)
         validate_citekeys(loaded, "publication_id", loaded.data["publication_id"], bibliography)
       end
-      each_record(records, "protocol_process_measures") do |loaded|
-        validate_fk(loaded, "protocol_id", loaded.data["protocol_id"], "protocols", records)
-        validate_fk(loaded, "process_measure_id", loaded.data["process_measure_id"], "process_measures", records)
-        validate_fk(loaded, "protocol_process_measure_logic_id", loaded.data["protocol_process_measure_logic_id"], "protocol_process_measures_logic", records)
-      end
-
-      validate_current_leader_images(records)
     end
 
     def validate_fk(source_record, field, values, target_type, records)
       Array(values).compact.each do |value|
         next unless value.is_a?(Integer) && value.positive?
         target = records.fetch(target_type).fetch(value.to_s, nil)
-        unless target
-          collector.add(source_record.path, "#{field} references missing #{target_type} ID #{value}")
-          next
+        collector.add(source_record.path, "#{field} references missing #{target_type} ID #{value}") unless target
+      end
+    end
+
+    def public_dependencies(loaded)
+      dependencies = []
+      fields = PUBLIC_DEPENDENCY_FIELDS.fetch(loaded.schema.key, {})
+      fields.each do |field, target_type|
+        append_dependencies(dependencies, field, loaded.data[field], target_type)
+      end
+
+      if loaded.schema.key == "meeting_sessions"
+        append_dependencies(dependencies, "meeting_id", loaded.data["meeting_id"], "meetings")
+        Array(loaded.data["sessions"]).each_with_index do |session, index|
+          next unless session.is_a?(Hash)
+
+          contributors = Array(session["contributors"]).filter_map do |relationship|
+            relationship["contributor_id"] if relationship.is_a?(Hash)
+          end
+          append_dependencies(
+            dependencies,
+            "sessions[#{index}].contributors",
+            contributors,
+            "contributors"
+          )
+          append_dependencies(
+            dependencies,
+            "sessions[#{index}].resource_id",
+            session["resource_id"],
+            "resources"
+          )
         end
-        if approved_record?(source_record) && !approved_record?(target)
-          collector.add(source_record.path, "approved #{source_record.schema.key} record depends on unapproved #{target_type} ID #{value}")
-        end
+      end
+
+      dependencies
+    end
+
+    def append_dependencies(output, field, values, target_type)
+      Array(values).compact.each do |target_id|
+        next unless target_id.is_a?(Integer) && target_id.positive?
+
+        output << {
+          field: field,
+          target_type: target_type,
+          target_id: target_id
+        }
       end
     end
 
@@ -362,14 +409,14 @@ module ErasSite
       value.to_s.tr("~", " ").gsub(/\s+/, " ").strip
     end
 
-    def validate_current_leader_images(records)
+    def validate_current_leader_images(records, published)
       each_record(records, "leader_history") do |loaded|
-        next unless approved_record?(loaded)
+        next unless published.fetch("leader_history").key?(loaded.id)
         starts = parse_date(loaded.data["term_start"])
         ending = parse_date(loaded.data["term_end"])
         next unless starts && starts <= build_date && (!ending || ending >= build_date)
         contributor = records.fetch("contributors")[loaded.data["leader_id"].to_s]
-        next unless contributor && approved_record?(contributor)
+        next unless contributor && published.fetch("contributors").key?(contributor.id)
         image_path = contributor.data["profile_image_path"]
         unless image_path.is_a?(String) && !image_path.strip.empty?
           collector.add(contributor.path, "approved current leader requires profile_image_path")
@@ -487,6 +534,60 @@ module ErasSite
           memo[id] = deep_copy_and_freeze(loaded.data)
         end.freeze
       end.freeze
+    end
+
+    def build_published_indexes(records, approved)
+      eligible = Schema::ENTITIES.each_with_object({}) do |schema, output|
+        output[schema.key] = records.fetch(schema.key).select do |_id, loaded|
+          approved_record?(loaded)
+        end
+      end
+      withheld = Schema::ENTITIES.each_with_object({}) { |schema, output| output[schema.key] = {} }
+
+      loop do
+        removals = []
+        Schema::ENTITIES.each do |schema|
+          eligible.fetch(schema.key).each do |id, loaded|
+            blockers = public_dependencies(loaded).filter_map do |dependency|
+              target_type = dependency.fetch(:target_type)
+              target_id = dependency.fetch(:target_id).to_s
+              next if eligible.fetch(target_type).key?(target_id)
+
+              target = records.fetch(target_type).fetch(target_id)
+              {
+                "field" => dependency.fetch(:field),
+                "target_type" => target_type,
+                "target_id" => dependency.fetch(:target_id),
+                "reason" => approved_record?(target) ? "dependency_withheld" : "not_approved"
+              }
+            end
+            removals << [schema.key, id, loaded, blockers] unless blockers.empty?
+          end
+        end
+        break if removals.empty?
+
+        removals.each do |entity_type, id, loaded, blockers|
+          eligible.fetch(entity_type).delete(id)
+          withheld.fetch(entity_type)[id] = {
+            "path" => loaded.path,
+            "dependencies" => blockers
+          }
+        end
+      end
+
+      published = Schema::ENTITIES.each_with_object({}) do |schema, output|
+        output[schema.key] = eligible.fetch(schema.key).each_key.each_with_object({}) do |id, typed|
+          typed[id] = approved.fetch(schema.key).fetch(id)
+        end.freeze
+      end.freeze
+      ordered_withheld = Schema::ENTITIES.each_with_object({}) do |schema, output|
+        typed = withheld.fetch(schema.key)
+        output[schema.key] = typed.keys
+                                       .sort_by { |key| numeric_key?(key) ? [0, key.to_i, key] : [1, 0, key] }
+                                       .each_with_object({}) { |id, ordered| ordered[id] = typed.fetch(id) }
+      end
+
+      [published, deep_copy_and_freeze(ordered_withheld)]
     end
 
     def each_record(records, type, &block)

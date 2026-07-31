@@ -29,7 +29,7 @@ module ErasSite
     def publish(result, site)
       return unless result
 
-      site.data["entities"] = result.approved_indexes
+      site.data["entities"] = result.published_indexes
       site.data["derived"] ||= {}
       site.data["derived"]["contributor_relationships"] = result.contributor_relationships
       gate_entity_documents(site, result)

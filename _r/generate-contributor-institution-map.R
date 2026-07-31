@@ -727,9 +727,65 @@ parsed_contributor_institution_ids <- lapply(
 )
 
 approved_contributor_indices <- which(contributors$approved == "APPROVED")
-referenced_ids <- character()
+all_referenced_ids <- character()
 if (length(approved_contributor_indices) > 0L) {
   for (index in approved_contributor_indices) {
+    all_referenced_ids <- c(
+      all_referenced_ids,
+      parsed_contributor_institution_ids[[index]]
+    )
+  }
+}
+all_referenced_ids <- unique(all_referenced_ids)
+
+missing_ids <- setdiff(all_referenced_ids, institutions$institution_id)
+if (length(missing_ids) > 0L) {
+  fail(paste0(
+    "approved contributors reference missing institution_id value(s): ",
+    paste(missing_ids, collapse = ", ")
+  ))
+}
+
+approved_institution_ids <- institutions$institution_id[institutions$approved == "APPROVED"]
+dependency_incomplete <- vapply(
+  approved_contributor_indices,
+  function(index) {
+    any(!(parsed_contributor_institution_ids[[index]] %in% approved_institution_ids))
+  },
+  logical(1L),
+  USE.NAMES = FALSE
+)
+withheld_contributor_indices <- approved_contributor_indices[dependency_incomplete]
+if (length(withheld_contributor_indices) > 0L) {
+  details <- vapply(
+    withheld_contributor_indices,
+    function(index) {
+      unavailable <- parsed_contributor_institution_ids[[index]][
+        !(parsed_contributor_institution_ids[[index]] %in% approved_institution_ids)
+      ]
+      paste0(
+        contributors$contributor_id[[index]],
+        " (institution_id ",
+        paste(unavailable, collapse = ", "),
+        ")"
+      )
+    },
+    character(1L),
+    USE.NAMES = FALSE
+  )
+  warn_map(paste0(
+    "omitting approved contributor record(s) with unapproved institution dependencies: ",
+    paste(details, collapse = "; ")
+  ))
+}
+
+eligible_contributor_indices <- setdiff(
+  approved_contributor_indices,
+  withheld_contributor_indices
+)
+referenced_ids <- character()
+if (length(eligible_contributor_indices) > 0L) {
+  for (index in eligible_contributor_indices) {
     referenced_ids <- c(
       referenced_ids,
       parsed_contributor_institution_ids[[index]]
@@ -738,23 +794,8 @@ if (length(approved_contributor_indices) > 0L) {
 }
 referenced_ids <- unique(referenced_ids)
 
-missing_ids <- setdiff(referenced_ids, institutions$institution_id)
-if (length(missing_ids) > 0L) {
-  fail(paste0(
-    "approved contributors reference missing institution_id value(s): ",
-    paste(missing_ids, collapse = ", ")
-  ))
-}
-
 represented_indices <- match(referenced_ids, institutions$institution_id)
 represented <- institutions[represented_indices, , drop = FALSE]
-unapproved_references <- represented$institution_id[represented$approved != "APPROVED"]
-if (length(unapproved_references) > 0L) {
-  fail(paste0(
-    "approved contributors reference institution record(s) that are not APPROVED: ",
-    paste(unapproved_references, collapse = ", ")
-  ))
-}
 
 if (nrow(represented) > 0L) {
   blank_names <- represented$institution_id[represented$name == ""]
