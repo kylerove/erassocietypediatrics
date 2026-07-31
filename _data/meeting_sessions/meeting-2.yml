@@ -18,6 +18,8 @@ sessions:
   end_time: '08:25'
   track: main
   location: Zoom
+  resource_id:
+  - 61
   translations:
     en:
       title: 'Patient Reported Outcome Measures: How to Integrate Into Practice'
@@ -32,6 +34,8 @@ sessions:
   contributors:
   - contributor_id: 27
     role: speaker
+  resource_id:
+  - 62
   translations:
     en:
       title: ERAS For Ambulatory Surgery
@@ -46,6 +50,8 @@ sessions:
   contributors:
   - contributor_id: 23
     role: speaker
+  resource_id:
+  - 63
   translations:
     en:
       title: Financial Impact of ERAS Implementation
@@ -82,6 +88,8 @@ sessions:
   contributors:
   - contributor_id: 22
     role: speaker
+  resource_id:
+  - 64
   translations:
     en:
       title: Developing ERAS Guidelines for Pediatric Surgery
@@ -181,6 +189,8 @@ sessions:
   end_time: '11:10'
   track: main
   location: Zoom
+  resource_id:
+  - 65
   translations:
     en:
       title: 'ERAS and Data Science: How to Practically Make It Work'
@@ -246,6 +256,6 @@ sessions:
     en:
       title: Closing Remarks & Evaluation Overview
       details: null
-approved: "APPROVED"
-reviewer_id: 1
-review_date: "2026-07-27"
+approved: "NOT APPROVED"
+reviewer_id: null
+review_date: null

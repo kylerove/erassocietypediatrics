@@ -45,7 +45,7 @@ layout: default
                       {% if session.eras_resources and session.eras_resources != empty %}
                         <ul class="agenda-session-resources">
                           {% for resource in session.eras_resources %}
-                            <li><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a> <small>{{ resource.file_type }}</small></li>
+                            <li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a> <small>{{ resource.file_type }}</small></li>
                           {% endfor %}
                         </ul>
                       {% endif %}
@@ -66,7 +66,7 @@ layout: default
               <h2>{{ translation.meeting_materials }}</h2>
               {% if meeting.eras_resources and meeting.eras_resources != empty %}
                 <ul class="resource-list">
-                  {% for resource in meeting.eras_resources %}<li><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a></li>{% endfor %}
+                  {% for resource in meeting.eras_resources %}<li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}
                 </ul>
               {% else %}
                 <p>{{ translation.content_pending_review }}</p>

@@ -112,7 +112,7 @@ layout: default
               {% for protocol in protocols %}
                 <td>
                   {% if protocol.eras_resources and protocol.eras_resources != empty %}
-                    <ul class="resource-list">{% for resource in protocol.eras_resources %}<li><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>
+                    <ul class="resource-list">{% for resource in protocol.eras_resources %}<li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>
                   {% endif %}
                   <a class="text-link" href="{{ protocol.eras_url | relative_url }}">{{ translation.view_details }}</a>
                 </td>

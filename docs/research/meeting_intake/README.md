@@ -21,6 +21,11 @@ These files are noncanonical research records created from sources explicitly id
 ## Publication safeguards
 
 - Do not copy absolute local filesystem paths into canonical/public records.
+- Five official CHCO-hosted 2022 presentation PDFs are represented as
+  external-link resources 61–65 and mapped to meeting 2 sessions `m2-s02`,
+  `m2-s03`, `m2-s04`, `m2-s07`, and `m2-s15`. They remain on the authoritative
+  host and are not copied into the repository. The new resources and changed
+  agenda await approval.
 - Do not publish historical Zoom access details, private invitation lists, email addresses, internal QR-code instructions, speaker notes, comments, or file metadata without review.
 - No supplied presentation binary is public-ready merely because it appears in this inventory.
 - The 2021 Brockel deck is specifically blocked because visual review found patient PHI and potentially identifying imagery.

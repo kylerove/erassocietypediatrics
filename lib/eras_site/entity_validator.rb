@@ -320,7 +320,15 @@ module ErasSite
       if Array(authors).empty? && Array(institutions).empty?
         add(path, "resource requires at least one author_id or institution_id")
       end
-      repository_path(record["file_path"], "file_path", path, prefix: "assets/resources/")
+      file_path = record["file_path"]
+      external_url = record["external_url"]
+      if file_path.nil? && external_url.nil?
+        add(path, "resource requires exactly one of file_path or external_url")
+      elsif !file_path.nil? && !external_url.nil?
+        add(path, "resource may define only one of file_path or external_url")
+      end
+      repository_path(file_path, "file_path", path, prefix: "assets/resources/") unless file_path.nil?
+      url(external_url, "external_url", path) unless external_url.nil?
       mime(record["file_type"], "file_type", path)
       date_string(record["author_date"], "author_date", path)
     end

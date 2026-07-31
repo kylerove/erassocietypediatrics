@@ -207,8 +207,8 @@ module ErasSite
         directory: "_data/resources",
         filename_pattern: /\Aresource-([1-9][0-9]*)\.yml\z/,
         id_key: "resource_id",
-        keys: %w[resource_id author_id institution_id file_path file_type author_date translations],
-        required: %w[resource_id author_id institution_id file_path file_type author_date translations],
+        keys: %w[resource_id author_id institution_id file_path external_url file_type author_date translations],
+        required: %w[resource_id author_id institution_id file_type author_date translations],
         translations: TRANSLATION_FIELDS.fetch("resources")
       )
     ].freeze

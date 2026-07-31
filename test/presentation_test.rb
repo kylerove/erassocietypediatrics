@@ -103,6 +103,14 @@ class PresentationTest < Minitest::Test
           "file_path" => "assets/resources/slides.pdf",
           "file_type" => "application/pdf",
           "translations" => { "en" => { "title" => "Session slides" } }
+        },
+        "8" => {
+          "resource_id" => 8,
+          "author_id" => [5],
+          "institution_id" => [],
+          "external_url" => "https://example.org/external-slides.pdf",
+          "file_type" => "application/pdf",
+          "translations" => { "en" => { "title" => "External session slides" } }
         }
       },
       "meetings" => {
@@ -130,7 +138,7 @@ class PresentationTest < Minitest::Test
             {
               "session_id" => "m1-s01",
               "contributors" => [{ "contributor_id" => 5, "role" => "other" }],
-              "resource_id" => [7],
+              "resource_id" => [7, 8],
               "translations" => { "en" => { "title" => "Implementation", "details" => nil } }
             }
           ]
@@ -148,6 +156,8 @@ class PresentationTest < Minitest::Test
     assert_equal "Example congress", denver.dig("translations", "en", "parent_meeting")
     assert_equal Time.utc(2026, 7, 15, 6, 15, 0).to_i, denver["eras_starts_at_epoch"]
     assert_equal "Session slides", denver.dig("eras_sessions", 0, "eras_resources", 0, "translations", "en", "title")
+    assert_equal "https://example.org/external-slides.pdf", denver.dig("eras_sessions", 0, "eras_resources", 1, "external_url")
+    refute denver.dig("eras_sessions", 0, "eras_resources", 1).key?("file_path")
     assert_equal ["meeting_contributor"], denver.dig("eras_sessions", 0, "eras_contributors", 0, "eras_roles")
     assert_equal %w[1 2], eras.dig("published", "meetings").map { |meeting| meeting["eras_id"] }
   end

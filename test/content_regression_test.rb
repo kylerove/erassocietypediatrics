@@ -87,6 +87,33 @@ class ContentRegressionTest < Minitest::Test
       sha256: "2ea720fa1a846cd45b1665a52177da090638a516c9351e75878adba62bec684a"
     }
   }.freeze
+  MEETING_PRESENTATION_RESOURCES = {
+    61 => {
+      session_id: "m2-s02",
+      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%201_Patient%20Reported%20Outcome%20Measures_Zee.pdf",
+      title: "Patient Reported Outcome Measures: How to Integrate Into Practice — Rebecca Zee Presentation Slides"
+    },
+    62 => {
+      session_id: "m2-s03",
+      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%202_ERAS%20for%20Abulatory%20Surgery_Childress.pdf",
+      title: "ERAS for Ambulatory Surgery — Krista Childress Presentation Slides"
+    },
+    63 => {
+      session_id: "m2-s04",
+      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%203_Financial%20Impact%20of%20ERAS_Scott.pdf",
+      title: "Financial Impact of ERAS Implementation — Michael Scott Presentation Slides"
+    },
+    64 => {
+      session_id: "m2-s07",
+      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%204_Developing%20ERAS%20Guidelines%20for%20Peds%20Surgery_Brindle.pdf",
+      title: "Developing ERAS Guidelines for Pediatric Surgery — Mary Brindle Presentation Slides"
+    },
+    65 => {
+      session_id: "m2-s15",
+      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%208_ERAS%20and%20Data%20Science_Gort.pdf",
+      title: "ERAS and Data Science: How to Practically Make It Work — Wendy Gort Presentation Slides"
+    }
+  }.freeze
 
   def test_protocol_dates_resources_and_audit_fields_match_owner_intake
     protocols = records("_data/protocols", "protocol_id")
@@ -192,6 +219,31 @@ class ContentRegressionTest < Minitest::Test
       assert_nil resource.fetch("review_date")
       assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
     end
+  end
+
+  def test_virtual_meeting_presentations_link_to_official_external_resources
+    resources = records("_data/resources", "resource_id")
+    sessions = yaml("_data/meeting_sessions/meeting-2.yml").fetch("sessions").to_h do |session|
+      [session.fetch("session_id"), session]
+    end
+
+    MEETING_PRESENTATION_RESOURCES.each do |resource_id, expected|
+      resource = resources.fetch(resource_id)
+      assert_equal expected.fetch(:url), resource.fetch("external_url")
+      refute resource.key?("file_path")
+      assert_equal "application/pdf", resource.fetch("file_type")
+      assert_equal "2022-06-17", resource.fetch("author_date")
+      assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
+      assert_equal "NOT APPROVED", resource.fetch("approved")
+      assert_nil resource.fetch("reviewer_id")
+      assert_nil resource.fetch("review_date")
+      assert_equal [resource_id], sessions.fetch(expected.fetch(:session_id)).fetch("resource_id")
+    end
+
+    agenda = yaml("_data/meeting_sessions/meeting-2.yml")
+    assert_equal "NOT APPROVED", agenda.fetch("approved")
+    assert_nil agenda.fetch("reviewer_id")
+    assert_nil agenda.fetch("review_date")
   end
 
   def test_owner_approval_batches_are_complete

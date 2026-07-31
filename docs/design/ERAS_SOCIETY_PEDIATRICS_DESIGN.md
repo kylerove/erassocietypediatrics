@@ -429,7 +429,10 @@ Rules:
 - `institution_id` is an ordered array of zero or more institution IDs.
 - At least one of `author_id` or `institution_id` must be nonempty; either may be `[]` when the other supplies the complete attribution, and both may be populated.
 - `file_type` is a MIME type such as `application/pdf` or `application/vnd.openxmlformats-officedocument.presentationml.presentation`.
+- Exactly one of `file_path` or `external_url` is required.
 - `file_path` is repository-relative and may not contain an absolute local filesystem path.
+- `external_url` is an absolute HTTP(S) URL for a resource that should remain
+  on its authoritative host rather than be copied into the repository.
 - `title` exists only under each locale in `translations`; an approved resource requires a nonblank English title.
 
 ### Guidelines

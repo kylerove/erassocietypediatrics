@@ -70,6 +70,36 @@ class SchemaValidationTest < Minitest::Test
     assert_match(/must be under assets\/resources\//, error.message)
   end
 
+  def test_resource_may_use_an_external_url_instead_of_a_local_file
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/resources/resource-1.yml")
+    File.write(
+      path,
+      File.read(path).sub(
+        "file_path: assets/resources/example.pdf",
+        "external_url: https://example.org/session-slides.pdf"
+      )
+    )
+
+    validate!
+  end
+
+  def test_resource_requires_exactly_one_local_file_or_external_url
+    build_complete_repository
+    path = File.join(@tmpdir, "_data/resources/resource-1.yml")
+    File.write(
+      path,
+      File.read(path).sub(
+        "file_path: assets/resources/example.pdf",
+        "file_path: assets/resources/example.pdf\nexternal_url: https://example.org/session-slides.pdf"
+      )
+    )
+    assert_validation_error(/may define only one of file_path or external_url/) { validate! }
+
+    File.write(path, File.read(path).sub(/file_path:.*\nexternal_url:.*\n/, ""))
+    assert_validation_error(/requires exactly one of file_path or external_url/) { validate! }
+  end
+
   def test_approved_translation_required_values_cannot_be_blank
     build_complete_repository
     path = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
