@@ -37,6 +37,7 @@ Target domain: `https://erassocietypeds.org` · Public email: `admin@erassociety
    ```
 
 ## 2. Cloudflare Configuration
+0. **Local API Credentials (outside git):** Run `./deploy/cloudflare/setup-credentials.sh` to store a zone-scoped Cloudflare API token in `~/.config/erassocietypeds/cloudflare.env` (`chmod 600`), then inspect current settings with `./deploy/cloudflare/check-zone.sh`.
 1. **DNS:** Proxy (`orange cloud`) `A` record for `erassocietypeds.org` and `www` → droplet IP.
 2. **SSL/TLS:** Set encryption mode to **`Full (strict)`** and minimum TLS version to **TLS 1.2**.
 3. **Analytics:** Use **Cloudflare aggregate edge analytics only** (keep Web Analytics JS beacon disabled so zero third-party scripts or cookies are injected).

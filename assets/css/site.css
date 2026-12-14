@@ -1141,8 +1141,8 @@ a:focus {
   border-radius: 12px;
   box-shadow: 0 12px 34px rgba(11, 47, 91, 0.07);
   display: grid;
-  gap: 34px;
-  grid-template-columns: minmax(230px, 0.72fr) minmax(0, 1.7fr);
+  gap: 28px;
+  grid-template-columns: minmax(220px, 0.52fr) minmax(0, 1.85fr);
   margin: 0 0 52px;
   overflow: hidden;
   padding: 28px 34px;
@@ -1191,7 +1191,7 @@ a:focus {
 .contributor-map-figure img {
   display: block;
   height: auto;
-  max-height: 285px;
+  max-height: 460px;
   object-fit: contain;
   width: 100%;
 }
@@ -1643,10 +1643,58 @@ a:focus {
   color: var(--eras-navy);
   display: flex;
   flex: 0 0 42px;
+  font-size: 19px;
   height: 42px;
   justify-content: center;
   margin-right: 14px;
 }
+
+.resource-icon--pdf {
+  background: #fdecec;
+  color: #b42318;
+}
+
+.resource-icon--word {
+  background: #e8f1fc;
+  color: #1d4ed8;
+}
+
+.resource-icon--powerpoint {
+  background: #fef1e6;
+  color: #c2410c;
+}
+
+.resource-icon--zip {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.resource-icon--text {
+  background: #eef6f7;
+  color: var(--eras-teal-dark);
+}
+
+.resource-icon--video {
+  background: #fdecec;
+  color: #b91c1c;
+}
+
+.resource-icon--link {
+  background: var(--eras-sky);
+  color: var(--eras-navy);
+}
+
+.resource-inline-icon {
+  color: var(--eras-navy);
+  margin-right: 6px;
+}
+
+.resource-inline-icon--pdf { color: #b42318; }
+.resource-inline-icon--word { color: #1d4ed8; }
+.resource-inline-icon--powerpoint { color: #c2410c; }
+.resource-inline-icon--zip { color: #475569; }
+.resource-inline-icon--text { color: var(--eras-teal-dark); }
+.resource-inline-icon--video { color: #b91c1c; }
 
 .resource-copy {
   flex: 1 1 auto;
@@ -1783,10 +1831,6 @@ a:focus {
   height: 100%;
   object-fit: contain;
   width: 100%;
-}
-
-.row > [class*="col-"]:nth-child(2n) .protocol-card-top {
-  border-top-color: var(--eras-coral);
 }
 
 .protocol-card h3 {
@@ -2513,19 +2557,15 @@ a:focus {
   border-top: 5px solid var(--eras-teal);
   flex: 1 1 auto;
   min-width: 0;
-  padding: 27px;
-}
-
-.protocol-card:nth-child(even) .card-body {
-  border-top-color: var(--eras-coral);
+  padding: 20px 22px;
 }
 
 .protocol-card h2,
 .protocol-card h3 {
   color: var(--eras-navy-deep);
-  font-size: 21px;
+  font-size: 19px;
   line-height: 1.35;
-  margin: 12px 0 9px;
+  margin: 10px 0 8px;
   overflow-wrap: anywhere;
 }
 
@@ -2535,8 +2575,8 @@ a:focus {
   border-top: 1px solid var(--eras-line);
   display: flex;
   justify-content: flex-end;
-  min-height: 60px;
-  padding: 10px 26px;
+  min-height: 48px;
+  padding: 8px 22px;
 }
 
 .protocol-card .card-footer a {
@@ -2625,6 +2665,14 @@ a:focus {
   line-height: 1.4;
   margin: 0 0 7px;
   overflow-wrap: anywhere;
+}
+
+.meetings-group-future {
+  margin-bottom: 48px;
+}
+
+.meeting-list .meeting-card-future {
+  border-left: 5px solid var(--eras-teal);
 }
 
 .meeting-list .meeting-card {
@@ -2776,7 +2824,7 @@ a:focus {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  max-width: 150px;
+  max-width: 124px;
   min-width: 0;
 }
 
@@ -2784,10 +2832,10 @@ a:focus {
   background: #fff;
   border: 1px solid var(--eras-line);
   border-radius: 8px;
-  height: 80px;
+  height: 52px;
   object-fit: contain;
-  padding: 8px;
-  width: 110px;
+  padding: 6px;
+  width: 78px;
 }
 
 .overview-logos span {
@@ -3512,22 +3560,24 @@ a:focus {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .institution-logo-list > div,
 .institution-logo-list > figure {
-  display: grid;
-  gap: 5px;
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
   margin: 0;
-  max-width: 140px;
+  max-width: 100%;
 }
 
 .institution-logo-list img {
-  height: auto;
-  max-height: 80px;
-  max-width: 130px;
+  height: 36px;
+  max-height: 36px;
+  max-width: 64px;
   object-fit: contain;
+  width: auto;
 }
 
 .institution-logo-list :where(figcaption, span) {

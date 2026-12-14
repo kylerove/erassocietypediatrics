@@ -45,7 +45,7 @@ layout: default
                       {% if session.eras_resources and session.eras_resources != empty %}
                         <ul class="agenda-session-resources">
                           {% for resource in session.eras_resources %}
-                            <li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a> <small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small></li>
+                            <li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw resource-inline-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"></i>{{ resource.translations[active_language].title }}</a> <small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small></li>
                           {% endfor %}
                         </ul>
                       {% endif %}
@@ -66,7 +66,7 @@ layout: default
               <h2>{{ translation.meeting_materials }}</h2>
               {% if meeting.eras_resources and meeting.eras_resources != empty %}
                 <ul class="resource-list">
-                  {% for resource in meeting.eras_resources %}<li><div><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a>{% if resource.eras_file_label or resource.author_date %}<br><small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small>{% endif %}</div></li>{% endfor %}
+                  {% for resource in meeting.eras_resources %}<li><span class="resource-icon resource-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw"></i></span><div class="resource-copy"><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a>{% if resource.eras_file_label or resource.author_date %}<br><small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small>{% endif %}</div></li>{% endfor %}
                 </ul>
               {% else %}
                 <p>{{ translation.not_listed }}</p>

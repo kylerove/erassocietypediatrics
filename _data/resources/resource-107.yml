@@ -1,0 +1,14 @@
+resource_id: 107
+author_id:
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/madrid_2022_pediatric_urology_eras_rove.pdf
+file_type: application/pdf
+author_date: "2022-06-01"
+translations:
+  en:
+    title: "ERAS in Pediatric Urology (Kyle O. Rove, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

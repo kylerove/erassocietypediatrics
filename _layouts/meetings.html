@@ -11,12 +11,12 @@ layout: default
   <div class="container">
     {% if meetings and meetings != empty %}
       {% if future_meetings and future_meetings != empty %}
-        <section aria-labelledby="future-meetings-heading">
+        <section class="meetings-group meetings-group-future" aria-labelledby="future-meetings-heading">
           <div class="section-heading"><span class="eyebrow">{{ translation.future_meetings }}</span><h2 id="future-meetings-heading">{{ translation.future_meetings }}</h2></div>
           <div class="meeting-list">
             {% for meeting in future_meetings %}
               {% assign localized = meeting.translations[active_language] %}
-              <article class="meeting-card">
+              <article class="meeting-card meeting-card-future">
                 <time datetime="{{ meeting.datetime | replace: ' ', 'T' }}">{{ meeting.datetime }}</time>
                 <div>{% if localized.parent_meeting %}<p>{{ localized.parent_meeting }}</p>{% endif %}<h3>{{ localized.title }}</h3><p>{{ meeting.location }}, {{ meeting.city }}, {{ meeting.country }}</p></div>
                 <a class="text-link" href="{{ meeting.eras_url | relative_url }}">{{ translation.meeting_details }}</a>
@@ -26,7 +26,7 @@ layout: default
         </section>
       {% endif %}
       {% if past_meetings and past_meetings != empty %}
-        <section aria-labelledby="past-meetings-heading">
+        <section class="meetings-group" aria-labelledby="past-meetings-heading">
           <div class="section-heading"><span class="eyebrow">{{ translation.past_meetings }}</span><h2 id="past-meetings-heading">{{ translation.past_meetings }}</h2></div>
           <div class="meeting-list">
             {% for meeting in past_meetings %}

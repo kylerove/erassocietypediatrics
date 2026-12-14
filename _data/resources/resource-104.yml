@@ -1,0 +1,15 @@
+resource_id: 104
+author_id:
+  - 1
+  - 2
+institution_id:
+  - 1
+file_path: assets/resources/virtual_2022_intro_rove_brockel.pdf
+file_type: application/pdf
+author_date: "2022-06-17"
+translations:
+  en:
+    title: "ERAS Society Pediatrics Virtual Meeting 2022 — Welcome and Introduction (Kyle O. Rove, MD; Megan A. Brockel, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

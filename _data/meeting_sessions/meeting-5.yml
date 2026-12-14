@@ -38,6 +38,8 @@ sessions:
   contributors:
   - contributor_id: 1
     role: speaker
+  resource_id:
+    - 107
   translations:
     en:
       title: ERAS for pediatric urologic surgery

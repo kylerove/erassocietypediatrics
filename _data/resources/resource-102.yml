@@ -1,0 +1,14 @@
+resource_id: 102
+author_id:
+  - 53
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_postop_eras_derderian.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "Post-Operative ERAS Phase (Sarkis C. Derderian, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

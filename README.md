@@ -11,7 +11,7 @@ This repository builds the static, multilingual-ready website for ERAS® Society
 - Milestone 4 — owner review, Lurie Children's intake (protocols 15–17), and in-place approvals: complete (100% of canonical records approved; 47 verified HTML pages)
 - Milestone 5 — production deployment configs (`deploy/`, `.github/workflows/deploy.yml`): prepared; awaiting VM provisioning and launch cutover.
 
-All canonical records in `_data/` are approved and published into the generated site (`17` protocols across CHCO and Lurie Children's, `42` process measures, `426` protocol-process-measure links, `2` guidelines, `13` curated publications, `8` meetings with full agendas, `64` contributors, `36` institutions mapped with WGS84 coordinates, and `89` resources).
+All canonical records in `_data/` are approved and published into the generated site (`17` protocols across CHCO and Lurie Children's, `42` process measures, `426` protocol-process-measure links, `2` guidelines, `13` curated publications, `8` meetings with full agendas and `18` presentation PDFs, `64` contributors, `36` institutions mapped with WGS84 coordinates, and `104` resources).
 
 Verification evidence is recorded in
 [`docs/review/milestones-0-2-completion-audit.md`](docs/review/milestones-0-2-completion-audit.md);

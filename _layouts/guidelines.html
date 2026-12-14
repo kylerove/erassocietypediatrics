@@ -30,7 +30,7 @@ layout: default
               {% endif %}
               <div class="guideline-actions">
                 {% if guideline.url %}<a class="text-link" href="{{ guideline.url }}" rel="external">{{ translation.external_link }}</a>{% endif %}
-                {% for resource in guideline.eras_resources %}<a class="text-link" href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ translation.download }}: {{ resource.translations[active_language].title }}</a>{% endfor %}
+                {% for resource in guideline.eras_resources %}<a class="text-link" href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw resource-inline-icon resource-inline-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"></i>{{ translation.download }}: {{ resource.translations[active_language].title }}</a>{% endfor %}
               </div>
               {% if guideline.publication_id %}
                 <section class="guideline-citation" aria-label="{{ translation.references | escape }}">

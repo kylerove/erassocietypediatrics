@@ -1,0 +1,15 @@
+resource_id: 97
+author_id:
+  - 48
+  - 49
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_eras_scheduling_poles_coon.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "ERAS Scheduling (Kelli Poles; Jessica Coon Renner, MHA)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

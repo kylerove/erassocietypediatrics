@@ -1,0 +1,14 @@
+resource_id: 110
+author_id:
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/asa_2021_pediatric_eras_surgeon_perspective_rove.pdf
+file_type: application/pdf
+author_date: "2021-10-09"
+translations:
+  en:
+    title: "Pediatric Enhanced Recovery Pathways: A Surgeon's Perspective (Kyle O. Rove, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

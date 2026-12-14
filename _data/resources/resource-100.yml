@@ -1,0 +1,14 @@
+resource_id: 100
+author_id:
+  - 52
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_preop_considerations_mason.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "Enhanced Recovery After Surgery Pathways — Pre-Op Considerations (Aaron C. Mason, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

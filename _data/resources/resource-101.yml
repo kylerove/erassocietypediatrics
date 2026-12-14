@@ -1,0 +1,14 @@
+resource_id: 101
+author_id:
+  - 2
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_intraop_goals_eras_brockel.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "Achieving the Intraoperative Goals of ERAS (Megan A. Brockel, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

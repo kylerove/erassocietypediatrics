@@ -80,6 +80,8 @@ sessions:
   contributors:
   - contributor_id: 1
     role: speaker
+  resource_id:
+    - 110
   translations:
     en:
       title: 'Pediatric Enhanced Recovery Pathways: A Surgeon’s Perspective'

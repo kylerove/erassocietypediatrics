@@ -1,6 +1,6 @@
 # Contributor institution map
 
-`generate-contributor-institution-map.R` creates the responsive SVG map used above the contributor directory. It uses R `4.6.2`, the pinned R `yaml` package version `2.3.12`, local YAML data, and embedded simplified land polygons. It never geocodes, accesses the network, or reads a secret. The exact runtime and package dependency are recorded in `renv.lock`; changing either pin requires rerunning the parser-rejection and byte-for-byte SVG tests.
+`generate-contributor-institution-map.R` creates the responsive Winkel tripel SVG map used above the contributor directory. It uses R `4.6.2`, the pinned R `yaml` package version `2.3.12`, local YAML data, and embedded public-domain Natural Earth 110m country polygons. It never geocodes, accesses the network, or reads a secret. The exact runtime and package dependency are recorded in `renv.lock`; changing either pin requires rerunning the parser-rejection and byte-for-byte SVG tests.
 
 From the repository root, generate a disposable local preview with:
 

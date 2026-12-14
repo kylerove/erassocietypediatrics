@@ -7,3 +7,7 @@ _site/
 .bundle/
 vendor/bundle/
 assets/generated/
+.env
+.env.*
+*.env
+!*.env.example

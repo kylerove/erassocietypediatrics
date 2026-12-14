@@ -1,0 +1,14 @@
+resource_id: 98
+author_id:
+  - 50
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_eras_research_qi_lanewala.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "ERAS Research and QI (Kira Lanewala, MPH)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

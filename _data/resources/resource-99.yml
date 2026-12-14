@@ -1,0 +1,14 @@
+resource_id: 99
+author_id:
+  - 51
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_educating_families_eras_huerta.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "Educating Families About ERAS (Allison Huerta, BSN, RN, CPN)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

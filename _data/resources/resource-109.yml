@@ -1,0 +1,14 @@
+resource_id: 109
+author_id:
+  - 3
+institution_id:
+  - 3
+file_path: assets/resources/malaga_2024_rapidly_evaluating_uptake_eras_raval.pdf
+file_type: application/pdf
+author_date: "2024-09-18"
+translations:
+  en:
+    title: "Rapidly Evaluating the Uptake of ERAS Protocols (Mehul V. Raval, MD, MS, MBA)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

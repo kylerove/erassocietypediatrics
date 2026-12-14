@@ -40,6 +40,8 @@ sessions:
         role: speaker
       - contributor_id: 47
         role: speaker
+    resource_id:
+      - 96
     translations:
       en:
         title: "ERAS Multidisciplinary Preop Clinic"
@@ -56,6 +58,8 @@ sessions:
         role: speaker
       - contributor_id: 49
         role: speaker
+    resource_id:
+      - 97
     translations:
       en:
         title: "Scheduling ERAS cases tips and tricks"
@@ -70,6 +74,8 @@ sessions:
     contributors:
       - contributor_id: 50
         role: speaker
+    resource_id:
+      - 98
     translations:
       en:
         title: "ERAS Research & Quality Improvement"
@@ -84,6 +90,8 @@ sessions:
     contributors:
       - contributor_id: 51
         role: speaker
+    resource_id:
+      - 99
     translations:
       en:
         title: "Educating families about ERAS"
@@ -98,6 +106,8 @@ sessions:
     contributors:
       - contributor_id: 52
         role: speaker
+    resource_id:
+      - 100
     translations:
       en:
         title: "Preop—What you need to worry about"
@@ -134,6 +144,8 @@ sessions:
     contributors:
       - contributor_id: 2
         role: speaker
+    resource_id:
+      - 101
     translations:
       en:
         title: "Achieving the intraop goals of ERAS"
@@ -148,6 +160,8 @@ sessions:
     contributors:
       - contributor_id: 53
         role: speaker
+    resource_id:
+      - 102
     translations:
       en:
         title: "How to approach the in-hospital postop recovery period in an ERAS patient"
@@ -164,6 +178,8 @@ sessions:
         role: speaker
       - contributor_id: 55
         role: speaker
+    resource_id:
+      - 103
     translations:
       en:
         title: "Taking care of the patient in front of you—nursing perspective"

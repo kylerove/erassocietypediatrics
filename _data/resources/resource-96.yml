@@ -1,0 +1,15 @@
+resource_id: 96
+author_id:
+  - 46
+  - 47
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_eras_preop_visits_buchanan_bielsky.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "ERAS Preop Visits (Cindy L. Buchanan, PhD; Alan R. Bielsky, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -35,18 +35,12 @@ layout: default
                     {% for institution in protocol.eras_institutions %}
                       {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
                       <div>
-                        {% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">{% endif %}
+                        {% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="64" height="36" alt="" loading="lazy">{% endif %}
                         <span>{{ institution.name }}</span>
                       </div>
                     {% endfor %}
                   </div>
                 </td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.overview }}</th>
-              {% for protocol in protocols %}
-                <td><span class="status-pill">{% if protocol.institution_id.size == 1 %}{{ translation.single_center }}{% else %}{{ translation.multicenter }}{% endif %}</span></td>
               {% endfor %}
             </tr>
             <tr>
@@ -112,7 +106,7 @@ layout: default
               {% for protocol in protocols %}
                 <td>
                   {% if protocol.eras_resources and protocol.eras_resources != empty %}
-                    <ul class="resource-list">{% for resource in protocol.eras_resources %}<li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>
+                    <ul class="resource-list">{% for resource in protocol.eras_resources %}<li><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw resource-inline-icon resource-inline-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"></i><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>
                   {% endif %}
                   <a class="text-link" href="{{ protocol.eras_url | relative_url }}">{{ translation.view_details }}</a>
                 </td>

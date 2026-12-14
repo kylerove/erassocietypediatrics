@@ -1,0 +1,14 @@
+resource_id: 108
+author_id:
+  - 29
+institution_id:
+  - 25
+file_path: assets/resources/malaga_2024_pediatric_appendicitis_eras_emil.pdf
+file_type: application/pdf
+author_date: "2024-09-18"
+translations:
+  en:
+    title: "Pediatric Appendicitis — Towards an ERAS Society Guideline (Sherif G.S. Emil, MD,CM)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

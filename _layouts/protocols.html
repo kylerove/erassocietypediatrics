@@ -33,15 +33,12 @@ layout: default
           <article class="protocol-card" data-filter-item data-specialty="{{ localized.protocol_specialty | downcase | escape }}" data-institution="{{ protocol.institution_id | join: '|' | escape }}">
             <div class="card-body">
               <div hidden>{% for institution in protocol.eras_institutions %}<span data-filter-option-field="institution" data-filter-option-value="{{ institution.eras_id | escape }}">{{ institution.name }}</span>{% endfor %}</div>
-              <span class="status-pill">{% if protocol.institution_id.size == 1 %}{{ translation.single_center }}{% else %}{{ translation.multicenter }}{% endif %}</span>
+              {% if protocol.institution_id.size > 1 %}<span class="status-pill">{{ translation.multicenter }}</span>{% endif %}
               {% if logo_institutions and logo_institutions != empty %}
                 <div class="institution-logo-list">
                   {% for institution in logo_institutions %}
                     {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
-                    <figure>
-                      <img src="{{ institution_logo_path | relative_url }}" width="130" height="80" alt="" loading="lazy">
-                      <figcaption>{{ institution.name }}</figcaption>
-                    </figure>
+                    <img src="{{ institution_logo_path | relative_url }}" width="64" height="36" alt="" loading="lazy">
                   {% endfor %}
                 </div>
               {% endif %}

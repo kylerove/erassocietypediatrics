@@ -311,7 +311,14 @@ class ContentRegressionTest < Minitest::Test
       image = ErasSite::ImageInspector.inspect(absolute_path)
       assert image.bitmap?
       assert_equal row.fetch("output_dimensions"), "#{image.width}x#{image.height}"
-      assert_equal image.width * 3, image.height * 4
+      case row.fetch("processing_profile")
+      when "identity_preserving_4x3_v1"
+        assert_equal image.width * 3, image.height * 4
+      when "identity_preserving_1x1_v1"
+        assert_equal image.width, image.height
+      else
+        flunk "unexpected processing_profile #{row.fetch('processing_profile').inspect}"
+      end
       assert_equal row.fetch("output_sha256"), Digest::SHA256.file(absolute_path).hexdigest
     end
 

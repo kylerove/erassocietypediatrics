@@ -1,0 +1,15 @@
+resource_id: 103
+author_id:
+  - 54
+  - 55
+institution_id:
+  - 1
+file_path: assets/resources/chco_2021_nursing_perspective_eras_anderson_reitsema.pdf
+file_type: application/pdf
+author_date: "2021-06-18"
+translations:
+  en:
+    title: "Taking Care of the Patient in Front of You — Nursing Perspective for ERAS Care (Katherine Anderson, RN; Nathan Reitsema, RN)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

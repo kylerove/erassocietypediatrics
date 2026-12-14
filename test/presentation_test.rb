@@ -157,6 +157,8 @@ class PresentationTest < Minitest::Test
     assert_equal Time.utc(2026, 7, 15, 6, 15, 0).to_i, denver["eras_starts_at_epoch"]
     assert_equal "Session slides", denver.dig("eras_sessions", 0, "eras_resources", 0, "translations", "en", "title")
     assert_equal "PDF", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_file_label")
+    assert_equal "fa-solid fa-file-pdf", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_file_icon")
+    assert_equal "pdf", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_file_kind")
     assert_equal "A. Speaker", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_attribution")
     assert_equal [7, 8], denver.fetch("eras_resources").map { |resource| resource.fetch("resource_id") }
     assert_equal "https://example.org/external-slides.pdf", denver.dig("eras_sessions", 0, "eras_resources", 1, "external_url")

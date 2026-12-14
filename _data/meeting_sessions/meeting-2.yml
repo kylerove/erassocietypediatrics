@@ -7,6 +7,8 @@ sessions:
     end_time: "08:15"
     track: main
     location: "Zoom"
+    resource_id:
+      - 104
     translations:
       en:
         title: "Welcome & Schedule Overview"

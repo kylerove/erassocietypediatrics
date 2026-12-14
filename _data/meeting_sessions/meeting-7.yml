@@ -22,6 +22,8 @@ sessions:
   contributors:
   - contributor_id: 29
     role: speaker
+  resource_id:
+    - 108
   translations:
     en:
       title: Appendectomy
@@ -149,6 +151,8 @@ sessions:
   contributors:
   - contributor_id: 3
     role: speaker
+  resource_id:
+    - 109
   translations:
     en:
       title: Rapidly Evaluating The Uptake of ERAS Protocols

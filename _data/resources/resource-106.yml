@@ -1,0 +1,14 @@
+resource_id: 106
+author_id:
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/turin_2025_data_collection_auditing_rove.pdf
+file_type: application/pdf
+author_date: "2025-09-17"
+translations:
+  en:
+    title: "Data Collection and Auditing: Not Too Much, Not Too Little, Just Right! (Kyle O. Rove, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

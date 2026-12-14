@@ -29,6 +29,16 @@ module ErasSite
       "text/plain" => "TXT",
       "text/html" => "Web"
     }.freeze
+    MIME_ICONS = {
+      "application/pdf" => ["fa-solid fa-file-pdf", "pdf"],
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document" => ["fa-solid fa-file-word", "word"],
+      "application/msword" => ["fa-solid fa-file-word", "word"],
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation" => ["fa-solid fa-file-powerpoint", "powerpoint"],
+      "application/zip" => ["fa-solid fa-file-zipper", "zip"],
+      "text/plain" => ["fa-solid fa-file-lines", "text"],
+      "text/html" => ["fa-solid fa-arrow-up-right-from-square", "link"]
+    }.freeze
+    VIDEO_URL_PATTERN = %r{\Ahttps?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be|vimeo\.com)/}i.freeze
 
     def generate(site)
       indexes = site.data.fetch("entities", {})
@@ -113,7 +123,16 @@ module ErasSite
         resource["eras_authors"] = authors
         resource["eras_institutions"] = insts
         ext_label = resource["file_path"] && File.extname(resource["file_path"]).delete_prefix(".").upcase
-        resource["eras_file_label"] = MIME_LABELS.fetch(resource["file_type"].to_s, ext_label.to_s.empty? ? resource["file_type"].to_s : ext_label)
+        if resource["external_url"]&.match?(VIDEO_URL_PATTERN)
+          resource["eras_file_label"] = "Video"
+          resource["eras_file_icon"] = "fa-solid fa-circle-play"
+          resource["eras_file_kind"] = "video"
+        else
+          resource["eras_file_label"] = MIME_LABELS.fetch(resource["file_type"].to_s, ext_label.to_s.empty? ? resource["file_type"].to_s : ext_label)
+          icon, kind = MIME_ICONS.fetch(resource["file_type"].to_s, ["fa-solid fa-file", "file"])
+          resource["eras_file_icon"] = icon
+          resource["eras_file_kind"] = kind
+        end
         attribution_parts = authors.map { |a| a["display_name"] }
         attribution_parts.concat(insts.map { |i| i["name"] }) if attribution_parts.empty?
         resource["eras_attribution"] = attribution_parts.join(", ")

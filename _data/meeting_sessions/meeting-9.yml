@@ -1,0 +1,19 @@
+meeting_id: 9
+sessions:
+  - session_id: m9-s01
+    session_type: other
+    date: "2027-06-02"
+    start_time: "14:00"
+    end_time: "17:30"
+    track: pediatrics
+    location: null
+    contributors:
+      - contributor_id: 2
+        role: chair
+    translations:
+      en:
+        title: "ERAS® Society Pediatrics Forum"
+        details: "Program agenda and speaker details are forthcoming."
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"
