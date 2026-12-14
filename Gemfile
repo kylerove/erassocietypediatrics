@@ -1,10 +1,10 @@
 source "https://rubygems.org"
 
-ruby "3.0.2"
+ruby "3.3.8"
 
 gem "jekyll", "4.4.1"
 gem "jekyll-polyglot", "1.9.0"
-gem "jekyll-scholar", "6.8.1"
+gem "jekyll-scholar", "7.3.0"
 gem "jekyll-sitemap", "1.4.0"
 gem "webrick", "1.9.2"
 
