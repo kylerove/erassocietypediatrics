@@ -19,8 +19,8 @@ module ErasSite
     ENTITY_KEYS = %w[protocol_id meeting_id].freeze
     EXCLUDED_ROOTS = %w[
       .git .github .jekyll-cache .sass-cache .bundle _site vendor tmp outputs
-      docs test lib assets _assets _data _includes _layouts _plugins _r
-      _references
+      renv deploy docs test lib assets _assets _data _includes _layouts _plugins
+      _r _references
     ].freeze
     DEFAULT_LAYOUTS = %w[
       default page home error legal contact contribute search listing
