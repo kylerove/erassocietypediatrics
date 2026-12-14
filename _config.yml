@@ -21,6 +21,7 @@ languages:
 default_lang: en
 parallel_localization: false
 exclude_from_localization:
+  - .well-known
   - assets
   - deploy
   - docs
@@ -111,6 +112,9 @@ liquid:
   error_mode: strict
   strict_filters: true
   strict_variables: false
+
+include:
+  - .well-known
 
 exclude:
   - .bundle/
