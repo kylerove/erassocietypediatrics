@@ -301,7 +301,7 @@ class ContentRegressionTest < Minitest::Test
       row.fetch("status") == "no_usable_official_portrait_found"
     end
 
-    assert_equal 55, ingested.length
+    assert_equal 58, ingested.length
     ingested.each do |row|
       contributor_id = Integer(row.fetch("contributor_id"), 10)
       relative_path = row.fetch("output_path")
@@ -322,7 +322,7 @@ class ContentRegressionTest < Minitest::Test
       assert_equal row.fetch("output_sha256"), Digest::SHA256.file(absolute_path).hexdigest
     end
 
-    assert_equal [32, 48, 50, 54, 55, 62], unresolved.map { |row| Integer(row.fetch("contributor_id"), 10) }
+    assert_equal [32, 54, 55], unresolved.map { |row| Integer(row.fetch("contributor_id"), 10) }
     unresolved.each do |row|
       contributor = contributors.fetch(Integer(row.fetch("contributor_id"), 10))
       refute contributor.key?("profile_image_path")
