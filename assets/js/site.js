@@ -1338,9 +1338,66 @@
     });
   }
 
+  function initLeadershipTimeline(shell) {
+    if (!shell || shell.getAttribute("data-timeline-enhanced") === "true") {
+      return;
+    }
+    var viewport = shell.querySelector("[data-timeline-viewport]");
+    if (!viewport) {
+      return;
+    }
+    shell.setAttribute("data-timeline-enhanced", "true");
+    var section = shell.closest(".leadership-history-section") || shell.parentElement;
+    var controls = section ? section.querySelector("[data-timeline-controls]") : null;
+    var prevBtn = controls ? controls.querySelector("[data-timeline-prev]") : null;
+    var nextBtn = controls ? controls.querySelector("[data-timeline-next]") : null;
+
+    function columnStep() {
+      var col = viewport.querySelector(".timeline-term-column");
+      return col ? Math.round(col.getBoundingClientRect().width + 20) : 316;
+    }
+
+    function syncState() {
+      var maxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+      var canScroll = maxScroll > 6;
+      var atStart = viewport.scrollLeft <= 4;
+      var atEnd = viewport.scrollLeft >= maxScroll - 4;
+
+      shell.classList.toggle("is-scrollable", canScroll);
+      shell.classList.toggle("has-scroll-left", canScroll && !atStart);
+      shell.classList.toggle("has-scroll-right", canScroll && !atEnd);
+
+      if (controls) {
+        controls.hidden = !canScroll;
+      }
+      if (prevBtn) {
+        prevBtn.disabled = !canScroll || atStart;
+      }
+      if (nextBtn) {
+        nextBtn.disabled = !canScroll || atEnd;
+      }
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        viewport.scrollBy({ left: -columnStep(), behavior: "smooth" });
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        viewport.scrollBy({ left: columnStep(), behavior: "smooth" });
+      });
+    }
+
+    viewport.addEventListener("scroll", syncState, { passive: true });
+    window.addEventListener("resize", syncState, { passive: true });
+    syncState();
+  }
+
   function init() {
     initSitePanels();
     initShuffleLists();
+    uniqueElements(toArray(document.querySelectorAll("[data-leadership-timeline]"))).forEach(initLeadershipTimeline);
     uniqueElements(toArray(document.querySelectorAll("[data-local-search], [data-search-root], [data-search-form]"))).forEach(initLocalSearch);
     uniqueElements(toArray(document.querySelectorAll("[data-filter-root], [data-filter-form]"))).forEach(initFilters);
     uniqueElements(toArray(document.querySelectorAll("[data-pathway-filter-root]"))).forEach(initProtocolPathwayFilter);

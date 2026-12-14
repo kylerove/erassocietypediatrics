@@ -341,6 +341,11 @@ class PresentationTest < Minitest::Test
     assert_equal %w[current current past past], assignments.map { |assignment| assignment["eras_state"] }
     assert_equal "future", eras.dig("indexes", "leader_history", "5", "eras_state")
     assert_equal "Current Leader", assignments.first.dig("eras_contributor", "display_name")
+
+    past_terms = eras.dig("published", "past_leadership_terms")
+    assert_equal %w[2022–2023 2020–2021], past_terms.map { |term| term["year_span"] }
+    assert_equal [true, false], past_terms.map { |term| term["is_most_recent"] }
+    assert_equal [false, true], past_terms.map { |term| term["is_founding"] }
   end
 
   def leadership_assignment(id, position_order:, term_order:, starts:, ending:)

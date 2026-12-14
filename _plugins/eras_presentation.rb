@@ -270,8 +270,27 @@ module ErasSite
         if assignment["eras_state"] == "current"
           [0, assignment["position_order"].to_i, assignment["term_order"].to_i, assignment["eras_id"].to_i]
         else
-          [1, assignment["term_order"].to_i, assignment["position_order"].to_i, assignment["eras_id"].to_i]
+          starts_jd = Date.iso8601(assignment.fetch("term_start")).jd
+          [1, -starts_jd, assignment["position_order"].to_i, assignment["eras_id"].to_i]
         end
+      end
+      published["past_leadership_terms"] = group_past_leadership_terms(published.fetch("leader_history", []))
+    end
+
+    def group_past_leadership_terms(leader_history)
+      past = leader_history.select { |assignment| assignment["eras_state"] == "past" }
+      grouped = past.group_by { |assignment| [assignment["term_start"], assignment["term_end"]] }.values
+      grouped.each_with_index.map do |assignments, index|
+        first = assignments.first
+        {
+          "term_start" => first["term_start"],
+          "term_end" => first["term_end"],
+          "year_span" => first["eras_year_span"],
+          "term_order" => first["term_order"],
+          "is_most_recent" => index.zero?,
+          "is_founding" => grouped.length > 1 && index == grouped.length - 1,
+          "assignments" => assignments
+        }
       end
     end
 
@@ -319,6 +338,7 @@ module ErasSite
         assignment["eras_contributor"] = contributors[assignment["leader_id"].to_s]
         starts = Date.iso8601(assignment.fetch("term_start"))
         ending = assignment["term_end"] && Date.iso8601(assignment["term_end"])
+        assignment["eras_year_span"] = format_year_span(starts, ending)
         assignment["eras_state"] = if starts > build_date
                                        "future"
                                      elsif ending && ending < build_date
@@ -327,6 +347,13 @@ module ErasSite
                                        "current"
                                      end
       end
+    end
+
+    def format_year_span(starts, ending)
+      return "#{starts.year}–Present" unless ending
+      return starts.year.to_s if starts.year == ending.year
+
+      "#{starts.year}–#{ending.year}"
     end
 
     def site_build_date(site)

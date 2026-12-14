@@ -5,30 +5,55 @@ layout: default
 {% assign translation = site.data.translations | where: "language", active_language | first %}
 {% assign leadership = site.data.eras.published.leader_history %}
 {% assign current_assignments = leadership | where: "eras_state", "current" %}
-{% assign past_assignments = leadership | where: "eras_state", "past" %}
+{% assign past_terms = site.data.eras.published.past_leadership_terms %}
 {% include page-header.html translation=translation %}
 <section class="section-pad-sm">
   <div class="container">
     {% if leadership and leadership != empty %}
       {% if current_assignments and current_assignments != empty %}
-        <section aria-labelledby="current-leadership-heading">
-          <div class="section-heading"><span class="eyebrow">{{ translation.current_term }}</span><h2 id="current-leadership-heading">{{ translation.current_leadership }}</h2></div>
-          <div class="current-leadership-profiles">
+        <section class="leadership-current-section" aria-labelledby="current-leadership-heading">
+          <div class="section-heading">
+            <span class="eyebrow">{{ translation.current_term }}</span>
+            <h2 id="current-leadership-heading">{{ translation.current_leadership }}</h2>
+          </div>
+          <div class="leadership-current-grid" data-officer-count="{{ current_assignments.size }}">
             {% for assignment in current_assignments %}
               {% assign contributor = assignment.eras_contributor %}
               {% assign localized_contributor = contributor.translations[active_language] %}
-              <article class="profile-block">
+              <article class="leadership-current-card">
                 {% if contributor.profile_image_path %}
-                  <div class="profile-image"><img src="{{ contributor.profile_image_path | relative_url }}"{% if contributor.eras_portrait_1x %} srcset="{{ contributor.eras_portrait_1x | relative_url }} 600w, {{ contributor.profile_image_path | relative_url }} 1200w" sizes="(max-width: 991px) 100vw, 460px"{% endif %} width="1200" height="900" alt="" decoding="async"></div>
+                  <div class="leader-portrait-stage">
+                    <img src="{{ contributor.profile_image_path | relative_url }}"{% if contributor.eras_portrait_1x %} srcset="{{ contributor.eras_portrait_1x | relative_url }} 600w, {{ contributor.profile_image_path | relative_url }} 1200w" sizes="(max-width: 767px) 92vw, 320px"{% endif %} width="1200" height="900" alt="" decoding="async">
+                  </div>
                 {% endif %}
-                <div class="profile-copy">
-                  <span class="role-label">{{ assignment.position }}</span>
+                <div class="leader-card-body">
+                  <div class="leader-card-badges">
+                    <span class="role-label">{{ assignment.position }}</span>
+                    {% if assignment.eras_year_span %}
+                      <span class="leader-term-pill">{{ assignment.eras_year_span }}</span>
+                    {% endif %}
+                  </div>
                   <h3><a href="{{ contributor.eras_url | relative_url }}">{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</a></h3>
-                  {% if contributor.title and contributor.title != empty %}<p>{{ contributor.title | join: '; ' }}</p>{% endif %}
-                  <dl class="metadata-grid">
-                    <div><dt>{{ translation.current_term }}</dt><dd><time datetime="{{ assignment.term_start }}">{{ assignment.term_start }}</time>–{% if assignment.term_end %}<time datetime="{{ assignment.term_end }}">{{ assignment.term_end }}</time>{% else %}{{ translation.present }}{% endif %}</dd></div>
-                    <div><dt>{{ translation.institution }}</dt><dd>{{ contributor.eras_institution_names | join: '; ' }}</dd></div>
-                    <div><dt>{{ translation.specialty }}</dt><dd>{{ localized_contributor.specialty }}</dd></div>
+                  {% if contributor.title and contributor.title != empty %}
+                    <p class="leader-titles">{{ contributor.title | join: '; ' }}</p>
+                  {% endif %}
+                  <dl class="leader-meta-list">
+                    <div>
+                      <dt>{{ translation.current_term }}</dt>
+                      <dd><time datetime="{{ assignment.term_start }}">{{ assignment.term_start }}</time>–{% if assignment.term_end %}<time datetime="{{ assignment.term_end }}">{{ assignment.term_end }}</time>{% else %}{{ translation.present }}{% endif %}</dd>
+                    </div>
+                    {% if contributor.eras_institution_names and contributor.eras_institution_names != empty %}
+                      <div>
+                        <dt>{{ translation.institution }}</dt>
+                        <dd>{{ contributor.eras_institution_names | join: '; ' }}</dd>
+                      </div>
+                    {% endif %}
+                    {% if localized_contributor.specialty %}
+                      <div>
+                        <dt>{{ translation.specialty }}</dt>
+                        <dd>{{ localized_contributor.specialty }}</dd>
+                      </div>
+                    {% endif %}
                   </dl>
                 </div>
               </article>
@@ -36,23 +61,73 @@ layout: default
           </div>
         </section>
       {% endif %}
-      {% if past_assignments and past_assignments != empty %}
-        <section aria-labelledby="leadership-history-heading">
-          <div class="section-heading"><span class="eyebrow">{{ translation.leadership_history }}</span><h2 id="leadership-history-heading">{{ translation.leadership_history }}</h2></div>
-          <div class="leadership-list">
-            {% for assignment in past_assignments %}
-              {% assign contributor = assignment.eras_contributor %}
-              {% assign localized_contributor = contributor.translations[active_language] %}
-              <article class="profile-block">
-                <div class="profile-copy">
-                  <span class="role-label">{{ assignment.position }}</span>
-                  <h3><a href="{{ contributor.eras_url | relative_url }}">{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</a></h3>
-                  <p><time datetime="{{ assignment.term_start }}">{{ assignment.term_start }}</time>–<time datetime="{{ assignment.term_end }}">{{ assignment.term_end }}</time></p>
-                  {% if contributor.eras_institution_names and contributor.eras_institution_names != empty %}<p>{{ contributor.eras_institution_names | join: '; ' }}</p>{% endif %}
-                  {% if localized_contributor.specialty %}<p>{{ localized_contributor.specialty }}</p>{% endif %}
-                </div>
-              </article>
-            {% endfor %}
+
+      {% if past_terms and past_terms != empty %}
+        <section class="leadership-history-section" aria-labelledby="leadership-history-heading">
+          <div class="leadership-history-header">
+            <div class="section-heading">
+              <span class="eyebrow">{{ translation.leadership_history }}</span>
+              <h2 id="leadership-history-heading">{{ translation.leadership_history }}</h2>
+              <p class="leadership-history-caption">{{ translation.leadership_history_caption }}</p>
+            </div>
+            <div class="timeline-scroll-controls" data-timeline-controls>
+              <button type="button" class="timeline-scroll-btn" data-timeline-prev aria-label="{{ translation.scroll_timeline_newer | escape }}" disabled>
+                <span aria-hidden="true">&larr;</span>
+              </button>
+              <button type="button" class="timeline-scroll-btn" data-timeline-next aria-label="{{ translation.scroll_timeline_earlier | escape }}">
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="leadership-timeline-shell" data-leadership-timeline>
+            <div class="leadership-timeline-viewport" tabindex="0" role="region" aria-label="{{ translation.leadership_history | escape }}" data-timeline-viewport>
+              <ol class="leadership-timeline-track">
+                {% for term in past_terms %}
+                  <li class="timeline-term-column{% if term.is_most_recent %} is-most-recent{% endif %}{% if term.is_founding %} is-founding{% endif %}">
+                    <div class="timeline-node-header">
+                      <span class="timeline-node-dot" aria-hidden="true"></span>
+                      <div class="timeline-year-group">
+                        <span class="timeline-year-pill">{{ term.year_span }}</span>
+                        {% if term.is_founding %}
+                          <span class="timeline-founding-tag">{{ translation.founding_term }}</span>
+                        {% endif %}
+                      </div>
+                      <span class="timeline-node-stem" aria-hidden="true"></span>
+                    </div>
+
+                    <article class="timeline-term-card">
+                      <ul class="timeline-officer-list">
+                        {% for assignment in term.assignments %}
+                          {% assign contributor = assignment.eras_contributor %}
+                          {% assign localized_contributor = contributor.translations[active_language] %}
+                          <li class="timeline-officer-row">
+                            {% if contributor.profile_image_path %}
+                              <img class="timeline-officer-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}" width="44" height="44" alt="" loading="lazy" decoding="async">
+                            {% else %}
+                              <span class="timeline-officer-avatar timeline-officer-avatar-fallback" aria-hidden="true">{{ contributor.display_name | slice: 0, 1 }}</span>
+                            {% endif %}
+                            <div class="timeline-officer-info">
+                              <span class="timeline-role-tag">{{ assignment.position }}</span>
+                              <h3><a href="{{ contributor.eras_url | relative_url }}">{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</a></h3>
+                              {% if contributor.eras_institution_names and contributor.eras_institution_names != empty %}
+                                <p class="timeline-officer-inst">{{ contributor.eras_institution_names | join: '; ' }}</p>
+                              {% endif %}
+                              {% if localized_contributor.specialty %}
+                                <p class="timeline-officer-spec">{{ localized_contributor.specialty }}</p>
+                              {% endif %}
+                            </div>
+                          </li>
+                        {% endfor %}
+                      </ul>
+                      <div class="timeline-term-dates">
+                        <time datetime="{{ term.term_start }}">{{ term.term_start }}</time>–<time datetime="{{ term.term_end }}">{{ term.term_end }}</time>
+                      </div>
+                    </article>
+                  </li>
+                {% endfor %}
+              </ol>
+            </div>
           </div>
         </section>
       {% endif %}
