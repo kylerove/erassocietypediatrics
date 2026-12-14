@@ -1057,11 +1057,14 @@ a:focus {
 
 .profile-copy .credentials {
   color: var(--eras-coral-text);
-  display: inline;
+  display: inline-block;
   font-size: 15px;
   font-weight: 800;
-  margin-left: 7px;
-  white-space: nowrap;
+  line-height: 1.35;
+  margin-left: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  white-space: normal;
 }
 
 .profile-copy p {
@@ -1284,6 +1287,7 @@ a:focus {
 
 .contributor-copy {
   flex: 1 1 auto;
+  max-width: 100%;
   min-width: 0;
 }
 
@@ -1302,8 +1306,11 @@ a:focus {
   display: inline-block;
   font-size: 11px;
   font-weight: 800;
-  margin-left: 4px;
-  white-space: nowrap;
+  line-height: 1.35;
+  margin-left: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  white-space: normal;
 }
 
 .contributor-copy p {
@@ -2608,8 +2615,11 @@ a:focus {
   display: inline-block;
   font-size: .72em;
   font-weight: 800;
-  margin-left: 4px;
-  white-space: nowrap;
+  line-height: 1.35;
+  margin-left: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  white-space: normal;
 }
 
 .contributor-card .card-body p {

@@ -2,6 +2,8 @@ institution_id: 40
 name: "Sunrise Children's Hospital"
 organization_type: childrens_hospital
 website: https://www.sunrisechildrenshospital.com/
+logo_path: assets/images/institutions/sunrise-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/sunrise-childrens-hospital-mark.svg
 city: "Las Vegas"
 region: "Nevada"
 country: "United States"
