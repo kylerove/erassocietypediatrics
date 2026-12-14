@@ -23,8 +23,8 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.0.2
-          bundler: 2.3.19
+          ruby-version: 3.3.8
+          bundler: 2.5.22
           bundler-cache: true
 
       - name: Set up R
