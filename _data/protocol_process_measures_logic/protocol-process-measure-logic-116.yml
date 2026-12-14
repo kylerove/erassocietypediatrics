@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 116
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm mobilizes the patient out of
+      bed to a chair or walking three times daily starting the day after surgery; earlier activity
+      is allowed.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

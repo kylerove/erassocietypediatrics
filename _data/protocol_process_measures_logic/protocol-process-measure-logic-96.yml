@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 96
 translations:
   en:
-    protocol_process_measure_logic_description: 'no opioid prescription or ≤ 3 day supply if admitted '
+    protocol_process_measure_logic_description: "no opioid prescription or ≤ 3 day supply if admitted, exempt if opioids on home med list at admission"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

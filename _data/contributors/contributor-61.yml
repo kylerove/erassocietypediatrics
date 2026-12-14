@@ -1,0 +1,21 @@
+contributor_id: 61
+display_name: "Andrew C. Strine"
+given_name: "Andrew"
+middle_name: "C."
+family_name: "Strine"
+credentials: "MD, MPH"
+title:
+  - "Associate Professor of Clinical Urology"
+institution_id:
+  - 23
+profile_image_path: assets/images/contributors/andrew-strine.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.cincinnatichildrens.org/bio/s/andrew-strine
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Strine+AC%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

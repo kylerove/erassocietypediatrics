@@ -1,0 +1,23 @@
+contributor_id: 53
+display_name: "Sarkis C. Derderian"
+given_name: "Sarkis"
+middle_name: "C."
+family_name: "Derderian"
+credentials: "MD"
+title:
+  - "Associate Professor of Surgery"
+  - "Sandy Wolf Chair in Maternal Fetal Surgery"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/sarkis-derderian.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/35679
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Derderian+SC%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

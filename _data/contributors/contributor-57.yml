@@ -1,0 +1,24 @@
+contributor_id: 57
+display_name: "Thomas H. Inge"
+given_name: "Thomas"
+middle_name: "H."
+family_name: "Inge"
+credentials: "MD, PhD, FACS, FAAP"
+title:
+  - "Surgeon-in-Chief"
+  - "Chair, Department of Surgery"
+  - "Professor of Surgery and Pediatrics"
+institution_id:
+  - 3
+  - 4
+profile_image_path: assets/images/contributors/thomas-inge.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.luriechildrens.org/en/doctors/inge-thomas-h/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Inge+TH%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

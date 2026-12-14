@@ -1,0 +1,7 @@
+protocol_process_measure_logic_id: 180
+translations:
+  en:
+    protocol_process_measure_logic_description: "no new drains (except chest tubes) placed during surgery, urethral catheter removed by end of case"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 139
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm limits POD 0 to 30 mL/hour
+      of clear liquids; POD 1 clear diet may advance to regular dinner if tolerated; POD 2 onward
+      regular diet. Record intake in the parent dietary diary and involve the dietitian.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 102
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm directs use of PEDIATRIC SURGERY
+      – BOWEL PREP PRE-OP ORDERSET or PEDIATRIC SURGERY – ERAS BOWEL PREP PRE-OP SMARTSET (specific
+      agents and doses are defined in the order sets).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

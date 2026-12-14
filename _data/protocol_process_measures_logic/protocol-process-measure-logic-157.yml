@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 157
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm specifies cryoablation
+      and intercostal block as the regional analgesic approach. It does not supply local anesthetic
+      doses or a cryoablation technique.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

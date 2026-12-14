@@ -1,0 +1,14 @@
+resource_id: 93
+author_id:
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/singapore_2026_pediatric_forum_welcome_rove.pdf
+file_type: application/pdf
+author_date: "2026-05-14"
+translations:
+  en:
+    title: "ERAS Society Pediatric Forum — Welcome Remarks (Kyle O. Rove, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

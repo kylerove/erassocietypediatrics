@@ -1,0 +1,30 @@
+publication_id: clennon2026reliable
+rank: 12
+title: "Building reliable pediatric Enhanced Recovery After Surgery (ERAS): Bundle design, standard work, and implementation"
+year: 2026
+journal: "Surgery"
+publication_type: narrative_review
+doi: "10.1016/j.surg.2026.110584"
+pmid: "43171845"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/43171845/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Narrative implementation review synthesizing bundle design, work
+      standardization, and programmatic implementation principles across
+      pediatric surgical ERAS pathways
+    pediatric_eras_relevance: >-
+      Direct pediatric ERAS program-design and sustained-implementation
+      framework
+    why_selected: >-
+      Articulates core programmatic drivers of reliable pediatric ERAS outcomes
+      beyond individual clinical elements, including element bundling, standard
+      work, multidisciplinary buy-in, local tailoring, institutional support, and
+      audit and feedback
+    limitations: >-
+      Narrative synthesis without quantitative meta-analysis or primary trial
+      outcomes
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

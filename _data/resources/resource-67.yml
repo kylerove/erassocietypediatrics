@@ -1,0 +1,13 @@
+resource_id: 67
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/gi-anesthesia-guidelines-2023-09-27.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2023-09-27"
+translations:
+  en:
+    title: 'Lurie Children''s — GI surgery: anesthesia care guidelines (September 2023)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

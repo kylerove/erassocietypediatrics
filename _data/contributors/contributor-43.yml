@@ -1,0 +1,20 @@
+contributor_id: 43
+display_name: Elizabeth Yerkes
+given_name: Elizabeth
+middle_name: null
+family_name: Yerkes
+credentials: MD
+title: []
+institution_id:
+- 3
+profile_image_path: assets/images/contributors/elizabeth-yerkes.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: Pediatric Urology and Transplant Surgery
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

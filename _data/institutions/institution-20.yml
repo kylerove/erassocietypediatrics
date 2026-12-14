@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/stony-brook-medicine-mark.svg
 city: "Stony Brook"
 region: "New York"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -73.1409
+latitude: 40.9256
 translations:
   en:
     short_name: "Stony Brook Medicine"

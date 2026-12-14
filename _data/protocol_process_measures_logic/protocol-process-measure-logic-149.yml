@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 149
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm, inpatient guide v19,
+      and reconstruction supply list coordinate discharge planning, home-kit assembly from POD 1,
+      supply orders, and caregiver confidence with Foley/SPT and any MACE flushes. Actual discharge
+      depends on clinical recovery and family ability to manage tubes. No general outpatient opioid
+      prescription quantity is supplied.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 127
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm calls for preoperative
+      PT, dietary assessment, and ERP counseling. Families bring mobility equipment and sugar-free
+      gum; the May 2020 guide also requests usual bowel-program equipment.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

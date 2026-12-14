@@ -1,13 +1,1 @@
 institution_id,institution_name,variant,expected_intake_basename,current_state,notes
-"6","Vanderbilt University Medical Center","lockup","6-vanderbilt-university-medical-center-lockup","missing_master","The researched template-process PDF contained instructions but no extractable logo artwork."
-"6","Vanderbilt University Medical Center","mark","6-vanderbilt-university-medical-center-mark","missing_master","Supply the VUMC mark rather than the separate Vanderbilt University identity."
-"7","University of Minnesota Medical School","lockup","7-university-of-minnesota-medical-school-lockup","official_download_gated","Supply the current Medical School unit wordmark."
-"7","University of Minnesota Medical School","mark","7-university-of-minnesota-medical-school-mark","official_download_gated","Supply the authorized Block M or other approved standalone mark."
-"12","University of Calgary","lockup","12-university-of-calgary-lockup","current_master_missing","The public SVG is a temporary anniversary identity; supply the durable current lockup."
-"12","University of Calgary","mark","12-university-of-calgary-mark","current_master_missing","Supply the current authorized standalone mark."
-"14","University of Rochester Medical Center","lockup","14-university-of-rochester-medical-center-lockup","canonical_name_decision_pending","A 2026 University of Rochester Medicine lockup is stored but not wired. If the canonical Medical Center name is retained, supply its matching lockup; otherwise confirm the canonical rename."
-"14","University of Rochester Medical Center","mark","14-university-of-rochester-medical-center-mark","canonical_name_decision_pending","A 2026 University of Rochester Medicine lockup is stored but not wired; supply its mark and confirm the canonical rename."
-"16","ERAS® Society","lockup","16-eras-society-lockup","missing_vector_master","Supply the Society's original vector lockup."
-"16","ERAS® Society","mark","16-eras-society-mark","missing_vector_master","Supply the Society's original standalone vector mark."
-"22","Spencer Fox Eccles School of Medicine at the University of Utah","lockup","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-lockup","current_school_master_missing","The current site composes parent branding and HTML text; supply the exact current school lockup."
-"22","Spencer Fox Eccles School of Medicine at the University of Utah","mark","22-spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-mark","current_school_master_missing","Supply the school-authorized standalone mark."

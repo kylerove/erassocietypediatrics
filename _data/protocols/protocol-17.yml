@@ -1,0 +1,45 @@
+protocol_id: 17
+institution_id:
+- 3
+contraindications: null
+start_date: null
+last_revision_date: "2025-07-03"
+assignment_model: opt-out
+surgery_champion_id: []
+anesthesiology_champion_id: []
+resource_id:
+- 88
+publication_id:
+- linton2024cryoablation
+- perez2024cryoablation
+- zeineddin2023cryoablation
+translations:
+  en:
+    protocol_name: Pectus excavatum (Nuss)
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Minimally invasive pectus excavatum repair using the Nuss procedure. The supplied algorithm
+      does not establish applicability to open Ravitch repair or revision surgery.
+    case_identification: Opt-out pathway for eligible Nuss pectus excavatum repairs, proceeding
+      from clinic consultation to scheduled surgery and a preoperative checklist.
+    description: Institutional Nuss repair pathway contributed by Nicholas E. Burjek from Ann & Robert
+      H. Lurie Children's Hospital of Chicago. The source algorithm was updated July 3, 2025 and covers
+      prehabilitation, perioperative analgesia including cryoablation, early diet and mobility, and
+      discharge care.
+    included_stakeholders:
+    - Pediatric surgery
+    - Anesthesiology and acute pain service
+    - Bedside nursing
+    - Physical therapy
+    - Child Life
+    - Nutrition education
+    - Patients and family caregivers
+    audit_tools_resources: null
+    audit_people: null
+    audit_reports: null
+    audit_frequency_timing: null
+    barriers_continued_challenges: null
+    solutions_implemented: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

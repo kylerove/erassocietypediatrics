@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 100
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm calls for InsideOut Medicine
+      enrollment, incentive-spirometry/deep-breathing education, and consideration of Child Life and
+      ostomy-site marking. The program summary identifies the multidisciplinary implementation team.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

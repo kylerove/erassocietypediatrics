@@ -1,0 +1,20 @@
+contributor_id: 55
+display_name: "Nathan Reitsema"
+given_name: "Nathan"
+middle_name: null
+family_name: "Reitsema"
+credentials: "RN, CNII"
+title:
+  - "Pediatric Registered Nurse"
+institution_id:
+  - 1
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Nursing"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

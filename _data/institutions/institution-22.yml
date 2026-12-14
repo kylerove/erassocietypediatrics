@@ -2,15 +2,16 @@ institution_id: 22
 name: "Spencer Fox Eccles School of Medicine at the University of Utah"
 organization_type: medical_school
 website: https://medicine.utah.edu/
-logo_path: null
+logo_path: assets/images/institutions/spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-lockup.svg
+logo_mark_path: assets/images/institutions/spencer-fox-eccles-school-of-medicine-at-the-university-of-utah-mark.svg
 city: "Salt Lake City"
 region: "Utah"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -111.8911
+latitude: 40.7608
 translations:
   en:
     short_name: "University of Utah"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

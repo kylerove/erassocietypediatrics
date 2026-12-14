@@ -1,0 +1,10 @@
+process_measure_id: 45
+process_measure_number: 9
+phase_of_care: preop
+translations:
+  en:
+    process_measure_label: Mindfulness and deep breathing
+    process_measure_description: Encouraged preoperative mindfulness, deep breathing, or relaxation exercises and psychosocial preparation prior to surgery.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

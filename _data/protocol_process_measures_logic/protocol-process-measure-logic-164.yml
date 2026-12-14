@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 164
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm starts sitting at the
+      edge of bed on POD 0, with self-care and progressive head-of-bed lowering. On POD 1, eat meals
+      in a chair and walk to the bathroom/hallway; afternoon PT goals include walking >250 ft twice,
+      stairs, home-exercise independence, and PT clearance for possible discharge.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 111
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide gives dexamethasone 0.1
+      mg/kg (maximum 8 mg) before incision and ondansetron 0.1 mg/kg (maximum 4 mg) at closing. Preoperative
+      scopolamine is described separately.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

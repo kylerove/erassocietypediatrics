@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 130
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide starts IV fluids
+      by Alaris pump at 3 mL/kg/hour and permits 5–7 mL/kg/hour as needed. The December 2024 algorithm
+      prefers reducing anesthetic level or vasoactive medication to fluid rates above 7 mL/kg/hour;
+      if frequent pressors and suspected hypovolemia, consider 5–10 mL/kg crystalloid and reassess
+      before more. Additional invasive monitoring is at anesthesiologist discretion.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

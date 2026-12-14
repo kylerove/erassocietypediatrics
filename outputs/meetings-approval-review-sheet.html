@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERAS® Society Pediatrics — Meetings &amp; Presentation Resources Approval Sheet</title>
+  <style>
+    :root { --ink:#0B2F5B; --muted:#4b5c72; --bg:#f4f7fa; --card:#fff; --line:#d8e2ec; --ok:#126e3a; --ok-bg:#e6f6ec; --pending:#9a3412; --pending-bg:#ffedd5; --warn:#854d0e; --warn-bg:#fef9c3; --new:#1d4ed8; --new-bg:#dbeafe; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    header { background:var(--ink); color:#fff; padding:20px 28px; position:sticky; top:0; z-index:10; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+    header h1 { margin:0 0 6px; font-size:20px; }
+    .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px; }
+    .bar a { border:1px solid rgba(255,255,255,.35); background:rgba(255,255,255,.12); color:#fff; padding:6px 12px; border-radius:999px; font-size:13px; text-decoration:none; }
+    .bar a:hover { background:#fff; color:var(--ink); }
+    main { max-width:1440px; margin:0 auto; padding:24px 28px 64px; }
+    .ov-card, .m-card { background:var(--card); border:1px solid var(--line); border-radius:12px; margin-bottom:28px; overflow:hidden; box-shadow:0 1px 3px rgba(11,47,91,.06); }
+    .ov-card { padding:18px 20px; }
+    .ov-card h2 { margin:0 0 12px; font-size:17px; }
+    .m-head { padding:18px 22px 14px; background:#f8fafc; border-bottom:1px solid var(--line); }
+    .m-head h2 { margin:8px 0 4px; font-size:20px; }
+    .m-badges { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .id { font-weight:700; color:var(--muted); font-size:13px; }
+    .parent-line { font-size:13px; color:var(--muted); margin-bottom:4px; }
+    .m-meta { font-size:13px; color:var(--muted); }
+    .m-meta a { color:#1d4ed8; }
+    .change-list { margin:12px 0 0; padding:10px 14px 10px 30px; background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; color:#1e3a8a; font-size:13px; }
+    .change-list li { margin:3px 0; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; white-space:nowrap; }
+    .pill.ok { background:var(--ok-bg); color:var(--ok); }
+    .pill.pending { background:var(--pending-bg); color:var(--pending); }
+    .pill.neutral { background:#e2e8f0; color:#334155; }
+    .tbl-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { text-align:left; padding:10px 14px; border-top:1px solid var(--line); vertical-align:top; }
+    th { background:#fcfdff; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); border-top:none; }
+    tr.ov-pend { background:#fffaf5; }
+    tr.hl-row { background:#fefce8; }
+    tr.break-row { background:#f8fafc; color:var(--muted); }
+    .col-id { width:108px; white-space:nowrap; }
+    .col-time { width:160px; white-space:nowrap; }
+    .col-title { min-width:280px; }
+    .col-spk { min-width:300px; }
+    code { font-size:11.5px; background:#eef2f7; padding:1px 5px; border-radius:4px; color:#0B2F5B; }
+    .stype { display:inline-block; margin-top:4px; padding:1px 6px; border-radius:4px; font-size:10px; font-weight:600; text-transform:uppercase; background:#eef2f7; color:#475569; }
+    .st-closing, .st-introduction { background:#ede9fe; color:#5b21b6; }
+    .st-panel, .st-discussion { background:#e0f2fe; color:#0369a1; }
+    .st-break { background:#f1f5f9; color:#64748b; }
+    .s-title { font-weight:600; color:var(--ink); }
+    .s-meta { font-size:11px; color:var(--muted); margin-top:2px; white-space:normal; }
+    .s-det { font-size:12px; color:var(--muted); margin-top:3px; }
+    .hl-badge { display:inline-block; margin-top:5px; padding:2px 8px; border-radius:6px; background:#fef08a; color:#713f12; font-size:11.5px; font-weight:600; }
+    .res-row { margin-top:5px; display:flex; flex-wrap:wrap; gap:4px; }
+    .spk-list { display:flex; flex-direction:column; gap:6px; }
+    .spk-chip { display:flex; align-items:center; gap:8px; }
+    .ava { width:36px; height:27px; border-radius:4px; object-fit:cover; border:1px solid var(--line); flex-shrink:0; background:#eef2f7; }
+    .ava-init { display:inline-flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:#475569; }
+    .spk-txt { min-width:0; }
+    .spk-name { font-size:12.5px; line-height:1.25; }
+    .spk-cred { color:#d6334c; font-weight:600; font-size:11.5px; }
+    .spk-sub { font-size:11px; color:var(--muted); line-height:1.25; }
+    .role { font-weight:700; text-transform:capitalize; }
+    .role-mod { color:#7c3aed; }
+    .role-pan { color:#0284c7; }
+    .role-spk { color:#0f766e; }
+    .mini-new { display:inline-block; margin-left:4px; padding:0 5px; border-radius:999px; background:var(--new-bg); color:var(--new); font-size:9.5px; font-weight:700; vertical-align:middle; }
+    .muted-sm { color:#94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ERAS® Society Pediatrics — Meetings &amp; Presentation Resources Status</h1>
+    <div style="font-size:13px;opacity:.9">
+      All <strong>8 / 8</strong> meetings APPROVED &nbsp;|&nbsp;
+      All <strong>8 / 8</strong> meeting agendas APPROVED &nbsp;|&nbsp;
+      All <strong>3 / 3 presentation PDFs</strong> APPROVED
+    </div>
+    <div class="bar">
+      <a href="#overview">All 8 Meetings (100% Approved)</a>
+      <a href="#decks">Meeting Presentation PDFs</a>
+      <a href="visual-review-contact-sheet.html">Open Portraits &amp; Logos Sheet</a>
+    </div>
+  </header>
+  <main>
+    <section id="overview" class="ov-card">
+      <h2>All 8 Meetings — 100% Approved</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Date</th><th>Title</th><th>Meeting</th><th>Agenda</th><th>Sessions / Slots</th><th>Linked Resources</th></tr></thead>
+          <tbody><tr><td><strong>#1</strong></td><td>2021-06-18</td><td><strong>Children&#x27;s Hospital Colorado ERAS Educational Meeting</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>18 / 22</td><td>—</td></tr><tr><td><strong>#2</strong></td><td>2022-06-17</td><td><strong>ERAS Society Pediatrics Virtual Meeting</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>20 / 19</td><td>—</td></tr><tr><td><strong>#3</strong></td><td>2025-09-17</td><td><strong>ERAS Society Pediatric Forum</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>23 / 25</td><td>—</td></tr><tr><td><strong>#4</strong></td><td>2026-05-14</td><td><strong>ERAS Society Paediatrics Forum</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>20 / 24</td><td>#93 (APPROVED), #94 (APPROVED)</td></tr><tr><td><strong>#5</strong></td><td>2022-06-01</td><td><strong>ERAS Pediatrics Break Out Session</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>9 / 7</td><td>—</td></tr><tr><td><strong>#6</strong></td><td>2023-05-31</td><td><strong>ERAS Pediatrics Subspecialty Session</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>14 / 10</td><td>#95 (APPROVED)</td></tr><tr><td><strong>#7</strong></td><td>2024-09-18</td><td><strong>ERAS Pediatrics Subspecialty Session</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>13 / 14</td><td>—</td></tr><tr><td><strong>#8</strong></td><td>2021-10-09</td><td><strong>Pediatric Enhanced Recovery Pathways: Lessons Learned and Tips for Successful Implementation</strong></td><td><span class="pill ok">APPROVED</span></td><td><span class="pill ok">APPROVED</span></td><td>6 / 6</td><td>—</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="decks" class="ov-card">
+      <h2>Meeting Presentation PDFs (3 Approved · 0 Pending)</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Status</th><th>Linked Session</th><th>PDF Resource (click to open)</th><th>Privacy &amp; QA Summary</th></tr></thead>
+          <tbody><tr>
+      <td><strong>#93</strong></td>
+      <td><span class="pill ok">APPROVED</span></td>
+      <td>Meeting #4 · <code>m4-s01</code></td>
+      <td><a href="../assets/resources/singapore_2026_pediatric_forum_welcome_rove.pdf" target="_blank" rel="noopener"><strong>ERAS Society Pediatric Forum — Welcome Remarks (Kyle O. Rove, MD)</strong></a><div class="s-meta"><code>singapore_2026_pediatric_forum_welcome_rove.pdf</code> · 7 slides · 1.51 MB</div></td>
+      <td>Exported from Welcome (i).pptx (zero PHI, zero speaker notes). Approved as-is.</td>
+    </tr><tr>
+      <td><strong>#94</strong></td>
+      <td><span class="pill ok">APPROVED</span></td>
+      <td>Meeting #4 · <code>m4-s08</code></td>
+      <td><a href="../assets/resources/singapore_2026_infection_prevention_eras_rove.pdf" target="_blank" rel="noopener"><strong>Infection Prevention as Part of ERAS Bundles of Care (Kyle O. Rove, MD)</strong></a><div class="s-meta"><code>singapore_2026_infection_prevention_eras_rove.pdf</code> · 30 slides · 5.53 MB</div></td>
+      <td>Exported from Infection Prevention (i).pptx (zero PHI, zero speaker notes). All 30 slides visually verified.</td>
+    </tr><tr>
+      <td><strong>#95</strong></td>
+      <td><span class="pill ok">APPROVED</span></td>
+      <td>Meeting #6 · <code>m6-s13</code></td>
+      <td><a href="../assets/resources/lisbon_2023_informatics_implementation_eras_rove.pdf" target="_blank" rel="noopener"><strong>Informatics Implementation of ERAS (Kyle O. Rove, MD)</strong></a><div class="s-meta"><code>lisbon_2023_informatics_implementation_eras_rove.pdf</code> · 30 slides · 5.12 MB</div></td>
+      <td>Exported from Lisbon Informatics PPTX (zero speaker notes). Slides 19 &amp; 21 sanitized for HIPAA surgery dates, patient weight/ages, room ext, and staff/surgeon/anesthesiologist names.</td>
+    </tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

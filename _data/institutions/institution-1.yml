@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/childrens-hospital-colorado-mark.svg
 city: "Aurora"
 region: "Colorado"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -104.8319
+latitude: 39.7294
 translations:
   en:
     short_name: "CHCO"

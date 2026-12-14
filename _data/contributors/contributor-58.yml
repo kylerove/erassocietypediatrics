@@ -1,0 +1,22 @@
+contributor_id: 58
+display_name: "Rebecca S. Zee"
+given_name: "Rebecca"
+middle_name: "S."
+family_name: "Zee"
+credentials: "MD, PhD"
+title:
+  - "Assistant Professor of Surgery"
+institution_id:
+  - 11
+  - 19
+profile_image_path: assets/images/contributors/rebecca-zee.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.vcuhealth.org/find-a-doctor/rebecca-s-zee
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Zee+RS%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

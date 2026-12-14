@@ -1,272 +1,293 @@
 meeting_id: 4
 sessions:
-- session_id: m4-s01
-  session_type: introduction
-  date: '2026-05-14'
-  start_time: '14:00'
-  end_time: '14:05'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 1
-    role: speaker
-  translations:
-    en:
-      title: Welcome Remarks
-      details: null
-- session_id: m4-s02
-  session_type: introduction
-  date: '2026-05-14'
-  start_time: '14:05'
-  end_time: '14:10'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 2
-    role: speaker
-  translations:
-    en:
-      title: Introduction
-      details: null
-- session_id: m4-s03
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '14:10'
-  end_time: '14:30'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: 'Why Paediatric ERAS Works: Physiology, Bundles, and Standardisation'
-      details: null
-- session_id: m4-s04
-  session_type: panel
-  date: '2026-05-14'
-  start_time: '14:30'
-  end_time: '14:50'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 1
-    role: moderator
-  - contributor_id: 2
-    role: panelist
-  translations:
-    en:
-      title: Panel Discussion
-      details: null
-- session_id: m4-s05
-  session_type: break
-  date: '2026-05-14'
-  start_time: '14:50'
-  end_time: '15:00'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: Break
-      details: null
-- session_id: m4-s06
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '15:00'
-  end_time: '15:10'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 2
-    role: speaker
-  translations:
-    en:
-      title: Multidisciplinary Preoperative Education
-      details: null
-- session_id: m4-s07
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '15:10'
-  end_time: '15:25'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 22
-    role: speaker
-  translations:
-    en:
-      title: Preoperative Carbohydrate Loading, IV Fluids, Early Feeding, and PONV
-      details: null
-- session_id: m4-s08
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '15:25'
-  end_time: '15:40'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 1
-    role: speaker
-  translations:
-    en:
-      title: Infection Prevention as Part of ERAS Bundle of Care
-      details: null
-- session_id: m4-s09
-  session_type: panel
-  date: '2026-05-14'
-  start_time: '15:40'
-  end_time: '15:50'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 1
-    role: moderator
-  - contributor_id: 2
-    role: panelist
-  translations:
-    en:
-      title: Panel Discussion
-      details: null
-- session_id: m4-s10
-  session_type: break
-  date: '2026-05-14'
-  start_time: '15:50'
-  end_time: '16:00'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: Coffee/Tea Break
-      details: null
-- session_id: m4-s11
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '16:00'
-  end_time: '16:15'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: Multimodal Analgesia & Minimising Opioids
-      details: null
-- session_id: m4-s12
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '16:15'
-  end_time: '16:25'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 30
-    role: speaker
-  translations:
-    en:
-      title: Avoiding Excess LDAs (Lines, Drains, Airways)
-      details: null
-- session_id: m4-s13
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '16:25'
-  end_time: '16:35'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: ERAS Implementation and Outcomes for Paediatric Cardiac Surgery
-      details: null
-- session_id: m4-s14
-  session_type: panel
-  date: '2026-05-14'
-  start_time: '16:35'
-  end_time: '16:50'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 2
-    role: moderator
-  - contributor_id: 30
-    role: panelist
-  translations:
-    en:
-      title: Panel Discussion
-      details: null
-- session_id: m4-s15
-  session_type: break
-  date: '2026-05-14'
-  start_time: '16:50'
-  end_time: '17:00'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: Break
-      details: null
-- session_id: m4-s16
-  session_type: presentation
-  date: '2026-05-14'
-  start_time: '17:00'
-  end_time: '17:15'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 29
-    role: speaker
-  translations:
-    en:
-      title: 'Beyond the Bottom Line: Making a Case for an ERAS Culture'
-      details: null
-- session_id: m4-s17
-  session_type: discussion
-  date: '2026-05-14'
-  start_time: '17:15'
-  end_time: '17:30'
-  track: pediatrics
-  location: Room 324, Level 3
-  translations:
-    en:
-      title: Discussion
-      details: null
-- session_id: m4-s18
-  session_type: closing
-  date: '2026-05-14'
-  start_time: '17:30'
-  end_time: '17:20'
-  track: pediatrics
-  location: Room 324, Level 3
-  contributors:
-  - contributor_id: 1
-    role: speaker
-  - contributor_id: 2
-    role: speaker
-  translations:
-    en:
-      title: Conclusions
-      details: null
-- session_id: m4-s19
-  session_type: presentation
-  date: '2026-05-16'
-  start_time: '10:20'
-  end_time: '10:40'
-  track: main-congress
-  location: Summit 1, Level 3
-  contributors:
-  - contributor_id: 30
-    role: speaker
-  translations:
-    en:
-      title: Innovation in Neonatal ERAS
-      details: null
-- session_id: m4-s20
-  session_type: oral_abstract
-  date: '2026-05-16'
-  start_time: '11:40'
-  end_time: '11:50'
-  track: main-congress
-  location: Summit 1, Level 3
-  contributors:
-  - contributor_id: 29
-    role: speaker
-  translations:
-    en:
-      title: Enhanced Recovery After Surgery (ERAS) Society Guideline Recommendations for Paediatric Appendectomy
-      details: null
+  - session_id: m4-s01
+    session_type: introduction
+    date: "2026-05-14"
+    start_time: "14:00"
+    end_time: "14:05"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 1
+        role: speaker
+    resource_id:
+      - 93
+    translations:
+      en:
+        title: "Welcome Remarks"
+        details: null
+  - session_id: m4-s02
+    session_type: introduction
+    date: "2026-05-14"
+    start_time: "14:05"
+    end_time: "14:10"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 2
+        role: speaker
+    translations:
+      en:
+        title: "Introduction"
+        details: null
+  - session_id: m4-s03
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "14:10"
+    end_time: "14:30"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 63
+        role: speaker
+    translations:
+      en:
+        title: "Why Paediatric ERAS Works: Physiology, Bundles, and Standardisation"
+        details: null
+  - session_id: m4-s04
+    session_type: panel
+    date: "2026-05-14"
+    start_time: "14:30"
+    end_time: "14:50"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 1
+        role: moderator
+      - contributor_id: 2
+        role: panelist
+      - contributor_id: 63
+        role: panelist
+      - contributor_id: 33
+        role: panelist
+    translations:
+      en:
+        title: "Panel Discussion"
+        details: null
+  - session_id: m4-s05
+    session_type: break
+    date: "2026-05-14"
+    start_time: "14:50"
+    end_time: "15:00"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    translations:
+      en:
+        title: "Break"
+        details: null
+  - session_id: m4-s06
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "15:00"
+    end_time: "15:10"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 2
+        role: speaker
+    translations:
+      en:
+        title: "Multidisciplinary Preoperative Education"
+        details: null
+  - session_id: m4-s07
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "15:10"
+    end_time: "15:25"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 22
+        role: speaker
+    translations:
+      en:
+        title: "Preoperative Carbohydrate Loading, IV Fluids, Early Feeding, and PONV"
+        details: null
+  - session_id: m4-s08
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "15:25"
+    end_time: "15:40"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 1
+        role: speaker
+    resource_id:
+      - 94
+    translations:
+      en:
+        title: "Infection Prevention as Part of ERAS Bundle of Care"
+        details: null
+  - session_id: m4-s09
+    session_type: panel
+    date: "2026-05-14"
+    start_time: "15:40"
+    end_time: "15:50"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 1
+        role: moderator
+      - contributor_id: 2
+        role: panelist
+      - contributor_id: 33
+        role: panelist
+    translations:
+      en:
+        title: "Panel Discussion"
+        details: null
+  - session_id: m4-s10
+    session_type: break
+    date: "2026-05-14"
+    start_time: "15:50"
+    end_time: "16:00"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    translations:
+      en:
+        title: "Coffee/Tea Break"
+        details: null
+  - session_id: m4-s11
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "16:00"
+    end_time: "16:15"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 33
+        role: speaker
+    translations:
+      en:
+        title: "Multimodal Analgesia & Minimising Opioids"
+        details: null
+  - session_id: m4-s12
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "16:15"
+    end_time: "16:25"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 30
+        role: speaker
+    translations:
+      en:
+        title: "Avoiding Excess LDAs (Lines, Drains, Airways)"
+        details: null
+  - session_id: m4-s13
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "16:25"
+    end_time: "16:35"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 64
+        role: speaker
+    translations:
+      en:
+        title: "ERAS Implementation and Outcomes for Paediatric Cardiac Surgery"
+        details: null
+  - session_id: m4-s14
+    session_type: panel
+    date: "2026-05-14"
+    start_time: "16:35"
+    end_time: "16:50"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 2
+        role: moderator
+      - contributor_id: 30
+        role: panelist
+      - contributor_id: 64
+        role: panelist
+    translations:
+      en:
+        title: "Panel Discussion"
+        details: null
+  - session_id: m4-s15
+    session_type: break
+    date: "2026-05-14"
+    start_time: "16:50"
+    end_time: "17:00"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    translations:
+      en:
+        title: "Break"
+        details: null
+  - session_id: m4-s16
+    session_type: presentation
+    date: "2026-05-14"
+    start_time: "17:00"
+    end_time: "17:15"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 29
+        role: speaker
+    translations:
+      en:
+        title: "Beyond the Bottom Line: Making a Case for an ERAS Culture"
+        details: null
+  - session_id: m4-s17
+    session_type: discussion
+    date: "2026-05-14"
+    start_time: "17:15"
+    end_time: "17:30"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    translations:
+      en:
+        title: "Discussion"
+        details: null
+  - session_id: m4-s18
+    session_type: closing
+    date: "2026-05-14"
+    start_time: "17:30"
+    end_time: "17:35"
+    track: pediatrics
+    location: "Room 324, Level 3"
+    contributors:
+      - contributor_id: 1
+        role: speaker
+      - contributor_id: 2
+        role: speaker
+    translations:
+      en:
+        title: "Conclusions"
+        details: null
+  - session_id: m4-s19
+    session_type: presentation
+    date: "2026-05-16"
+    start_time: "10:20"
+    end_time: "10:40"
+    track: main-congress
+    location: "Summit 1, Level 3"
+    contributors:
+      - contributor_id: 30
+        role: speaker
+    translations:
+      en:
+        title: "Innovation in Neonatal ERAS"
+        details: null
+  - session_id: m4-s20
+    session_type: oral_abstract
+    date: "2026-05-16"
+    start_time: "11:40"
+    end_time: "11:50"
+    track: main-congress
+    location: "Summit 1, Level 3"
+    contributors:
+      - contributor_id: 29
+        role: speaker
+    translations:
+      en:
+        title: "Enhanced Recovery After Surgery (ERAS) Society Guideline Recommendations for Paediatric Appendectomy"
+        details: null
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

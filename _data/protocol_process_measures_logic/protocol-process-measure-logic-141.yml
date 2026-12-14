@@ -1,0 +1,14 @@
+protocol_process_measure_logic_id: 141
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide gives IV acetaminophen
+      15 mg/kg every 6 hours for four doses starting at POD 1 00:00, a gabapentinoid, and PRN diazepam
+      (maximum 10 mg). The postoperative order set schedules acetaminophen 6 hours after the intraoperative
+      dose and caps diazepam at 5 mg. The December 2024 algorithm starts ketorolac in PACU only with
+      UOP ≥1 mL/kg/hour and urology approval, every 8 hours for three doses (the anesthesia guide and
+      inpatient guide v19 list every 6 hours); NSAIDs are contraindicated for solitary kidney, CKD ≥2,
+      allergy, or inadequate UOP. Transition to oral acetaminophen, NSAID, and diazepam when tolerated;
+      stop gabapentinoids on POD 3 per algorithm.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

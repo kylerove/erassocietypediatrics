@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERAS® Society Pediatrics — CHCO Q3 Audit Reports &amp; Protocol Sync Review Sheet</title>
+  <style>
+    :root { --ink:#0B2F5B; --muted:#4b5c72; --bg:#f4f7fa; --card:#fff; --line:#d8e2ec; --ok:#126e3a; --ok-bg:#e6f6ec; --pending:#9a3412; --pending-bg:#ffedd5; --warn:#854d0e; --warn-bg:#fef9c3; --new:#1d4ed8; --new-bg:#dbeafe; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    header { background:var(--ink); color:#fff; padding:20px 28px; position:sticky; top:0; z-index:10; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+    header h1 { margin:0 0 6px; font-size:20px; }
+    .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px; }
+    .bar a, .bar button { appearance:none; border:1px solid rgba(255,255,255,.35); background:rgba(255,255,255,.1); color:#fff; padding:6px 12px; border-radius:999px; font-size:13px; text-decoration:none; cursor:pointer; }
+    .bar button.active { background:#fff; color:var(--ink); font-weight:600; }
+    main { max-width:1540px; margin:0 auto; padding:24px 28px 60px; }
+    h2 { margin:34px 0 8px; font-size:20px; border-bottom:2px solid var(--ink); padding-bottom:6px; }
+    h3.group { margin:20px 0 10px; font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+    .summary-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin:16px 0 24px; }
+    .stat { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px; }
+    .stat .num { font-size:24px; font-weight:700; color:var(--ok); }
+    .stat .lbl { font-size:12px; color:var(--muted); margin-top:2px; }
+    .grid-audits { display:grid; grid-template-columns:repeat(auto-fill, minmax(640px, 1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:8px; }
+    .card-head { display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12px; }
+    .id { font-weight:700; color:var(--muted); }
+    .date { margin-left:auto; color:var(--muted); font-size:11px; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; }
+    .pill.ok { background:var(--ok-bg); color:var(--ok); }
+    .pill.pending { background:var(--pending-bg); color:var(--pending); }
+    .pill.warn { background:var(--warn-bg); color:var(--warn); }
+    .pill.new { background:var(--new-bg); color:var(--new); }
+    .card h3 { margin:0; font-size:16px; }
+    .sub { margin:0; font-size:12px; color:var(--muted); }
+    .pdf-pair { display:grid; grid-template-columns:1.55fr 1fr; gap:10px; align-items:start; }
+    .slot { display:flex; flex-direction:column; gap:5px; }
+    .slot-label { font-size:11px; font-weight:600; color:var(--muted); }
+    .slot-label a { color:#1d4ed8; }
+    .preview-box { display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; }
+    .preview-box img { width:100%; height:auto; display:block; }
+    .preview-box.full { max-height:360px; overflow:hidden; }
+    .flyer-wrap { max-width:920px; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:#fff; }
+    .flyer-wrap img { width:100%; height:auto; display:block; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:13px; margin-bottom:20px; }
+    th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:#eef3f8; font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--ink); }
+    td.old { color:#7f1d1d; background:#fef2f2; }
+    td.new-txt { color:#14532d; background:#f0fdf4; }
+    .miss { color:#9a3412; font-weight:600; }
+    .meta { font-size:11px; color:var(--muted); }
+    code { font-size:11.5px; background:#f1f5f9; padding:1px 5px; border-radius:4px; }
+    [hidden] { display:none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ERAS® Society Pediatrics — CHCO Q3 Audit Reports &amp; Protocol Sync Build Sheet</h1>
+    <div style="font-size:13px;opacity:.9">14 / 14 Q3 Audit PDFs APPROVED &nbsp;|&nbsp; Pectus Flyer APPROVED &nbsp;|&nbsp; 107 / 107 CHCO Logic APPROVED &nbsp;|&nbsp; 351 / 351 CHCO Measure Joins APPROVED</div>
+    <div class="bar">
+      <a href="#readiness">CHCO Protocol Readiness (14)</a>
+      <a href="#audits">Q3 Audit Reports (14)</a>
+      <a href="#flyer">Pectus Flyer (1)</a>
+      <a href="#logic">Logic Changes (16)</a>
+      <a href="#joins">Measure Joins (31)</a>
+      <button type="button" class="active" data-filter="all">Show all audits</button>
+      <button type="button" data-filter="new">New / Newly Populated in Q3 (2)</button>
+      <button type="button" data-filter="updated">Replaced Q2 -> Q3 (12)</button>
+    </div>
+  </header>
+  <main>
+    <div class="summary-grid">
+      <div class="stat"><div class="num">14 / 14</div><div class="lbl">CHCO Q3 Audit Reports APPROVED (2026-12-13)</div></div>
+      <div class="stat"><div class="num">APPROVED</div><div class="lbl"><code>resource-14</code> clean 1-page Pectus inpatient flyer</div></div>
+      <div class="stat"><div class="num">107 / 107</div><div class="lbl">CHCO logic records APPROVED (all 8 refined + 8 new approved)</div></div>
+      <div class="stat"><div class="num">351 / 351</div><div class="lbl">CHCO protocol-process-measure joins APPROVED (all 4 Plastics + 27 Pectus approved)</div></div>
+    </div>
+
+    <section id="readiness">
+      <h2>1. CHCO Protocol Approval Readiness Matrix (<code>protocol-1..14</code>)</h2>
+      <p class="sub" style="margin-bottom:10px;">Updated 2026-12-13: 8 protocols now have <code>last_revision_date</code> set (= <code>start_date</code>) and Megan Brockel is wired as Pectus anesthesiology champion. Remaining required fields before approving <code>protocol-1..14</code> are listed on the right.</p>
+      <table>
+        <thead><tr><th>Protocol</th><th>Name &amp; Specialty</th><th>Dates</th><th>Measures</th><th>Q3 Audit</th><th>Champions</th><th>Remaining Required Fields</th></tr></thead>
+        <tbody><tr><td><strong>protocol-1</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Microtia</strong><br><span class='sub'>Pediatric Otolaryngology</span></td><td>Start: 2022-09-01<br>Rev: 2022-09-01</td><td><strong>22</strong></td><td><code>res-47</code></td><td>S: Sarah A. Gitomer<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-2</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Breast operations</strong><br><span class='sub'>Pediatric Plastic Surgery</span></td><td>Start: 2020-11-13<br>Rev: 2026-08-19</td><td><strong>23</strong></td><td><code>res-51</code></td><td>S: Brooke French<br>A: Patrick Fernandez</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-3</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Alveolar bone graft</strong><br><span class='sub'>Pediatric Plastic Surgery</span></td><td>Start: 2020-11-13<br>Rev: 2026-08-19</td><td><strong>23</strong></td><td><code>res-50</code></td><td>S: Brooke French<br>A: Patrick Fernandez</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-4</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Laparotomy and laparoscopic cases</strong><br><span class='sub'>Pediatric and Adolescent Gynecology</span></td><td>Start: 2021-01-01<br>Rev: 2026-02-02</td><td><strong>24</strong></td><td><code>res-48</code></td><td>S: Patricia Huguelet<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-5</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>PSARP No Colostomy</strong><br><span class='sub'>Pediatric Colorectal</span></td><td>Start: 2026-01-14<br>Rev: 2026-01-14</td><td><strong>26</strong></td><td><code>res-46</code></td><td>S: Andrea Bischoff<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-6</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>PSARP Colostomy</strong><br><span class='sub'>Pediatric Colorectal</span></td><td>Start: 2026-01-14<br>Rev: 2026-01-14</td><td><strong>26</strong></td><td><code>res-45</code></td><td>S: Andrea Bischoff<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-7</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Colostomy Takedowns and Malone</strong><br><span class='sub'>Pediatric Colorectal</span></td><td>Start: 2020-02-26<br>Rev: 2026-02-02</td><td><strong>26</strong></td><td><code>res-44</code></td><td>S: Andrea Bischoff<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-8</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Urologic Reconstruction</strong><br><span class='sub'>Pediatric Urology</span></td><td>Start: 2014-04-01<br>Rev: 2026-02-02</td><td><strong>27</strong></td><td><code>res-53</code></td><td>S: Kyle O. Rove<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-9</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Urology Non-Reconstruction</strong><br><span class='sub'>Pediatric Urology</span></td><td>Start: 2018-11-01<br>Rev: 2026-02-02</td><td><strong>27</strong></td><td><code>res-52</code></td><td>S: Kyle O. Rove<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-10</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Upper Tract Endoscopy</strong><br><span class='sub'>Pediatric Urology</span></td><td>Start: 2025-05-01<br>Rev: 2025-05-01</td><td><strong>26</strong></td><td><code>res-54</code></td><td>S: Heiko Yang<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-11</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Oncology operations</strong><br><span class='sub'>Pediatric Urology and Pediatric Surgery</span></td><td>Start: 2018-11-01<br>Rev: 2018-11-01</td><td><strong>25</strong></td><td><code>res-49</code></td><td>S: Nicholas G. Cost, Jonathan Roach<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-12</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Bariatric Operations</strong><br><span class='sub'>Pediatric Surgery</span></td><td>Start: 2019-11-01<br>Rev: 2019-11-01</td><td><strong>24</strong></td><td><code>res-42</code></td><td>S: Jonathan Hills-Dunlap, Rachel Anthony<br>A: Debnath Chatterjee</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-13</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Pectus</strong><br><span class='sub'>Pediatric Surgery</span></td><td>Start: 2026-09-01<br>Rev: 2026-09-01</td><td><strong>27</strong></td><td><code>res-91</code></td><td>S: José L. Díaz-Mirón<br>A: Megan A. Brockel</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr>
+<tr><td><strong>protocol-14</strong><br><span class='pill ok'>APPROVED</span></td><td><strong>Cardiac operations</strong><br><span class='sub'>Congenital Cardiothoracic Surgery</span></td><td>Start: 2023-05-05<br>Rev: 2023-05-05</td><td><strong>25</strong></td><td><code>res-43</code></td><td>S: James Jaggers<br>A: Rachel G. Clopton</td><td><span class='pill ok'>Complete &amp; Published</span></td></tr></tbody>
+      </table>
+    </section>
+
+    <section id="audits">
+      <h2>2. De-Identified Q3 2026 CHCO Audit Reports (14 / 14 APPROVED)</h2>
+      <div class="grid-audits">
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-42</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Bariatric ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-12</strong> (Bariatric Operations) · Scrubbed <strong>3</strong> surgeon(s) &amp; <strong>7</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_42.png" target="_blank"><img src="chco-q3-review-previews/crop_res_42.png" alt="Bariatric ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/bariatric_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/bariatric_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_42.png" alt="Bariatric ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/bariatric_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-43</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Cardiac Surgery ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-14</strong> (Cardiac operations) · Scrubbed <strong>4</strong> surgeon(s) &amp; <strong>8</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_43.png" target="_blank"><img src="chco-q3-review-previews/crop_res_43.png" alt="Cardiac Surgery ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/cardiac_surgery_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/cardiac_surgery_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_43.png" alt="Cardiac Surgery ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/cardiac_surgery_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-44</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Colorectal Malone and Colostomy Takedown ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-7</strong> (Colostomy Takedowns and Malone) · Scrubbed <strong>2</strong> surgeon(s) &amp; <strong>10</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_44.png" target="_blank"><img src="chco-q3-review-previews/crop_res_44.png" alt="Colorectal Malone and Colostomy Takedown ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/colorectal_malone_colostomy_takedown_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/colorectal_malone_colostomy_takedown_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_44.png" alt="Colorectal Malone and Colostomy Takedown ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/colorectal_malone_colostomy_takedown_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-45</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Colorectal PSARP Colostomy ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-6</strong> (PSARP Colostomy) · Scrubbed <strong>1</strong> surgeon(s) &amp; <strong>3</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_45.png" target="_blank"><img src="chco-q3-review-previews/crop_res_45.png" alt="Colorectal PSARP Colostomy ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/colorectal_psarp_colostomy_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/colorectal_psarp_colostomy_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_45.png" alt="Colorectal PSARP Colostomy ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/colorectal_psarp_colostomy_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit new">
+      <div class="card-head">
+        <span class="id">resource-46</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill new">POPULATED IN Q3 (WAS EMPTY)</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Colorectal PSARP No Colostomy ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-5</strong> (PSARP No Colostomy) · Scrubbed <strong>2</strong> surgeon(s) &amp; <strong>6</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_46.png" target="_blank"><img src="chco-q3-review-previews/crop_res_46.png" alt="Colorectal PSARP No Colostomy ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/colorectal_psarp_no_colostomy_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/colorectal_psarp_no_colostomy_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_46.png" alt="Colorectal PSARP No Colostomy ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/colorectal_psarp_no_colostomy_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-47</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>ENT Microtia ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-1</strong> (Microtia) · Scrubbed <strong>1</strong> surgeon(s) &amp; <strong>3</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_47.png" target="_blank"><img src="chco-q3-review-previews/crop_res_47.png" alt="ENT Microtia ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/ent_microtia_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/ent_microtia_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_47.png" alt="ENT Microtia ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/ent_microtia_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-48</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Gynecology Laparotomy/Laparoscopy ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-4</strong> (Laparotomy and laparoscopic cases) · Scrubbed <strong>4</strong> surgeon(s) &amp; <strong>24</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_48.png" target="_blank"><img src="chco-q3-review-previews/crop_res_48.png" alt="Gynecology Laparotomy/Laparoscopy ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/gynecology_laparotomy_laparoscopy_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/gynecology_laparotomy_laparoscopy_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_48.png" alt="Gynecology Laparotomy/Laparoscopy ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/gynecology_laparotomy_laparoscopy_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-49</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Pediatric Oncology ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-11</strong> (Oncology operations) · Scrubbed <strong>2</strong> surgeon(s) &amp; <strong>7</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_49.png" target="_blank"><img src="chco-q3-review-previews/crop_res_49.png" alt="Pediatric Oncology ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/pediatric_oncology_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/pediatric_oncology_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_49.png" alt="Pediatric Oncology ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/pediatric_oncology_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-50</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Plastic Surgery Alveolar Bone Graft ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-3</strong> (Alveolar bone graft) · Scrubbed <strong>2</strong> surgeon(s) &amp; <strong>9</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_50.png" target="_blank"><img src="chco-q3-review-previews/crop_res_50.png" alt="Plastic Surgery Alveolar Bone Graft ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/plastic_surgery_alveolar_bone_graft_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/plastic_surgery_alveolar_bone_graft_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_50.png" alt="Plastic Surgery Alveolar Bone Graft ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/plastic_surgery_alveolar_bone_graft_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-51</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Plastic Surgery Breast Operations ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-2</strong> (Breast operations) · Scrubbed <strong>6</strong> surgeon(s) &amp; <strong>7</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_51.png" target="_blank"><img src="chco-q3-review-previews/crop_res_51.png" alt="Plastic Surgery Breast Operations ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/plastic_surgery_breast_operations_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/plastic_surgery_breast_operations_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_51.png" alt="Plastic Surgery Breast Operations ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/plastic_surgery_breast_operations_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-52</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Urology Non-Reconstruction ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-9</strong> (Urology Non-Reconstruction) · Scrubbed <strong>5</strong> surgeon(s) &amp; <strong>21</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_52.png" target="_blank"><img src="chco-q3-review-previews/crop_res_52.png" alt="Urology Non-Reconstruction ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/urology_non_reconstruction_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/urology_non_reconstruction_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_52.png" alt="Urology Non-Reconstruction ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/urology_non_reconstruction_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-53</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Urology Reconstruction ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-8</strong> (Urologic Reconstruction) · Scrubbed <strong>4</strong> surgeon(s) &amp; <strong>6</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_53.png" target="_blank"><img src="chco-q3-review-previews/crop_res_53.png" alt="Urology Reconstruction ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/urology_reconstruction_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/urology_reconstruction_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_53.png" alt="Urology Reconstruction ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/urology_reconstruction_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit updated">
+      <div class="card-head">
+        <span class="id">resource-54</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill warn">REPLACED Q2</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Urology Upper Tract Endoscopy ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-10</strong> (Upper Tract Endoscopy) · Scrubbed <strong>6</strong> surgeon(s) &amp; <strong>12</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_54.png" target="_blank"><img src="chco-q3-review-previews/crop_res_54.png" alt="Urology Upper Tract Endoscopy ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/urology_upper_tract_endoscopy_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/urology_upper_tract_endoscopy_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_54.png" alt="Urology Upper Tract Endoscopy ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/urology_upper_tract_endoscopy_eras_audit_report_2026_09_30.pdf</code></div>
+    </article>
+    <article class="card audit-card" data-tags="approved audit new">
+      <div class="card-head">
+        <span class="id">resource-91</span>
+        <span class='pill ok'>APPROVED</span>
+        <span class="pill new">NEW IN Q3</span>
+        <span class="date">2026-09-30 · Reviewed 2026-12-13</span>
+      </div>
+      <h3>Pectus Excavatum ERAS Audit Report (Q3 2026)</h3>
+      <p class="sub">Linked to <strong>protocol-13</strong> (Pectus) · Scrubbed <strong>4</strong> surgeon(s) &amp; <strong>11</strong> anesthesiologist(s) · 0 surname leaks</p>
+      <div class="pdf-pair">
+        <div class="slot">
+          <div class="slot-label">Redacted Provider Charts (300 DPI crop)</div>
+          <a class="preview-box" href="chco-q3-review-previews/crop_res_91.png" target="_blank"><img src="chco-q3-review-previews/crop_res_91.png" alt="Pectus Excavatum ERAS Audit Report (Q3 2026) charts" loading="lazy"></a>
+        </div>
+        <div class="slot">
+          <div class="slot-label">Full Page Preview (<a href="../assets/resources/pediatric_surgery_pectus_eras_audit_report_2026_09_30.pdf" target="_blank">Open PDF</a>)</div>
+          <a class="preview-box full" href="../assets/resources/pediatric_surgery_pectus_eras_audit_report_2026_09_30.pdf" target="_blank"><img src="chco-q3-review-previews/full_res_91.png" alt="Pectus Excavatum ERAS Audit Report (Q3 2026) full page" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="meta"><code>assets/resources/pediatric_surgery_pectus_eras_audit_report_2026_09_30.pdf</code></div>
+    </article></div>
+    </section>
+
+    <section id="flyer">
+      <h2>3. Updated Pectus Excavatum Inpatient Flyer (<code>resource-14</code> — APPROVED)</h2>
+      <div class="card">
+        <div class="card-head">
+          <span class="id">resource-14</span>
+          <span class='pill ok'>APPROVED</span>
+          <span class="pill warn">REPLACED 2-PAGE -> 1-PAGE</span>
+          <span class="date">2026-06-18 · Reviewed 2026-12-13</span>
+        </div>
+        <h3>Pectus Excavatum ERAS Inpatient Nurse and Patient Education Flyer</h3>
+        <div class="flyer-wrap"><img src="chco-q3-review-previews/pectus_flyer_new.png" alt="Pectus Excavatum Inpatient Flyer"></div>
+      </div>
+    </section>
+
+    <section id="logic">
+      <h2>4. CHCO Process Measure Logic Updates (16 / 16 APPROVED)</h2>
+      <h3 class="group">Refined Existing CHCO Logic Definitions (8 / 8 APPROVED)</h3>
+      <table>
+        <thead><tr><th>Record</th><th>Epic Code</th><th>Used By</th><th>Previous Text</th><th>Updated Approved Text</th></tr></thead>
+        <tbody><tr><td><code>logic-12</code><br><span class='pill ok'>APPROVED</span></td><td><code>preop05b</code></td><td>protocol-4 (Gyn)</td><td class='old'>acetaminophen and gabapentin admins on MAR between in preop and out of room events [with 4 and 8 hour lookback]</td><td class='new-txt'>acetaminophen admin on MAR between in preop and out of room events [with 4 and 8 hour lookback], gabapentin on MAR or home medication list</td></tr>
+<tr><td><code>logic-61</code><br><span class='pill ok'>APPROVED</span></td><td><code>postop02a</code></td><td>protocols 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13</td><td class='old'>order within 24 hours of leaving the OR for ondansetron, granisetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled]</td><td class='new-txt'>order within 24 hours of leaving the OR for ondansetron, granisetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled], exempt if same-day surgery</td></tr>
+<tr><td><code>logic-62</code><br><span class='pill ok'>APPROVED</span></td><td><code>postop02b</code></td><td>protocol-12 (Bariatric)</td><td class='old'>order within 24 hours of leaving the OR for scheduled ondansetron and promethazine [prn or scheduled, not once]</td><td class='new-txt'>order within 24 hours of leaving the OR for scheduled ondansetron and promethazine [prn or scheduled, not once], exempt if same-day surgery</td></tr>
+<tr><td><code>logic-64</code><br><span class='pill ok'>APPROVED</span></td><td><code>postop02d</code></td><td>shadow_eras only (unused on site)</td><td class='old'>order within 24 hours of leaving the OR for ondansetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled]</td><td class='new-txt'>order within 24 hours of leaving the OR for ondansetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled], exempt if same-day surgery</td></tr>
+<tr><td><code>logic-65</code><br><span class='pill ok'>APPROVED</span></td><td><code>postop02e</code></td><td>protocol-3 (Alveolar Bone Graft)</td><td class='old'>order within 24 hours of leaving the OR for scheduled ondansetron</td><td class='new-txt'>order within 24 hours of leaving the OR for scheduled ondansetron, exempt if same-day surgery</td></tr>
+<tr><td><code>logic-96</code><br><span class='pill ok'>APPROVED</span></td><td><code>home01a</code></td><td>protocol-4 (Gyn)</td><td class='old'>no opioid prescription or ≤ 3 day supply if admitted</td><td class='new-txt'>no opioid prescription or ≤ 3 day supply if admitted, exempt if opioids on home med list at admission</td></tr>
+<tr><td><code>logic-97</code><br><span class='pill ok'>APPROVED</span></td><td><code>home01b</code></td><td>protocols 5, 6, 7, 8, 9, 13</td><td class='old'>no opioid prescription or ≤ 5 doses if used &gt; 3 doses in last 72 hours prior to discharge</td><td class='new-txt'>no opioid prescription or ≤ 5 doses if used &gt; 3 doses in last 72 hours prior to discharge, exempt if opioids on home med list at admission</td></tr>
+<tr><td><code>logic-99</code><br><span class='pill ok'>APPROVED</span></td><td><code>home01d</code></td><td>protocol-10 (Upper Tract Endoscopy)</td><td class='old'>no opioid prescription</td><td class='new-txt'>no opioid prescription, exempt if opioids on home med list at admission</td></tr></tbody>
+      </table>
+      <h3 class="group">New CHCO Logic Definitions (8 / 8 APPROVED)</h3>
+      <table>
+        <thead><tr><th>Record</th><th>Epic Code</th><th>Used By</th><th>Approved Logic Description</th></tr></thead>
+        <tbody><tr><td><code>logic-177</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>preop04f</code></td><td>protocol-13 (Pectus)</td><td>miralax daily for 3 days prior to surgery</td></tr>
+<tr><td><code>logic-178</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>preop05f</code></td><td>protocol-13 (Pectus)</td><td>acetaminophen, methadone (if &gt; 40 kg), and scopolamine admins on MAR between in preop and out of room events [with 4, 12 and 72 hour lookback]</td></tr>
+<tr><td><code>logic-179</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>intraop02k</code></td><td>protocol-13 (Pectus)</td><td>cryoablation of intercostal nerves (based on documented cryoprobe use) + (ESP catheters or intercostal nerve block)</td></tr>
+<tr><td><code>logic-180</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>intraop03c</code></td><td>protocol-13 (Pectus)</td><td>no new drains (except chest tubes) placed during surgery, urethral catheter removed by end of case</td></tr>
+<tr><td><code>logic-181</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>postop05f</code></td><td>protocol-13 (Pectus)</td><td>order within 24 hours of leaving the OR for acetaminophen and NSAID [scheduled] and muscle relaxant [prn] or acetaminophen and NSAID on discharge medication list [same day surgery]</td></tr>
+<tr><td><code>logic-182</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>postop05g</code></td><td>protocol-2 (Breast), protocol-3 (Alveolar Bone Graft)</td><td>order within 24 hours for acetaminophen [scheduled]</td></tr>
+<tr><td><code>logic-183</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>postop07g</code></td><td>protocol-13 (Pectus)</td><td>remove any chest tubes by or on POD 1</td></tr>
+<tr><td><code>logic-184</code><br><span class='pill new'>NEW</span> <span class='pill ok'>APPROVED</span></td><td><code>postop10e</code></td><td>protocol-13 (Pectus)</td><td>daily bath starting POD #1</td></tr></tbody>
+      </table>
+    </section>
+
+    <section id="joins">
+      <h2>5. CHCO Protocol–Process Measure Join Changes (31 / 31 APPROVED)</h2>
+      <h3 class="group">Updated Existing Joins — Plastic Surgery (4 / 4 APPROVED)</h3>
+      <table>
+        <thead><tr><th>Record</th><th>Protocol</th><th>Process Measure</th><th>Letter</th><th>Logic Link</th><th>Logic Description</th></tr></thead>
+        <tbody><tr><td><code>ppm-37</code><br><span class='pill ok'>APPROVED</span></td><td>protocol-2 (Breast operations)</td><td>Intraop non-opioid pain meds (pm-17)</td><td><code>a -&gt; d</code></td><td><code>logic-49 -&gt; logic-52 (intraop10d)</code></td><td>NSAID, ketamine, or dexmedetomidine admin on MAR between in preop and anesthesia stop events</td></tr>
+<tr><td><code>ppm-42</code><br><span class='pill ok'>APPROVED</span></td><td>protocol-2 (Breast operations)</td><td>Postop non-opioid pain meds (pm-25)</td><td><code>a -&gt; g</code></td><td><code>logic-73 -&gt; logic-182 (postop05g)</code></td><td>order within 24 hours for acetaminophen [scheduled]</td></tr>
+<tr><td><code>ppm-60</code><br><span class='pill ok'>APPROVED</span></td><td>protocol-3 (Alveolar bone graft)</td><td>Intraop non-opioid pain meds (pm-17)</td><td><code>a -&gt; d</code></td><td><code>logic-49 -&gt; logic-52 (intraop10d)</code></td><td>NSAID, ketamine, or dexmedetomidine admin on MAR between in preop and anesthesia stop events</td></tr>
+<tr><td><code>ppm-65</code><br><span class='pill ok'>APPROVED</span></td><td>protocol-3 (Alveolar bone graft)</td><td>Postop non-opioid pain meds (pm-25)</td><td><code>a -&gt; g</code></td><td><code>logic-73 -&gt; logic-182 (postop05g)</code></td><td>order within 24 hours for acetaminophen [scheduled]</td></tr></tbody>
+      </table>
+      <h3 class="group">New Pectus Excavatum (<code>protocol-13</code>) Process Measures (27 / 27 APPROVED)</h3>
+      <table>
+        <thead><tr><th>Join ID</th><th>Phase</th><th>Process Measure</th><th>Letter</th><th>Logic</th><th>Logic Description</th></tr></thead>
+        <tbody><tr><td><code>ppm-402</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Counsel about ERAS</td><td><code>a</code></td><td><code>logic-1</code> <span class='pill ok'>APPROVED</span></td><td>encounter note with SDE on patient’s chart in 90 days prior to surgery</td></tr>
+<tr><td><code>ppm-403</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Carbohydrate load</td><td><code>a</code></td><td><code>logic-2</code> <span class='pill ok'>APPROVED</span></td><td>preop RN documented carb drink = Yes on surgery date</td></tr>
+<tr><td><code>ppm-404</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Avoid prolonged fasting</td><td><code>a</code></td><td><code>logic-3</code> <span class='pill ok'>APPROVED</span></td><td>preop RN documented non-clear liquid diet night before surgery (unless colostomy takedown)</td></tr>
+<tr><td><code>ppm-405</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Bowel prep</td><td><code>f</code></td><td><code>logic-177</code> <span class='pill ok'>APPROVED</span></td><td>miralax daily for 3 days prior to surgery</td></tr>
+<tr><td><code>ppm-406</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Preop medications</td><td><code>f</code></td><td><code>logic-178</code> <span class='pill ok'>APPROVED</span></td><td>acetaminophen, methadone (if &gt; 40 kg), and scopolamine admins on MAR between in preop and out of room events [with 4, 12 and 72 hour lookback]</td></tr>
+<tr><td><code>ppm-407</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Infection prevention</td><td><code>b</code></td><td><code>logic-17</code> <span class='pill ok'>APPROVED</span></td><td>prior to 1/1/2026, bath/shower documented by RN within 24 hours of in room, after 1/1/2026 bath/shower and preop CHG 2% wipe [if indicated]</td></tr>
+<tr><td><code>ppm-408</code> <span class='pill ok'>APPROVED</span></td><td>preop</td><td>Preop normothermia</td><td><code>a</code></td><td><code>logic-19</code> <span class='pill ok'>APPROVED</span></td><td>if patient is ≥ 3 years old, an order for BAIR HUGGER GOWN [NIP1249] was entered</td></tr>
+<tr><td><code>ppm-409</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Antibiotic prophylaxis</td><td><code>a</code></td><td><code>logic-20</code> <span class='pill ok'>APPROVED</span></td><td>case level ABx flag = recommended or surgeon discretion and ABx given within correct timeframe prior to incision or ABx flag = not recommended and no ABx given</td></tr>
+<tr><td><code>ppm-410</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Regional anesthesia or blocks</td><td><code>k</code></td><td><code>logic-179</code> <span class='pill ok'>APPROVED</span></td><td>cryoablation of intercostal nerves (based on documented cryoprobe use) + (ESP catheters or intercostal nerve block)</td></tr>
+<tr><td><code>ppm-411</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Avoid excess drains</td><td><code>c</code></td><td><code>logic-180</code> <span class='pill ok'>APPROVED</span></td><td>no new drains (except chest tubes) placed during surgery, urethral catheter removed by end of case</td></tr>
+<tr><td><code>ppm-412</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Euvolemia</td><td><code>a</code></td><td><code>logic-33</code> <span class='pill ok'>APPROVED</span></td><td>3–7 mL/kg/hr crystalloid received per anesthesia record over total OR time</td></tr>
+<tr><td><code>ppm-413</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Intraop normothermia</td><td><code>a</code></td><td><code>logic-37</code> <span class='pill ok'>APPROVED</span></td><td>no temperature values recorded outside range</td></tr>
+<tr><td><code>ppm-414</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Intraop opioid minimization</td><td><code>a</code></td><td><code>logic-40</code> <span class='pill ok'>APPROVED</span></td><td>no opioid totals above threshold in OR</td></tr>
+<tr><td><code>ppm-415</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Laparoscopic or robot-assisted</td><td><code>a</code></td><td><code>logic-41</code> <span class='pill ok'>APPROVED</span></td><td>minimally-invasive assistance was documented on the surgical log</td></tr>
+<tr><td><code>ppm-416</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>VTE prophylaxis</td><td><code>a</code></td><td><code>logic-45</code> <span class='pill ok'>APPROVED</span></td><td>if any risk factors [duration &gt; 90 min, age ≥ 12, BMI ≥ 95th percentile, history of VTE or malignancy, trauma activation, orthopedic procedure, age ≥ 18 and BMI ≥ 30, central line present or on estrogen products]</td></tr>
+<tr><td><code>ppm-417</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Intraop PONV prophylaxis</td><td><code>a</code></td><td><code>logic-46</code> <span class='pill ok'>APPROVED</span></td><td>steroid admin and ondansetron/granisetron admin on MAR between anesthesia start and stop events</td></tr>
+<tr><td><code>ppm-418</code> <span class='pill ok'>APPROVED</span></td><td>intraop</td><td>Intraop non-opioid pain meds</td><td><code>b</code></td><td><code>logic-50</code> <span class='pill ok'>APPROVED</span></td><td>NSAID and either ketamine or dexmedetomidine admins on MAR between in preop and anesthesia stop events</td></tr>
+<tr><td><code>ppm-419</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Avoid nasogastric tube</td><td><code>a</code></td><td><code>logic-60</code> <span class='pill ok'>APPROVED</span></td><td>no NG tubes left in patient at end of case</td></tr>
+<tr><td><code>ppm-420</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Postop PONV prophylaxis</td><td><code>a</code></td><td><code>logic-61</code> <span class='pill ok'>APPROVED</span></td><td>order within 24 hours of leaving the OR for ondansetron, granisetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled], exempt if same-day surgery</td></tr>
+<tr><td><code>ppm-421</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Early feeding</td><td><code>a</code></td><td><code>logic-66</code> <span class='pill ok'>APPROVED</span></td><td>regular diet ordered on POD 0</td></tr>
+<tr><td><code>ppm-422</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Early mobilization</td><td><code>a</code></td><td><code>logic-71</code> <span class='pill ok'>APPROVED</span></td><td>postop RN documents position or activity that indicates out of bed before or on POD 0</td></tr>
+<tr><td><code>ppm-423</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Postop non-opioid pain meds</td><td><code>f</code></td><td><code>logic-181</code> <span class='pill ok'>APPROVED</span></td><td>order within 24 hours of leaving the OR for acetaminophen and NSAID [scheduled] and muscle relaxant [prn] or acetaminophen and NSAID on discharge medication list [same day surgery]</td></tr>
+<tr><td><code>ppm-424</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Early D/C IVF</td><td><code>a</code></td><td><code>logic-78</code> <span class='pill ok'>APPROVED</span></td><td>crystalloid fluid order by non-anesthesia provider discontinued or TKOed [&lt; 20 mL/hr] prior to end of POD 1, if patient is discharged prior to or on POD 1, then measure is met</td></tr>
+<tr><td><code>ppm-425</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Early D/C of excess drains</td><td><code>g</code></td><td><code>logic-183</code> <span class='pill ok'>APPROVED</span></td><td>remove any chest tubes by or on POD 1</td></tr>
+<tr><td><code>ppm-426</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Postop opioid minimization</td><td><code>a</code></td><td><code>logic-89</code> <span class='pill ok'>APPROVED</span></td><td>no opioid totals above threshold during initial postoperative period</td></tr>
+<tr><td><code>ppm-427</code> <span class='pill ok'>APPROVED</span></td><td>postop</td><td>Wound care</td><td><code>e</code></td><td><code>logic-184</code> <span class='pill ok'>APPROVED</span></td><td>daily bath starting POD #1</td></tr>
+<tr><td><code>ppm-428</code> <span class='pill ok'>APPROVED</span></td><td>home</td><td>Opioid prescription</td><td><code>b</code></td><td><code>logic-97</code> <span class='pill ok'>APPROVED</span></td><td>no opioid prescription or ≤ 5 doses if used &gt; 3 doses in last 72 hours prior to discharge, exempt if opioids on home med list at admission</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('.bar button[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.bar button[data-filter]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('.audit-card').forEach(card => {
+          const tags = card.dataset.tags.split(' ');
+          card.hidden = (f !== 'all' && !tags.includes(f));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

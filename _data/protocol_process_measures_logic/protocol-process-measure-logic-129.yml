@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 129
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide uses a thoracic
+      epidural before incision for normal spinal anatomy and bilateral QL or ESP catheters for spina
+      bifida unless refused (anterior/transmuscular QL preferred; ESP placement near T10 at recognizable
+      anatomy). The December 2024 algorithm describes thoracic epidural (without epidural opioid) or
+      bilateral T10–11 ESP at anesthesiologist discretion.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 123
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 bladder algorithm specifies Gatorade
+      or Pedialyte 10 mL/kg, maximum 350 mL (12 oz), completed 2.5 hours before surgery; family guides
+      list 2.5–3 hours and the counseling template lists 3 hours.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

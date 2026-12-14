@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 125
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm avoids routine bowel preparation.
+      Family guides continue the usual bowel program until the day before surgery. Severe constipation
+      or colonic anastomosis requires individualized surgeon review; the algorithm notes that bowel
+      prep or slower feeding does not necessarily exclude every other pathway element.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,23 @@
+contributor_id: 46
+display_name: "Cindy L. Buchanan"
+given_name: "Cindy"
+middle_name: "L."
+family_name: "Buchanan"
+credentials: "PhD"
+title:
+  - "Professor of Psychiatry"
+  - "Pediatric Psychologist"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/cindy-buchanan.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/20121
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Buchanan+CL%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Psychology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

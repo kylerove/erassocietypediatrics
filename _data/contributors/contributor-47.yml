@@ -1,0 +1,22 @@
+contributor_id: 47
+display_name: "Alan R. Bielsky"
+given_name: "Alan"
+middle_name: "R."
+family_name: "Bielsky"
+credentials: "MD"
+title:
+  - "Professor of Clinical Practice, Anesthesiology"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/alan-bielsky.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/4250
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Bielsky+AR%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

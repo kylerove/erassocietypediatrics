@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 120
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm specifies strict intake/output,
+      daily weights, and incentive spirometry 10 times/hour while awake. Identify the patient as an
+      ERAS patient on PACU-to-floor transfer.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

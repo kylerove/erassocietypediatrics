@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 121
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide specifies an epidural infusion
+      of ropivacaine 0.2% at 0.2 mL/kg/hour (maximum 10 mL/hour) when an epidural is placed. The acute
+      pain team assesses on POD 1 and manages indicated analgesia. The source order set includes monitoring
+      and escalation instructions; see the complete attachment.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 143
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm removes an arterial line
+      as soon as unnecessary, preferably in PACU; considers regional catheter removal POD 3–4 when
+      oral analgesia is adequate; and considers JP removal after regular diet and mobility with attending
+      approval. Foley, suprapubic, and continent-channel tubes follow reconstruction-specific management
+      rather than routine POD 1 urinary-catheter removal.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

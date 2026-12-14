@@ -1,0 +1,17 @@
+institution_id: 34
+name: "Nationwide Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.nationwidechildrens.org/
+logo_path: assets/images/institutions/nationwide-childrens-hospital-lockup.png
+logo_mark_path: assets/images/institutions/nationwide-childrens-hospital-mark.png
+city: "Columbus"
+region: "Ohio"
+country: "United States"
+longitude: -82.9988
+latitude: 39.9612
+translations:
+  en:
+    short_name: "Nationwide Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

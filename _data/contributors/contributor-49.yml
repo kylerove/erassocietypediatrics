@@ -1,0 +1,21 @@
+contributor_id: 49
+display_name: "Jessica (Coon) Renner"
+given_name: "Jessica"
+middle_name: null
+family_name: "Renner"
+credentials: "MHA"
+title:
+  - "Director of Operations"
+institution_id:
+  - 1
+profile_image_path: assets/images/contributors/jessica-coon-renner.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: "Perioperative Operations"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

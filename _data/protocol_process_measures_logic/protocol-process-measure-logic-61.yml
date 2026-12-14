@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 61
 translations:
   en:
-    protocol_process_measure_logic_description: order within 24 hours of leaving the OR for ondansetron, granisetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled]
+    protocol_process_measure_logic_description: "order within 24 hours of leaving the OR for ondansetron, granisetron, scopolamine, diphenhydramine, or promethazine with a frequency other than once [prn or scheduled], exempt if same-day surgery"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

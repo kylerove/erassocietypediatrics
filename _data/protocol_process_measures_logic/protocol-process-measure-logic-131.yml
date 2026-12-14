@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 131
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm and inpatient guide v19
+      target 36–38°C with a warm room and forced-air warming through induction, line and block placement.
+      The November 2024 anesthesia guide also specifies an esophageal probe after intubation, blankets
+      until draping, and room temperature 78°F.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

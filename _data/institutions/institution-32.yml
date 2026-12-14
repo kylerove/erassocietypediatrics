@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/mcgovern-medical-school-at-uthealth-h
 city: "Houston"
 region: "Texas"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -95.3633
+latitude: 29.7633
 translations:
   en:
     short_name: "McGovern Medical School"

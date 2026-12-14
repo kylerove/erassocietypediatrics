@@ -8,6 +8,7 @@ title:
   - "Consultant Anaesthetist"
 institution_id:
   - 28
+profile_image_path: assets/images/contributors/david-de-beer.jpg
 email: null
 orcid: null
 professional_profile_url: https://www.gosh.nhs.uk/wards-and-departments/departments/clinical-specialties/anaesthesia-information-parents-and-visitors/meet-anaesthesia-team/
@@ -17,4 +18,4 @@ translations:
     specialty: "Pediatric Anesthesiology"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-28"
+review_date: "2026-12-13"

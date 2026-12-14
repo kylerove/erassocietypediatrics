@@ -1,0 +1,22 @@
+contributor_id: 56
+display_name: "Leah M. W. Webb"
+given_name: "Leah"
+middle_name: "M. W."
+family_name: "Webb"
+credentials: "MD"
+title:
+  - "Assistant Professor of Anesthesiology"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/leah-webb.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/27904
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Webb+LM%5BAuthor%5D+anesthesiology
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

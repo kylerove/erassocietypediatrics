@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 128
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 bladder algorithm and inpatient
+      guide v19 specify ceftriaxone and metronidazole within 60 minutes before incision. They continue
+      ceftriaxone for 48 hours and metronidazole for 24 hours after surgery.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

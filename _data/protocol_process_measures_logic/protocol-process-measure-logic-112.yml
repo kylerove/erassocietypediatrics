@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 112
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide uses ketamine 0.5 mg/kg
+      bolus then 3–5 micrograms/kg/minute (0.18–0.3 mg/kg/hour), stopped at the start of closure;
+      IV acetaminophen 15 mg/kg (maximum 1000 mg) and ketorolac 0.5 mg/kg (maximum 15 mg) at closing.
+      Ketorolac requires surgeon confirmation. Return the intraoperative ketamine preparation to pharmacy;
+      postoperative ketamine uses a separate order and preparation.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

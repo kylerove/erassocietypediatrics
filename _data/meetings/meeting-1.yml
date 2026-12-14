@@ -9,6 +9,6 @@ translations:
   en:
     title: Children's Hospital Colorado ERAS Educational Meeting
     parent_meeting: null
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

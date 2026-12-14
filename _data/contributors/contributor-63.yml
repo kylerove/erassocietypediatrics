@@ -1,0 +1,22 @@
+contributor_id: 63
+display_name: "Catherine Dawson-Gore"
+given_name: "Catherine"
+middle_name: null
+family_name: "Dawson-Gore"
+credentials: "MD, MSc"
+title:
+  - "General Surgery Resident"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/catherine-dawson-gore.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Dawson-Gore+C%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

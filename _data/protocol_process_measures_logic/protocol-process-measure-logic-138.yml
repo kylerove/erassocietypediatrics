@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 138
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide gives ondansetron
+      0.1 mg/kg IV as needed. The December 2024 algorithm and inpatient guide v19 list every 4 hours
+      PRN, whereas the anesthesia postoperative order set lists every 6 hours PRN (maximum 4 mg).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

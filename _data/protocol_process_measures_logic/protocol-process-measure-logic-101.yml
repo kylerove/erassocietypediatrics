@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 101
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2022 GI algorithm specifies 20 oz Gatorade
+      or apple juice 3–4 hours before OR start, while the September 2023 anesthesia guide specifies
+      Gatorade or Pedialyte completed 2.5 hours before surgery.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

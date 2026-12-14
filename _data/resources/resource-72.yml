@@ -1,0 +1,13 @@
+resource_id: 72
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/gi-surgery-eras-source-package.zip
+file_type: application/zip
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — GI surgery: complete original source package (ZIP)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

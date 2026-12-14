@@ -1,0 +1,13 @@
+resource_id: 70
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/gi-program-summary.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — GI surgery: program summary and implementation team'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

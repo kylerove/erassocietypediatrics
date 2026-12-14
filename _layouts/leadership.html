@@ -19,7 +19,7 @@ layout: default
               {% assign localized_contributor = contributor.translations[active_language] %}
               <article class="profile-block">
                 {% if contributor.profile_image_path %}
-                  <div class="profile-image"><img src="{{ contributor.profile_image_path | relative_url }}" width="1200" height="900" alt="" decoding="async"></div>
+                  <div class="profile-image"><img src="{{ contributor.profile_image_path | relative_url }}"{% if contributor.eras_portrait_1x %} srcset="{{ contributor.eras_portrait_1x | relative_url }} 600w, {{ contributor.profile_image_path | relative_url }} 1200w" sizes="(max-width: 991px) 100vw, 460px"{% endif %} width="1200" height="900" alt="" decoding="async"></div>
                 {% endif %}
                 <div class="profile-copy">
                   <span class="role-label">{{ assignment.position }}</span>

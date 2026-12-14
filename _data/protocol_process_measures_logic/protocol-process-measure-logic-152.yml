@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 152
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm specifies chlorhexidine
+      shower/skin preparation. The separate chlorhexidine instructions are referenced but were not
+      supplied.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

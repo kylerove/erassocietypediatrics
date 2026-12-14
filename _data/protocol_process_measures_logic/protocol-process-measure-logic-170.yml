@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 170
+translations:
+  en:
+    protocol_process_measure_logic_description: 'The July 2025 Nuss algorithm uses incentive spirometry/pulmonary
+      toilet 10 breaths/hour when awake and maintains the same activity restrictions through POD 1:
+      minimize twisting, sideways bending, excessive arm pushing/pulling, and lifting >10 lb.'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

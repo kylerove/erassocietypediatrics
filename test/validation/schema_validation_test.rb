@@ -16,6 +16,33 @@ class SchemaValidationTest < Minitest::Test
     assert_equal 12, ErasSite::Schema::BY_KEY.length
   end
 
+  def test_source_unknown_resource_date_and_assignment_are_allowed_only_in_drafts
+    build_complete_repository
+    paths = %w[_data/resources/resource-1.yml _data/protocols/protocol-1.yml]
+    paths.each do |relative|
+      path = File.join(@tmpdir, relative)
+      content = File.read(path)
+                    .sub(/author_date: .+/, "author_date: null")
+                    .sub(/assignment_model: .+/, "assignment_model: null")
+                    .sub('approved: "APPROVED"', 'approved: "NOT APPROVED"')
+                    .sub("reviewer_id: 1", "reviewer_id: null")
+                    .sub('review_date: "2026-07-15"', "review_date: null")
+      File.write(path, content)
+    end
+    validate!
+
+    paths.each do |relative|
+      path = File.join(@tmpdir, relative)
+      content = File.read(path)
+                    .sub('approved: "NOT APPROVED"', 'approved: "APPROVED"')
+                    .sub("reviewer_id: null", "reviewer_id: 1")
+                    .sub("review_date: null", 'review_date: "2026-07-15"')
+      File.write(path, content)
+    end
+    error = assert_validation_error(/author_date must be a quoted YYYY-MM-DD string/) { validate! }
+    assert_match(/assignment_model must be one of/, error.message)
+  end
+
   def test_filename_id_mismatch_fails
     build_complete_repository
     path = File.join(@tmpdir, "_data/process_measures/process-measure-1.yml")
@@ -107,32 +134,25 @@ class SchemaValidationTest < Minitest::Test
     assert_validation_error(/approved protocols requires nonblank translations\.en\.description/) { validate! }
   end
 
-  def test_protocol_dates_may_be_null_only_while_not_approved
+  def test_protocol_dates_and_optional_narratives_validation_for_draft_and_approved
     build_complete_repository
     protocol = File.join(@tmpdir, "_data/protocols/protocol-1.yml")
     content = File.read(protocol)
                   .sub("start_date: \"2024-01-01\"\nlast_revision_date: \"2026-03-31\"", "start_date: null\nlast_revision_date: null")
-                  .sub("approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"", "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null")
+                  .sub("barriers_continued_challenges: Manual case identification.\n    solutions_implemented: Shared schedule definitions.", "barriers_continued_challenges: null\n    solutions_implemented: null")
     File.write(protocol, content)
-
-    join = File.join(@tmpdir, "_data/protocol_process_measures/protocol-process-measure-1.yml")
-    File.write(
-      join,
-      File.read(join).sub(
-        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\"",
-        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null"
-      )
-    )
     validate!
+
+    File.write(protocol, File.read(protocol).sub("start_date: null", 'start_date: "not-a-date"'))
+    assert_validation_error(/start_date must be a quoted YYYY-MM-DD string/) { validate! }
 
     File.write(
       protocol,
-      File.read(protocol).sub(
-        "approved: \"NOT APPROVED\"\nreviewer_id: null\nreview_date: null",
-        "approved: \"APPROVED\"\nreviewer_id: 1\nreview_date: \"2026-07-15\""
-      )
+      File.read(protocol)
+          .sub('start_date: "not-a-date"', 'start_date: "2024-01-01"')
+          .sub("last_revision_date: null", 'last_revision_date: "not-a-date"')
     )
-    assert_validation_error(/start_date must be a quoted YYYY-MM-DD string/) { validate! }
+    assert_validation_error(/last_revision_date must be a quoted YYYY-MM-DD string/) { validate! }
   end
 
   def test_invalid_iana_timezone_fails

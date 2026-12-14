@@ -1,0 +1,23 @@
+contributor_id: 45
+display_name: "Duncan T. Wilcox"
+given_name: "Duncan"
+middle_name: "T."
+family_name: "Wilcox"
+credentials: "MBBS, MD"
+title:
+  - "Surgeon-in-Chief"
+  - "Professor of Surgery-Urology"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/duncan-wilcox.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/937
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Wilcox+DT%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

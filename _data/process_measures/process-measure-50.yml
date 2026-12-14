@@ -1,0 +1,10 @@
+process_measure_id: 50
+process_measure_number: 3
+phase_of_care: home
+translations:
+  en:
+    process_measure_label: Home activity
+    process_measure_description: Followed protocol-specific post-discharge activity goals, mobility exercises, and activity restrictions through surgical follow-up.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

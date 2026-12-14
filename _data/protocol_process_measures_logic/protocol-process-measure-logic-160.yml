@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 160
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm lists IV acetaminophen
+      once, ketamine once, diazepam once PRN, and IV ketorolac; doses are not supplied. PRN IV hydromorphone,
+      or morphine/fentanyl alternatives, are also listed in the source.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

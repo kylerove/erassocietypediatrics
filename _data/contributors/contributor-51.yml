@@ -1,0 +1,23 @@
+contributor_id: 51
+display_name: "Allison Huerta"
+given_name: "Allison"
+middle_name: null
+family_name: "Huerta"
+credentials: "MSN, APRN, CPNP-PC"
+title:
+  - "Instructor"
+  - "Certified Pediatric Nurse Practitioner"
+institution_id:
+  - 1
+  - 2
+profile_image_path: assets/images/contributors/allison-huerta.jpg
+email: null
+orcid: null
+professional_profile_url: https://som.cuanschutz.edu/Profiles/Faculty/Profile/38049
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Nursing"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

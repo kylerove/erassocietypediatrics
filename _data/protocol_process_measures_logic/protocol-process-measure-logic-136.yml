@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 136
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide turns the head
+      slightly every hour to reduce pressure-related alopecia. Inpatient guide v19 also reviews arm
+      pressure and avoids abduction above 90 degrees during long operations.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

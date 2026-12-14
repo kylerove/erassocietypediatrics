@@ -1,0 +1,20 @@
+contributor_id: 42
+display_name: Elissa Williams
+given_name: Elissa
+middle_name: null
+family_name: Williams
+credentials: null
+title: []
+institution_id:
+- 3
+profile_image_path: assets/images/contributors/elissa-williams.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: Pediatric Surgery
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 155
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm lists CT, echocardiography,
+      and white-light scan at consultation, with bar-allergy testing and pulmonary-function testing
+      as indicated, plus specialist consultations as needed.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

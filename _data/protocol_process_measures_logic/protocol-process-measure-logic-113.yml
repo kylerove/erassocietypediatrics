@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 113
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm removes NG/OG tubes at emergence
+      unless clinically indicated. The 2023 anesthesia guide calls for discussion with the surgeon
+      about any ongoing need and documentation of tube placement and removal.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

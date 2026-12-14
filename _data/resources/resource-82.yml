@@ -1,0 +1,13 @@
+resource_id: 82
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-reconstruction-supply-list-2020-04-09.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2020-04-09"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: bedside and home supply list (April 2020)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

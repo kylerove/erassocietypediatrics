@@ -3,7 +3,7 @@ institution_id:
 - 1
 contraindications: null
 start_date: "2026-01-14"
-last_revision_date: null
+last_revision_date: "2026-01-14"
 assignment_model: opt-in
 surgery_champion_id:
 - 11
@@ -24,14 +24,22 @@ translations:
     included_procedures:
     - posterior sagittal anorectoplasty with colostomy
     case_identification: automated electronic opt in based on electronic case order entry scheduled procedure(s)
-    description: Institutional ERAS pathway for posterior sagittal anorectoplasty performed with a colostomy; included diagnoses and primary-versus-revision scope remain under review.
-    included_stakeholders: []
+    description: Institutional ERAS pathway for posterior sagittal anorectoplasty performed with a colostomy.
+    included_stakeholders:
+    - Surgeons
+    - Core group of anesthesiologists
+    - Clinic nurses
+    - Perioperative nurses
+    - Perioperative leadership
+    - Inpatient nurses
+    - Ancillary and associated medical teams (surgical co-management hospitalist service)
+    - Surgical schedulers
     audit_tools_resources: An automated EHR report.
     audit_people: Surgeons, anesthesiologists, perioperative nurses, and clinic nurses.
     audit_reports: An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data.
     audit_frequency_timing: Quarterly
-    barriers_continued_challenges: null
-    solutions_implemented: null
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+    barriers_continued_challenges: "Initial barriers included developing a robust, shared framework in Epic to indicate that a case was on an ERAS protocol and make protocol materials easy to find, and—most challenging—aligning discrete documentation and measuring and auditing all protocol-specific process measures with high fidelity to build clinical team trust in the audit reports."
+    solutions_implemented: "Solutions included establishing shared definitions for ERAS protocol process measures, holding quarterly multidisciplinary meetings, rolling out automated quarterly email-pushed audit outcomes and adherence reports tailored to each team’s unique set of stakeholders, deeply integrating ERAS into Epic with upcoming-case reports and SmartData elements to track care processes, and leveraging hundreds of rules within the Surgical Registry to measure and report adherence specific to each patient, surgery, protocol, and service."
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 156
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm gives one IV cefazolin
+      dose, redosing if the procedure exceeds 4 hours. It permits cefazolin with penicillin/ampicillin
+      allergy unless there is a severe immediate or delayed reaction to penicillins or cephalosporins;
+      preserve the algorithm’s full allergy footnote, including severe delayed reactions, in the attached
+      source.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

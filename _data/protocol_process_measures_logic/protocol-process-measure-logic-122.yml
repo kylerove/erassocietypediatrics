@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 122
+translations:
+  en:
+    protocol_process_measure_logic_description: The preoperative counseling template and family guides
+      explain opioid-sparing pain management, early feeding and mobility, bowel-program planning,
+      and the education video. Counseling templates contain unfilled EHR fields and choices; these
+      are not completed patient instructions.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

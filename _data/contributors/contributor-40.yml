@@ -1,0 +1,20 @@
+contributor_id: 40
+display_name: Seth Goldstein
+given_name: Seth
+middle_name: null
+family_name: Goldstein
+credentials: null
+title: []
+institution_id:
+- 3
+profile_image_path: assets/images/contributors/seth-goldstein.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: Pediatric Surgery
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

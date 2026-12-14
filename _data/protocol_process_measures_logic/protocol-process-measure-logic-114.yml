@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 114
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm and 2023 anesthesia guide both
+      specify ondansetron 0.1 mg/kg IV every 6 hours for 24 hours, then as needed. The supplied postoperative
+      order set states a maximum of 4 mg per dose.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,21 @@
+contributor_id: 60
+display_name: "Sara A. Mansfield"
+given_name: "Sara"
+middle_name: "A."
+family_name: "Mansfield"
+credentials: "MD, MS"
+title:
+  - "Pediatric Surgeon"
+institution_id:
+  - 34
+profile_image_path: assets/images/contributors/sara-mansfield.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nationwidechildrens.org/find-a-doctor/providers/sara-mansfield
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Mansfield+SA%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgical Oncology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

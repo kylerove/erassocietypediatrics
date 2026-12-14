@@ -1,0 +1,22 @@
+contributor_id: 59
+display_name: "Jennifer Y. K. Lam"
+given_name: "Jennifer"
+middle_name: "Y. K."
+family_name: "Lam"
+credentials: "MD, MSHS, FRCSC"
+title:
+  - "Assistant Professor of Surgery and Pediatrics"
+  - "Paediatric General Surgeon"
+institution_id:
+  - 36
+profile_image_path: assets/images/contributors/jennifer-lam.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Lam+JYK%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

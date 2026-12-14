@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/northwestern-university-feinberg-scho
 city: "Chicago"
 region: "Illinois"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -87.65
+latitude: 41.85
 translations:
   en:
     short_name: "Northwestern"

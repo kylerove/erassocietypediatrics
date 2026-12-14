@@ -34,17 +34,34 @@ class ContentRegressionTest < Minitest::Test
     5 => [5, 15, 16, 19, 46],
     6 => [6, 15, 16, 19, 45],
     7 => [7, 15, 16, 19, 36, 37, 38, 39, 40, 41, 44],
-    8 => [8, 15, 16, 17, 18, 19, 53, 56, 60],
+    8 => [8, 15, 16, 17, 18, 19, 53, 56, 60, 92],
     9 => [9, 15, 16, 17, 18, 19, 52, 55, 60],
     10 => [10, 15, 16, 17, 18, 19, 54, 55, 60],
     11 => [11, 15, 16, 19, 30, 31, 32, 33, 49, 55, 60],
     12 => [12, 15, 16, 26, 27, 28, 29, 42],
-    13 => [14, 15, 16, 19],
+    13 => [14, 15, 16, 19, 91],
     14 => [13, 15, 16, 19, 43]
   }.freeze
 
   AUDIT_PEOPLE = "Surgeons, anesthesiologists, perioperative nurses, and clinic nurses."
   AUDIT_REPORTS = "An automated EHR report includes case counts, case counts by surgeon and by anesthesiologist, length of stay, opioid usage, balancing measures, and process-measure audit and adherence data."
+  DEIDENTIFIED_AUDIT_REPORT_RESOURCES = {
+    42 => { path: "assets/resources/bariatric_eras_audit_report_2026_09_30.pdf", sha256: "d12f7ae8779188b86476479e9fba45f6bb62e9d0afec4d1079a258ba70781528" },
+    43 => { path: "assets/resources/cardiac_surgery_eras_audit_report_2026_09_30.pdf", sha256: "ac3740febee4b2b82c8f7c7f38f3b53849bf3ab913ad34b3e0393afaf9245d26" },
+    44 => { path: "assets/resources/colorectal_malone_colostomy_takedown_eras_audit_report_2026_09_30.pdf", sha256: "31657281cfa31b81d20efb934fcaf8fd1770c43b1ff7710f19ca929dc76c6935" },
+    45 => { path: "assets/resources/colorectal_psarp_colostomy_eras_audit_report_2026_09_30.pdf", sha256: "cc15d55b07739414da39a12c8fb7d68dafcb5c9f0720adc253934a8d788152c1" },
+    46 => { path: "assets/resources/colorectal_psarp_no_colostomy_eras_audit_report_2026_09_30.pdf", sha256: "b5d4675ca30bdc1f3d4f3111764f222f820aaa75c657dae9552f28aaf1bef19a" },
+    47 => { path: "assets/resources/ent_microtia_eras_audit_report_2026_09_30.pdf", sha256: "2dadcf801e6586627f4dfbc3b6bec0cea1364ab0f7b2c6a5f9e7e9a6bc8ba979" },
+    48 => { path: "assets/resources/gynecology_laparotomy_laparoscopy_eras_audit_report_2026_09_30.pdf", sha256: "16dc9811a6e6967853cf5291350fa24b347a1fd2e719f81b3de0e87aa27c62e6" },
+    49 => { path: "assets/resources/pediatric_oncology_eras_audit_report_2026_09_30.pdf", sha256: "f011ef3745d18267cd0d1194b25d2d1e8dfeb20e542f8c12627fd22ad4da4c4c" },
+    50 => { path: "assets/resources/plastic_surgery_alveolar_bone_graft_eras_audit_report_2026_09_30.pdf", sha256: "04a1814cd230c40d545dd7e726712648507780a080d9c20d7a21fddd378e61ea" },
+    51 => { path: "assets/resources/plastic_surgery_breast_operations_eras_audit_report_2026_09_30.pdf", sha256: "1460dce753dc16785ec81cf795270ed9d19a0f52ccfcc707268fba9361c45ba5" },
+    52 => { path: "assets/resources/urology_non_reconstruction_eras_audit_report_2026_09_30.pdf", sha256: "af2774062381991875f6f781410126dfe8892869eaec84bdf9e0b5c2c4b1e255" },
+    53 => { path: "assets/resources/urology_reconstruction_eras_audit_report_2026_09_30.pdf", sha256: "d7ced63014428d17942e904c6875caaecd109e7297fe56708bd88caf43411e2e" },
+    54 => { path: "assets/resources/urology_upper_tract_endoscopy_eras_audit_report_2026_09_30.pdf", sha256: "7b074ac642d7a3847498c3c4b41b8d4c455f814025a1bdb2cad821ddd0128297" },
+    91 => { path: "assets/resources/pediatric_surgery_pectus_eras_audit_report_2026_09_30.pdf", sha256: "544d5c99d64e2b7b6c72ee632ea8603c08693301a024ad50087d2e4b4a2176c5" }
+  }.freeze
+
   POSTOP_ORDER_SET_RESOURCES = {
     55 => {
       path: "assets/resources/urology_non_reconstruction_upper_tract_endoscopy_oncology_postop_order_set.pdf",
@@ -77,48 +94,22 @@ class ContentRegressionTest < Minitest::Test
       path: "assets/resources/anesthetic_guidelines_microtia_2022.docx",
       date: "2022-08-18",
       title: "Anesthetic Guidelines for ERAS Patients with Microtia (2022)",
-      sha256: "40ca9ebdd04b8d7a3c42ba4568b18682d7ae69a12f40f02bfa27afa5a89e8c00"
+      sha256: "d6b4fa6a700d3501751e3152f06b2597aaadee81f292e80d1175b4839b5b488a"
     },
     60 => {
       author_ids: [2, 1],
       path: "assets/resources/anesthetic_guidelines_urology_2025.docx",
       date: "2025-07-03",
       title: "Anesthetic Guidelines for ERAS in Urologic Patients (2025)",
-      sha256: "2ea720fa1a846cd45b1665a52177da090638a516c9351e75878adba62bec684a"
+      sha256: "a31b84c7bb8945f1fe1035747b37252874ae5a9fa5555f26ed76c77015a29cd0"
     }
   }.freeze
-  MEETING_PRESENTATION_RESOURCES = {
-    61 => {
-      session_id: "m2-s02",
-      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%201_Patient%20Reported%20Outcome%20Measures_Zee.pdf",
-      title: "Patient Reported Outcome Measures: How to Integrate Into Practice — Rebecca Zee Presentation Slides"
-    },
-    62 => {
-      session_id: "m2-s03",
-      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%202_ERAS%20for%20Abulatory%20Surgery_Childress.pdf",
-      title: "ERAS for Ambulatory Surgery — Krista Childress Presentation Slides"
-    },
-    63 => {
-      session_id: "m2-s04",
-      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%203_Financial%20Impact%20of%20ERAS_Scott.pdf",
-      title: "Financial Impact of ERAS Implementation — Michael Scott Presentation Slides"
-    },
-    64 => {
-      session_id: "m2-s07",
-      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%204_Developing%20ERAS%20Guidelines%20for%20Peds%20Surgery_Brindle.pdf",
-      title: "Developing ERAS Guidelines for Pediatric Surgery — Mary Brindle Presentation Slides"
-    },
-    65 => {
-      session_id: "m2-s15",
-      url: "https://ce.childrenscolorado.org/sites/default/files/media/2022-07/Session%208_ERAS%20and%20Data%20Science_Gort.pdf",
-      title: "ERAS and Data Science: How to Practically Make It Work — Wendy Gort Presentation Slides"
-    }
-  }.freeze
+  REMOVED_DEAD_MEETING_PRESENTATION_RESOURCE_IDS = (61..65).to_a.freeze
 
   def test_protocol_dates_resources_and_audit_fields_match_owner_intake
     protocols = records("_data/protocols", "protocol_id")
 
-    assert_equal PROTOCOL_START_DATES.keys, protocols.keys.sort
+    assert_equal PROTOCOL_START_DATES.keys, protocols.keys.sort & PROTOCOL_START_DATES.keys
     PROTOCOL_START_DATES.each do |id, start_date|
       protocol = protocols.fetch(id)
       assert_equal start_date, protocol.fetch("start_date"), "protocol #{id} start date"
@@ -146,9 +137,9 @@ class ContentRegressionTest < Minitest::Test
 
     protocol = yaml("_data/protocols/protocol-12.yml")
     assert_equal [15, 39], protocol.fetch("surgery_champion_id")
-    assert_equal "NOT APPROVED", protocol.fetch("approved")
-    assert_nil protocol.fetch("reviewer_id")
-    assert_nil protocol.fetch("review_date")
+    assert_equal "APPROVED", protocol.fetch("approved")
+    assert_equal 1, protocol.fetch("reviewer_id")
+    assert_equal "2026-12-13", protocol.fetch("review_date")
   end
 
   def test_requested_protocol_references_resolve_to_exact_pubmed_ids
@@ -162,7 +153,13 @@ class ContentRegressionTest < Minitest::Test
         "han2021anesthetic" => "33161476",
         "hecht2021opioid" => "33229228",
         "rove2020pursue" => "33234633",
-        "strine2024pursue" => "38212167"
+        "strine2024pursue" => "38212167",
+        "rove2026pursue" => "42647038",
+        "michael2026constipation" => "42887416"
+      },
+      16 => {
+        "rove2026pursue" => "42647038",
+        "michael2026constipation" => "42887416"
       },
       11 => {
         "mansfield2025neuroblastoma" => "40781829",
@@ -221,39 +218,58 @@ class ContentRegressionTest < Minitest::Test
     end
   end
 
-  def test_virtual_meeting_presentations_link_to_official_external_resources
+  def test_dead_virtual_meeting_presentation_resources_were_removed
     resources = records("_data/resources", "resource_id")
-    sessions = yaml("_data/meeting_sessions/meeting-2.yml").fetch("sessions").to_h do |session|
-      [session.fetch("session_id"), session]
+    sessions = yaml("_data/meeting_sessions/meeting-2.yml").fetch("sessions")
+
+    REMOVED_DEAD_MEETING_PRESENTATION_RESOURCE_IDS.each do |resource_id|
+      refute resources.key?(resource_id), "dead external resource #{resource_id} should be removed"
     end
 
-    MEETING_PRESENTATION_RESOURCES.each do |resource_id, expected|
+    referenced = sessions.flat_map { |session| Array(session["resource_id"]) }
+    assert_empty referenced & REMOVED_DEAD_MEETING_PRESENTATION_RESOURCE_IDS
+  end
+
+  def test_deidentified_audit_reports_match_digests_and_owner_approval
+    resources = records("_data/resources", "resource_id")
+
+    DEIDENTIFIED_AUDIT_REPORT_RESOURCES.each do |resource_id, expected|
       resource = resources.fetch(resource_id)
-      assert_equal expected.fetch(:url), resource.fetch("external_url")
-      refute resource.key?("file_path")
-      assert_equal "application/pdf", resource.fetch("file_type")
-      assert_equal "2022-06-17", resource.fetch("author_date")
-      assert_equal expected.fetch(:title), resource.dig("translations", "en", "title")
-      assert_equal "NOT APPROVED", resource.fetch("approved")
-      assert_nil resource.fetch("reviewer_id")
-      assert_nil resource.fetch("review_date")
-      assert_equal [resource_id], sessions.fetch(expected.fetch(:session_id)).fetch("resource_id")
+      assert_equal expected.fetch(:path), resource.fetch("file_path")
+      assert_equal expected.fetch(:sha256), Digest::SHA256.file(File.join(ROOT, expected.fetch(:path))).hexdigest
+      assert_equal "APPROVED", resource.fetch("approved")
+      assert_equal 1, resource.fetch("reviewer_id")
+      assert_equal "2026-12-13", resource.fetch("review_date")
     end
-
-    agenda = yaml("_data/meeting_sessions/meeting-2.yml")
-    assert_equal "NOT APPROVED", agenda.fetch("approved")
-    assert_nil agenda.fetch("reviewer_id")
-    assert_nil agenda.fetch("review_date")
   end
 
   def test_owner_approval_batches_are_complete
-    assert_approval_batch("_data/resources", "resource_id", 1..56, "2026-07-28", allow_extra: true)
-    assert_approval_batch("_data/process_measures", "process_measure_id", 1..35)
-    assert_approval_batch("_data/protocol_process_measures", "protocol_process_measure_id", 1..324)
+    assert_approval_batch("_data/contributors", "contributor_id", 45..64, "2026-12-13", allow_extra: true)
+    assert_approval_batch("_data/institutions", "institution_id", 33..36, "2026-12-13", allow_extra: true)
+    assert_approval_batch("_data/protocols", "protocol_id", 1..14, "2026-12-13", allow_extra: true)
+    assert_approval_batch("_data/resources", "resource_id", ((1..41).to_a - [14]) + [55, 56], "2026-07-28", allow_extra: true)
+    assert_approval_batch("_data/resources", "resource_id", [14] + (42..54).to_a + [91], "2026-12-13", allow_extra: true)
+    assert_approval_batch("_data/process_measures", "process_measure_id", 1..35, allow_extra: true)
+    assert_approval_batch("_data/protocol_process_measures", "protocol_process_measure_id", (1..324).to_a - [37, 42, 60, 65], allow_extra: true)
+    assert_approval_batch(
+      "_data/protocol_process_measures",
+      "protocol_process_measure_id",
+      [37, 42, 60, 65] + (402..428).to_a,
+      "2026-12-13",
+      allow_extra: true
+    )
     assert_approval_batch(
       "_data/protocol_process_measures_logic",
       "protocol_process_measure_logic_id",
-      1..99
+      (1..99).to_a - [12, 61, 62, 64, 65, 96, 97, 99],
+      allow_extra: true
+    )
+    assert_approval_batch(
+      "_data/protocol_process_measures_logic",
+      "protocol_process_measure_logic_id",
+      [12, 61, 62, 64, 65, 96, 97, 99] + (177..184).to_a,
+      "2026-12-13",
+      allow_extra: true
     )
   end
 
@@ -285,7 +301,7 @@ class ContentRegressionTest < Minitest::Test
       row.fetch("status") == "no_usable_official_portrait_found"
     end
 
-    assert_equal 32, ingested.length
+    assert_equal 55, ingested.length
     ingested.each do |row|
       contributor_id = Integer(row.fetch("contributor_id"), 10)
       relative_path = row.fetch("output_path")
@@ -299,7 +315,7 @@ class ContentRegressionTest < Minitest::Test
       assert_equal row.fetch("output_sha256"), Digest::SHA256.file(absolute_path).hexdigest
     end
 
-    assert_equal [24, 31, 32, 33], unresolved.map { |row| Integer(row.fetch("contributor_id"), 10) }
+    assert_equal [32, 48, 50, 54, 55, 62], unresolved.map { |row| Integer(row.fetch("contributor_id"), 10) }
     unresolved.each do |row|
       contributor = contributors.fetch(Integer(row.fetch("contributor_id"), 10))
       refute contributor.key?("profile_image_path")

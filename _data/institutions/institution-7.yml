@@ -2,15 +2,16 @@ institution_id: 7
 name: "University of Minnesota Medical School"
 organization_type: medical_school
 website: https://med.umn.edu/
-logo_path: null
+logo_path: assets/images/institutions/university-of-minnesota-medical-school-lockup.svg
+logo_mark_path: assets/images/institutions/university-of-minnesota-medical-school-mark.svg
 city: "Minneapolis"
 region: "Minnesota"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -93.2638
+latitude: 44.98
 translations:
   en:
     short_name: "University of Minnesota"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

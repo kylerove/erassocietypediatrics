@@ -7,11 +7,11 @@ logo_mark_path: assets/images/institutions/uchealth-university-of-colorado-hospi
 city: "Aurora"
 region: "Colorado"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -104.8319
+latitude: 39.7294
 translations:
   en:
     short_name: "UCH"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

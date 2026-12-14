@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/emory-university-school-of-medicine-m
 city: "Atlanta"
 region: "Georgia"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -84.388
+latitude: 33.749
 translations:
   en:
     short_name: "Emory"

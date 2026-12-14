@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/uc-davis-childrens-hospital-lockup.sv
 city: "Sacramento"
 region: "California"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -121.4944
+latitude: 38.5816
 translations:
   en:
     short_name: "UC Davis Children's Hospital"

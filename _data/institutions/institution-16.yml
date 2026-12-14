@@ -2,15 +2,16 @@ institution_id: 16
 name: "ERAS® Society"
 organization_type: professional_society
 website: https://erassociety.org/
-logo_path: null
+logo_path: assets/images/institutions/eras-society-lockup.svg
+logo_mark_path: assets/images/institutions/eras-society-lockup.svg
 city: "Stockholm"
 region: null
 country: "Sweden"
-longitude: null
-latitude: null
+longitude: 18.0687
+latitude: 59.3294
 translations:
   en:
     short_name: "ERAS® Society"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

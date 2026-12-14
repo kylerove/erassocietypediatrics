@@ -2,15 +2,16 @@ institution_id: 14
 name: "University of Rochester Medical Center"
 organization_type: academic_medical_center
 website: https://www.urmc.rochester.edu/
-logo_path: null
+logo_path: assets/images/institutions/university-of-rochester-medical-center-lockup.svg
+logo_mark_path: assets/images/institutions/university-of-rochester-medical-center-mark.svg
 city: "Rochester"
 region: "New York"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -77.6156
+latitude: 43.1548
 translations:
   en:
     short_name: "URMC"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

@@ -26,6 +26,17 @@ module ErasSite
       raise Jekyll::Errors::FatalException, error.message
     end
 
+    MANAGED_ASSET_SOURCES = {
+      "resources" => ["file_path"],
+      "contributors" => ["profile_image_path"],
+      "institutions" => %w[logo_path logo_mark_path]
+    }.freeze
+    MANAGED_ASSET_PREFIXES = %w[
+      assets/resources/
+      assets/images/contributors/
+      assets/images/institutions/
+    ].freeze
+
     def publish(result, site)
       return unless result
 
@@ -33,6 +44,24 @@ module ErasSite
       site.data["derived"] ||= {}
       site.data["derived"]["contributor_relationships"] = result.contributor_relationships
       gate_entity_documents(site, result)
+      published_paths = MANAGED_ASSET_SOURCES.each_with_object({}) do |(type, fields), allowed|
+        result.published_indexes.fetch(type, {}).each_value do |record|
+          fields.each do |field|
+            path = record[field]
+            next unless path
+            allowed[path] = true
+            if field == "profile_image_path" && path.start_with?("assets/images/contributors/")
+              derivative = path.sub("assets/images/contributors/", "assets/images/contributors/600/")
+              allowed[derivative] = true
+            end
+          end
+        end
+      end
+      site.static_files.delete_if do |file|
+        relative = file.relative_path.delete_prefix("/")
+        MANAGED_ASSET_PREFIXES.any? { |prefix| relative.start_with?(prefix) } &&
+          !published_paths.key?(relative)
+      end
     end
 
     def gate_entity_documents(site, result)

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 118
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm discusses Foley removal on POD
+      1 unless an epidural is present and plans removal of epidural/regional catheters by POD 2 or
+      earlier. The 2023 anesthesia guide states that the Foley must stay while an epidural is used.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

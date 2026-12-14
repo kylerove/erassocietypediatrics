@@ -1,0 +1,21 @@
+contributor_id: 50
+display_name: "Kira Lanewala"
+given_name: "Kira"
+middle_name: null
+family_name: "Lanewala"
+credentials: "MPH"
+title:
+  - "Senior Clinical Research Coordinator"
+institution_id:
+  - 1
+  - 2
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: "Clinical Research and Quality Improvement"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

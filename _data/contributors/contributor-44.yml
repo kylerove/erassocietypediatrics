@@ -1,0 +1,20 @@
+contributor_id: 44
+display_name: David Chu
+given_name: David
+middle_name: null
+family_name: Chu
+credentials: MD
+title: []
+institution_id:
+- 3
+profile_image_path: assets/images/contributors/david-chu.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: Pediatric Urology
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

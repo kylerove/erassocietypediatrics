@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 135
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide uses ketamine 0.5
+      mg/kg then 3–5 micrograms/kg/minute, stopped 1 hour before anticipated finish, and IV acetaminophen
+      15 mg/kg (maximum 1000 mg) at closing or 18:00, whichever is earlier.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

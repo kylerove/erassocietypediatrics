@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 176
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm fills discharge prescriptions
+      and schedules pediatric surgery follow-up with a two-view chest radiograph in 2 weeks. PT clearance
+      and achievement of mobility goals support possible POD 1 discharge; discharge is not automatic.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

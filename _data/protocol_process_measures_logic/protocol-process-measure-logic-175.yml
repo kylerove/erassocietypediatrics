@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 175
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm continues activity limitations
+      until the 2-week follow-up. Home goals are a 10-minute walk three times daily, self-care and
+      independent mobility, home exercises three times daily, good sitting/standing posture, and incentive
+      spirometry 10 breaths/hour until follow-up. The referenced booklet contains additional restrictions
+      but was not supplied.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

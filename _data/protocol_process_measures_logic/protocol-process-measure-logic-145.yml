@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 145
+translations:
+  en:
+    protocol_process_measure_logic_description: Inpatient guide v19 and the legacy postoperative augmentation
+      order set call for daily skin/pressure-point checks. The supply list includes tube-site dressings
+      and caregiver supplies.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

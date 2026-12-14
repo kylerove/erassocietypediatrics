@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 174
+translations:
+  en:
+    protocol_process_measure_logic_description: For the first week after discharge, the July 2025
+      Nuss algorithm uses docusate 100 mg up to twice daily PRN and polyethylene glycol 17 g once
+      daily PRN if there is no bowel movement within 24 hours.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

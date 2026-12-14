@@ -1,0 +1,10 @@
+process_measure_id: 48
+process_measure_number: 15
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Bowel regimen
+    process_measure_description: Initiated protocol-specific postoperative bowel regimen (e.g., stool softeners, laxatives, or home bowel program) to prevent constipation and ileus.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 132
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide advises avoiding
+      fentanyl at induction and minimizing additional opioids through regional and multimodal techniques,
+      with methadone 0.1–0.2 mg/kg at induction. Inpatient guide v19 separately describes a target
+      below 0.3 mg/kg morphine equivalents.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

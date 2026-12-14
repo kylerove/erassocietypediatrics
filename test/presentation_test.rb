@@ -156,6 +156,9 @@ class PresentationTest < Minitest::Test
     assert_equal "Example congress", denver.dig("translations", "en", "parent_meeting")
     assert_equal Time.utc(2026, 7, 15, 6, 15, 0).to_i, denver["eras_starts_at_epoch"]
     assert_equal "Session slides", denver.dig("eras_sessions", 0, "eras_resources", 0, "translations", "en", "title")
+    assert_equal "PDF", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_file_label")
+    assert_equal "A. Speaker", denver.dig("eras_sessions", 0, "eras_resources", 0, "eras_attribution")
+    assert_equal [7, 8], denver.fetch("eras_resources").map { |resource| resource.fetch("resource_id") }
     assert_equal "https://example.org/external-slides.pdf", denver.dig("eras_sessions", 0, "eras_resources", 1, "external_url")
     refute denver.dig("eras_sessions", 0, "eras_resources", 1).key?("file_path")
     assert_equal ["meeting_contributor"], denver.dig("eras_sessions", 0, "eras_contributors", 0, "eras_roles")
@@ -171,6 +174,89 @@ class PresentationTest < Minitest::Test
       source = File.read(path).sub(/\A---\n.*?\n---\n/m, "")
       Liquid::Template.parse(source, error_mode: :strict)
     end
+  end
+
+  def test_protocol_resources_distinguish_attachments_from_external_links
+    source = File.read(File.expand_path("../_layouts/protocol.html", __dir__))
+    section = source.match(/<section id="protocol-resources">.*?<\/section>/m).to_s
+    site = Jekyll::Site.new(Jekyll.configuration("source" => @tmpdir, "baseurl" => "/preview", "eras_foundation" => { "enabled" => false }))
+    output = Liquid::Template.parse(section, error_mode: :strict).render!(
+      {
+        "active_language" => "en",
+        "translation" => { "protocol_resources" => "Resources", "attachment" => "Attachment", "download" => "Download" },
+        "protocol" => {
+          "eras_resources" => [
+            { "file_path" => "assets/resources/algorithm.pdf", "translations" => { "en" => { "title" => "Care algorithm" } } },
+            { "external_url" => "https://example.org/video", "translations" => { "en" => { "title" => "Education video" } } }
+          ]
+        }
+      },
+      registers: { site: site, page: {} }
+    )
+
+    assert_includes output, "Attachment · PDF"
+    assert_includes output, 'href="/preview/assets/resources/algorithm.pdf"'
+    assert_includes output, 'download aria-label="Download: Care algorithm"'
+    assert_includes output, 'href="https://example.org/video" rel="external"'
+    assert_equal 1, output.scan(/\sdownload\s/).length
+  end
+
+  def test_institutions_omit_empty_region_commas_and_layouts_avoid_review_placeholders
+    institutions_source = File.read(File.expand_path("../_layouts/institutions.html", __dir__))
+    section = institutions_source.match(/<section.*<\/section>/m).to_s
+    site = Jekyll::Site.new(Jekyll.configuration("source" => @tmpdir, "eras_foundation" => { "enabled" => false }))
+    output = Liquid::Template.parse(section, error_mode: :strict).render!(
+      {
+        "translation" => { "community" => "Community", "institution_directory" => "Institutions", "external_link" => "Website" },
+        "institutions" => [
+          { "eras_id" => "1", "name" => "Karolinska", "city" => "Stockholm", "region" => nil, "country" => "Sweden" },
+          { "eras_id" => "2", "name" => "CHCO", "city" => "Aurora", "region" => "Colorado", "country" => "United States" },
+          { "eras_id" => "3", "name" => "Global Org", "city" => nil, "region" => nil, "country" => nil }
+        ]
+      },
+      registers: { site: site, page: {} }
+    )
+
+    assert_includes output, "<p>Stockholm, Sweden</p>"
+    assert_includes output, "<p>Aurora, Colorado, United States</p>"
+    refute_includes output, ", ,"
+    refute_includes output, "<p></p>"
+
+    home_source = File.read(File.expand_path("../_layouts/home.html", __dir__))
+    assert_includes home_source, "translation.meetings_overview_notice"
+    refute_includes home_source, "translation.no_meetings"
+
+    %w[meeting.html protocol.html].each do |filename|
+      refute_includes File.read(File.expand_path("../_layouts/#{filename}", __dir__)), "content_pending_review"
+    end
+  end
+
+  def test_verify_build_accepts_same_origin_and_rejects_foreign_social_cards
+    require "open3"
+    require_relative "validation/fixture_repository"
+    png = Object.new.extend(FixtureRepository).png_bytes(1200, 630)
+    write("_site/assets/generated/social/en/home.png", png)
+    write("_site/assets/generated/search-index-en.json", "[]\n")
+    write("_site/assets/generated/contributor-institutions-map.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n")
+    write("_site/favicon.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n")
+    write("_site/manifest.webmanifest", "{}\n")
+    write("_site/sitemap.xml", "<urlset></urlset>\n")
+    html = <<~HTML
+      <!doctype html><html lang="en"><head>
+      <title>Home</title><meta name="description" content="Desc">
+      <meta property="og:image" content="https://erassocietypeds.org/assets/generated/social/en/home.png">
+      </head><body><a href="#main-content">Skip</a><main id="main-content"></main><footer class="site-footer"></footer></body></html>
+    HTML
+    write("_site/index.html", html)
+
+    verify = File.expand_path("../scripts/verify_build.rb", __dir__)
+    _out, err, status = Open3.capture3(RbConfig.ruby, verify, File.join(@tmpdir, "_site"), "https://erassocietypeds.org")
+    assert status.success?, err
+
+    write("_site/index.html", html.sub("https://erassocietypeds.org", "https://other.example"))
+    _out, err, status = Open3.capture3(RbConfig.ruby, verify, File.join(@tmpdir, "_site"), "https://erassocietypeds.org")
+    refute status.success?
+    assert_includes err, "social preview image must be a local generated asset"
   end
 
   def test_scholar_query_interpolates_the_loop_citekey

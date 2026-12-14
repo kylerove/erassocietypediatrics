@@ -1,0 +1,12 @@
+protocol_process_measure_logic_id: 117
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide gives IV acetaminophen
+      15 mg/kg every 6 hours for four doses, beginning 6 hours after the intraoperative dose, and
+      a gabapentinoid. The 2022 algorithm caps postoperative gabapentin at 100 mg/dose and diazepam
+      at 5 mg/dose (the postoperative order set also caps diazepam at 5 mg), while the 2023 anesthesia
+      guide lists gabapentin 3.3 mg/kg (maximum 300 mg) TID and diazepam 0.03 mg/kg (maximum 10 mg)
+      IV every 6 hours PRN.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

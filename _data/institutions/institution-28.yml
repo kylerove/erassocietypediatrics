@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/great-ormond-street-hospital-for-chil
 city: "London"
 region: null
 country: "United Kingdom"
-longitude: null
-latitude: null
+longitude: -0.1257
+latitude: 51.5085
 translations:
   en:
     short_name: "GOSH"

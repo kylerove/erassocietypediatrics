@@ -29,17 +29,27 @@ layout: default
         {% for contributor in contributors %}
           {% assign localized = contributor.translations[active_language] %}
           <article class="contributor-card" id="contributor-{{ contributor.eras_id }}" data-filter-item data-role="{{ contributor.eras_role_keys | join: ' ' }}">
-            <div class="card-body">
+            {% if contributor.profile_image_path %}
+              <img class="contributor-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}" width="88" height="88" alt="" loading="lazy" decoding="async">
+            {% endif %}
+            <div class="contributor-copy">
               <h3>{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</h3>
               {% for title in contributor.title %}<p>{{ title }}</p>{% endfor %}
-              <p>{{ localized.specialty }}</p>
-              <p>{{ contributor.eras_institution_names | join: '; ' }}</p>
+              {% if localized.specialty %}<p>{{ localized.specialty }}</p>{% endif %}
+              {% if contributor.eras_institution_names and contributor.eras_institution_names != empty %}<p>{{ contributor.eras_institution_names | join: '; ' }}</p>{% endif %}
               {% if contributor.eras_role_keys and contributor.eras_role_keys != empty %}
-                <div class="role-badges">
+                <div class="contributor-tags role-badges">
                   {% for role_key in contributor.eras_role_keys %}
                     {% capture translation_key %}role_{{ role_key }}{% endcapture %}
                     <span class="mini-badge">{{ translation[translation_key] }}</span>
                   {% endfor %}
+                </div>
+              {% endif %}
+              {% if contributor.professional_profile_url or contributor.orcid or contributor.pubmed_url %}
+                <div class="contributor-links">
+                  {% if contributor.professional_profile_url %}<a href="{{ contributor.professional_profile_url }}" rel="external" aria-label="{{ contributor.display_name | escape }} — {{ translation.profile | escape }}">{{ translation.profile }}</a>{% endif %}
+                  {% if contributor.orcid %}<a href="https://orcid.org/{{ contributor.orcid | uri_escape }}" rel="external" aria-label="{{ contributor.display_name | escape }} — {{ translation.orcid | escape }}">{{ translation.orcid }}</a>{% endif %}
+                  {% if contributor.pubmed_url %}<a href="{{ contributor.pubmed_url }}" rel="external" aria-label="{{ contributor.display_name | escape }} — {{ translation.pubmed | escape }}">{{ translation.pubmed }}</a>{% endif %}
                 </div>
               {% endif %}
             </div>

@@ -1,9 +1,9 @@
 title: "ERAS® Society Pediatrics"
 author: "ERAS® Society Pediatrics"
-email: null
+email: "admin@erassocietypeds.org"
 tagline: "Pediatric enhanced recovery, shared with context"
 description: "Governed pediatric enhanced-recovery protocols, guidelines, meetings, publications, and implementation resources."
-url: ""
+url: "https://erassocietypeds.org"
 baseurl: ""
 permalink: pretty
 encoding: utf-8
@@ -22,6 +22,7 @@ default_lang: en
 parallel_localization: false
 exclude_from_localization:
   - assets
+  - deploy
   - docs
   - outputs
   - tmp
@@ -118,6 +119,7 @@ exclude:
   - .jekyll-cache/
   - .ruby-version
   - .sass-cache/
+  - deploy/
   - docs/
   - outputs/
   - tmp/

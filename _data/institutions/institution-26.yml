@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/mcgill-university-mark.svg
 city: "Montréal"
 region: "Québec"
 country: "Canada"
-longitude: null
-latitude: null
+longitude: -73.5878
+latitude: 45.5088
 translations:
   en:
     short_name: "McGill"

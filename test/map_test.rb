@@ -28,8 +28,8 @@ class ContributorInstitutionMapTest < Minitest::Test
   def test_dependency_lock_pins_exact_r_and_yaml_versions
     lock = JSON.parse(File.read(LOCKFILE, encoding: "UTF-8"))
 
-    assert_equal "4.5.0", lock.dig("R", "Version")
-    assert_equal "2.3.10", lock.dig("Packages", "yaml", "Version")
+    assert_equal "4.6.2", lock.dig("R", "Version")
+    assert_equal "2.3.12", lock.dig("Packages", "yaml", "Version")
     assert_equal "CRAN", lock.dig("Packages", "yaml", "Repository")
   end
 
@@ -77,6 +77,19 @@ class ContributorInstitutionMapTest < Minitest::Test
 
     assert_success result
     assert_equal %w[20 10 30], marker_ids(result.output_path)
+  end
+
+  def test_includes_all_approved_institutions_even_without_a_current_contributor_link
+    fixture = create_fixture("all-approved-institutions")
+    write_contributor(fixture[:contributors], 1, [2])
+    write_institution(fixture[:institutions], 1, name: "Standalone Approved", latitude: "40.7608", longitude: "-111.8911")
+    write_institution(fixture[:institutions], 2, name: "Linked Approved", latitude: "39.7294", longitude: "-104.8319")
+    write_institution(fixture[:institutions], 3, name: "Unapproved", latitude: "37.5538", longitude: "-77.4603", approved: "NOT APPROVED")
+
+    result = run_map(fixture)
+
+    assert_success result
+    assert_equal %w[2 1], marker_ids(result.output_path)
   end
 
   def test_unapproved_contributors_do_not_create_or_require_map_relationships

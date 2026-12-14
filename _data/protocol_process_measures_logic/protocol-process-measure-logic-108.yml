@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 108
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide uses an underbody forced-air
+      warmer on high throughout induction, an esophageal temperature probe immediately after intubation,
+      temperature monitoring during blocks/positioning, a room at 78°F, and blankets until draping.
+      No numerical patient-temperature target is stated in this guide.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

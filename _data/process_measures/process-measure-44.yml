@@ -1,0 +1,10 @@
+process_measure_id: 44
+process_measure_number: 14
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Postop regional or epidural catheter analgesia
+    process_measure_description: Managed postoperative epidural or regional analgesia catheter infusion with acute pain service oversight per source protocol.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

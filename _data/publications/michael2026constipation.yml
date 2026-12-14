@@ -1,0 +1,32 @@
+publication_id: michael2026constipation
+rank: 13
+title: "Constipation status and the enhanced recovery pathway in bladder reconstruction"
+year: 2026
+journal: "Journal of Pediatric Urology"
+publication_type: prospective_cohort_study
+doi: "10.1016/j.jpurol.2026.106315"
+pmid: "42887416"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/42887416/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Post hoc propensity-weighted analysis of 59 prospectively enrolled
+      patients aged 4-25 years (22 with preoperative constipation) undergoing
+      bladder reconstruction under an ERAS pathway at a single PURSUE center
+    pediatric_eras_relevance: >-
+      Direct pediatric urologic reconstruction ERAS evidence evaluating
+      eligibility and outcomes in patients with preoperative constipation
+    why_selected: >-
+      Examines patients excluded from the multicenter PURSUE cohort for
+      constipation, showing no overall association with length of stay or return
+      of bowel function while identifying higher channel/catheter-related 90-day
+      reoperations and ED visits and longer length of stay among spina bifida
+      patients
+    limitations: >-
+      Small single-center post hoc cohort (59 patients) with wide confidence
+      intervals; adverse outcome signal was largely driven by channel/catheter
+      troubleshooting rather than constipation directly
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

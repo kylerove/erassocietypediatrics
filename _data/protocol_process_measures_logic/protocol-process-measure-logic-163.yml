@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 163
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm starts a general diet
+      on POD 0, initially encouraging small bites of cracker; encourage oral intake and prune juice
+      on POD 1.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

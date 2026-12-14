@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 171
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm continues IV cefazolin
+      for 24 hours with the same allergy qualification as the intraoperative dose. It orders a one-view
+      chest radiograph on POD 1.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 148
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm and inpatient guide v19
+      require incentive spirometry at least hourly while awake and family education. The legacy augmentation
+      order set specifies strict intake/output and contacting urology for no urine from any urinary
+      drainage tube for 2 hours.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

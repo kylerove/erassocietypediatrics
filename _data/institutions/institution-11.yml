@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/childrens-hospital-of-richmond-at-vcu
 city: "Richmond"
 region: "Virginia"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -77.4603
+latitude: 37.5538
 translations:
   en:
     short_name: "CHoR at VCU"

@@ -1,0 +1,14 @@
+resource_id: 95
+author_id:
+  - 1
+institution_id:
+  - 1
+file_path: assets/resources/lisbon_2023_informatics_implementation_eras_rove.pdf
+file_type: application/pdf
+author_date: "2023-05-31"
+translations:
+  en:
+    title: "Informatics Implementation of ERAS (Kyle O. Rove, MD)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

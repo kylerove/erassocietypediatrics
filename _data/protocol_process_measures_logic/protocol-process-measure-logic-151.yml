@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 151
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm stops aspirin and NSAIDs
+      7 days before surgery and gives oral pregabalin 25 mg if <50 kg or 50 mg if >50 kg on surgery
+      day, or liquid gabapentin if unable to take a pill, plus a scopolamine patch for nausea (exact
+      50 kg threshold and gabapentin dose are not specified in the algorithm).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

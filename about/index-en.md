@@ -22,16 +22,20 @@ shared protocols, education, collaboration, and research.
 ## Our history
 
 The group traces its beginnings to a pediatric enhanced-recovery meeting in
-Richmond, Virginia, in 2018. Its work has continued through virtual educational
-programs and pediatric sessions held alongside ERAS® Society congresses,
-including meetings in Madrid, Lisbon, Málaga, Turin, and Singapore.
+Richmond, Virginia, in 2018, followed by an early gathering in New Orleans. Its
+work has continued through virtual educational programs and pediatric sessions
+held alongside ERAS® Society congresses, including meetings in Madrid, Lisbon,
+Málaga, Turin, and Singapore.
 
 ## Our work
 
-This site is being developed as a governed home for institution-provided
+This site serves as a governed home for institution-provided
 protocols, pediatric guidelines and publications, process measures, meeting
 programs, and implementation resources. Contributors and source institutions are
-identified so readers can understand where each item originated.
+identified so readers can understand where each item originated. Reliable
+pediatric ERAS outcomes depend not only on individual clinical elements, but
+also on element bundling, standardized workflows, multidisciplinary buy-in,
+local tailoring, institutional support, and ongoing audit and feedback {% cite clennon2026reliable %}.
 
 Materials on this site are educational. Local teams remain responsible for
 reviewing the evidence, adapting content to their patients and setting, and

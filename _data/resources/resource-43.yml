@@ -2,12 +2,12 @@ resource_id: 43
 author_id: []
 institution_id:
   - 1
-file_path: assets/resources/cardiac_surgery_eras_audit_report_2026_06_30.pdf
+file_path: assets/resources/cardiac_surgery_eras_audit_report_2026_09_30.pdf
 file_type: application/pdf
-author_date: "2026-06-30"
+author_date: "2026-09-30"
 translations:
   en:
-    title: Cardiac Surgery ERAS Audit Report (Q2 2026)
+    title: Cardiac Surgery ERAS Audit Report (Q3 2026)
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-28"
+review_date: "2026-12-13"

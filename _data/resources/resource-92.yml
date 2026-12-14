@@ -1,0 +1,13 @@
+resource_id: 92
+author_id: []
+institution_id:
+  - 1
+file_path: assets/resources/urology_reconstruction_pursue_jama_surgery_2026.pdf
+file_type: application/pdf
+author_date: "2026-08-26"
+translations:
+  en:
+    title: "Urologic Reconstruction: PURSUE Multicenter ERAS Study Publication (Rove et al., JAMA Surgery, 2026)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

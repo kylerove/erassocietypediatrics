@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 107
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide starts IV fluids by Alaris
+      pump at 3 mL/kg/hour, increasing to 5–7 mL/kg/hour if needed. It states that patients who received
+      the carbohydrate drink should not need a routine initial fasting-deficit bolus. PACU boluses
+      require anesthesia attending contact.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

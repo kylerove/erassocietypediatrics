@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 150
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm provides a patient/family
+      booklet, nutrition education, incentive-spirometer education, preoperative checklist, Child
+      Life consultation, and PT prehabilitation. The referenced booklet and preoperative checklist
+      were not supplied as separate files.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

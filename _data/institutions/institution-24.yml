@@ -7,11 +7,11 @@ logo_mark_path: assets/images/institutions/johns-hopkins-childrens-center-mark.s
 city: "Baltimore"
 region: "Maryland"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -76.6122
+latitude: 39.2904
 translations:
   en:
     short_name: "Johns Hopkins Children's Center"
-approved: "NOT APPROVED"
-reviewer_id: null
-review_date: null
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

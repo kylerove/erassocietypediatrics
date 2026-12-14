@@ -1,0 +1,17 @@
+Validation completed October 20, 2026.
+
+143 tests, 2720 assertions: 0 failures, 0 errors, 0 skips.
+Production build passed; 29 generated HTML pages and local asset links verified.
+Canonical schema, identities, foreign keys, bibliography, translations, and routes passed validation.
+All new canonical records remain NOT APPROVED with null reviewer metadata.
+All 25 original-file inventory rows resolve to 23 byte-identical attachments.
+Both original source ZIPs were checked against their complete document inventories.
+The 23 attachments in the shareable review package match the canonical files byte for byte.
+All 25 local download links (23 attachments plus two CSVs) resolve in both the review page and package.
+The three draft routes and all new unapproved attachments are absent from the production build.
+Automated visual inspection of the local review URL was blocked by the app browser URL policy; structural and link checks passed.
+
+Tests used the repository-pinned R yaml 2.3.10 installed in a temporary library. The system R library was not modified.
+The temporary test library is now at /private/tmp/eras-lurie-review-r-library-01a15996.
+To rerun in this environment:
+PATH=/Users/kylerove/.rbenv/versions/3.0.2/bin:$PATH R_LIBS_USER=/private/tmp/eras-lurie-review-r-library-01a15996 bundle exec rake test

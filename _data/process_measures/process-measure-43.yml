@@ -1,0 +1,10 @@
+process_measure_id: 43
+process_measure_number: 13
+phase_of_care: postop
+translations:
+  en:
+    process_measure_label: Postop pulmonary hygiene and fluid monitoring
+    process_measure_description: Performed protocol-specific postoperative incentive spirometry or pulmonary toilet, strict intake/output or weight monitoring, and ERAS care handoff.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

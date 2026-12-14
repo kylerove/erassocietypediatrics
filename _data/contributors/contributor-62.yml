@@ -1,0 +1,20 @@
+contributor_id: 62
+display_name: "Wendy Gort"
+given_name: "Wendy"
+middle_name: null
+family_name: "Gort"
+credentials: "BSOE, MBA"
+title:
+  - "Senior Software Engineer"
+institution_id:
+  - 1
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: "Clinical Informatics and Data Science"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

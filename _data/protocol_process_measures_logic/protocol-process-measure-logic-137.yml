@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 137
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm avoids routine NG tubes
+      and requires attending discussion if clinically indicated. The November 2024 anesthesia guide
+      documents any OG placement and removes the OG before case end.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

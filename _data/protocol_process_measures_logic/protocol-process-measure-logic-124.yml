@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 124
+translations:
+  en:
+    protocol_process_measure_logic_description: Avoid prolonged fasting per the December 2024 algorithm.
+      Family guides allow solids/milk until midnight, formula until 7 hours, breast milk until 5 hours,
+      and clear liquids until 3 hours before surgery (with a carbohydrate drink at 2.5 hours); inpatient
+      guide v19 lists solids until 8 hours and clear liquids until 2.5–3 hours. Follow individualized
+      anesthesia screening instructions.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

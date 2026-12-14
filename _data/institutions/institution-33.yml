@@ -1,0 +1,17 @@
+institution_id: 33
+name: "Phoenix Children's"
+organization_type: childrens_hospital
+website: https://phoenixchildrens.org/
+logo_path: assets/images/institutions/phoenix-childrens-lockup.svg
+logo_mark_path: assets/images/institutions/phoenix-childrens-mark.svg
+city: "Phoenix"
+region: "Arizona"
+country: "United States"
+longitude: -112.0740
+latitude: 33.4484
+translations:
+  en:
+    short_name: "Phoenix Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

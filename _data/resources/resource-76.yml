@@ -1,0 +1,13 @@
+resource_id: 76
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-anesthesia-postop-order-set.pdf
+file_type: application/pdf
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: anesthesia postoperative order set'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

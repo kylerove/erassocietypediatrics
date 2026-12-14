@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 12
 translations:
   en:
-    protocol_process_measure_logic_description: acetaminophen and gabapentin admins on MAR between in preop and out of room events [with 4 and 8 hour lookback]
+    protocol_process_measure_logic_description: "acetaminophen admin on MAR between in preop and out of room events [with 4 and 8 hour lookback], gabapentin on MAR or home medication list"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

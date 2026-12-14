@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 110
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2022 GI algorithm applies sequential compression
+      devices (SCDs) or foot pumps and calls for discussion of chemical prophylaxis.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

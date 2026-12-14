@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 126
+translations:
+  en:
+    protocol_process_measure_logic_description: The November 2024 anesthesia guide specifies acetaminophen
+      solution 15 mg/kg plus pregabalin 25 mg for weight <50 kg or 50 mg for weight >50 kg, or gabapentin
+      5 mg/kg (maximum 300 mg). The algorithm requires monitoring for sedation. Exactly 50 kg is unspecified.
+      The pre/intraoperative order set additionally restricts scopolamine to age ≥12 years AND weight
+      >40 kg.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

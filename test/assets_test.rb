@@ -200,7 +200,7 @@ class AssetsTest < Minitest::Test
 
   def test_institution_logo_inventory_is_documented_and_self_contained
     root = File.expand_path("..", __dir__)
-    paths = Dir[File.join(root, "assets/images/institutions/*.svg")].sort
+    paths = Dir[File.join(root, "assets/images/institutions/*.{svg,png,webp}")].sort
     relative_paths = paths.map { |path| path.delete_prefix("#{root}/") }
     ledger = CSV.read(
       File.join(root, "docs/research/institution_logos/ingested_assets.csv"),
@@ -209,7 +209,11 @@ class AssetsTest < Minitest::Test
 
     assert_equal relative_paths, ledger.map { |row| row.fetch("repository_path") }.sort
     paths.each do |path|
-      assert ErasSite::ImageInspector.safe_svg?(path), "#{path} must be a self-contained vector SVG"
+      if path.end_with?(".svg")
+        assert ErasSite::ImageInspector.safe_svg?(path), "#{path} must be a self-contained vector SVG"
+      else
+        assert ErasSite::ImageInspector.inspect(path).bitmap?, "#{path} must be a valid raster image"
+      end
     end
   end
 end

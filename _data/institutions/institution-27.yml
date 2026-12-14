@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/the-hospital-for-sick-children-lockup
 city: "Toronto"
 region: "Ontario"
 country: "Canada"
-longitude: null
-latitude: null
+longitude: -79.3986
+latitude: 43.7064
 translations:
   en:
     short_name: "SickKids"

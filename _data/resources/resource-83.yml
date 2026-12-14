@@ -1,0 +1,13 @@
+resource_id: 83
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-family-video-link-2025.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: family education video link document'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

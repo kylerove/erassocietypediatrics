@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 144
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm uses demand-only hydromorphone
+      PCA 2 micrograms/kg with an 8-minute lockout for breakthrough pain (or considers PCEA with epidural)
+      and stops PCA on POD 1, while inpatient guide v19 permits continuing PCA on POD 1. Oral oxycodone
+      0.05 mg/kg (maximum 5 mg) every 4 hours PRN is permitted from POD 2 if tolerating food (do not
+      administer on an empty stomach).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

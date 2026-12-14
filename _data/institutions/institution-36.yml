@@ -1,0 +1,17 @@
+institution_id: 36
+name: "Western University"
+organization_type: university
+website: https://www.uwo.ca/
+logo_path: assets/images/institutions/western-university-lockup.svg
+logo_mark_path: assets/images/institutions/western-university-mark.svg
+city: "London"
+region: "Ontario"
+country: "Canada"
+longitude: -81.2330
+latitude: 42.9834
+translations:
+  en:
+    short_name: "Western"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -45,7 +45,7 @@ layout: default
                       {% if session.eras_resources and session.eras_resources != empty %}
                         <ul class="agenda-session-resources">
                           {% for resource in session.eras_resources %}
-                            <li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a> <small>{{ resource.file_type }}</small></li>
+                            <li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a> <small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small></li>
                           {% endfor %}
                         </ul>
                       {% endif %}
@@ -54,7 +54,7 @@ layout: default
                 {% endfor %}
               </ol>
             {% else %}
-              <p>{{ translation.content_pending_review }}</p>
+              <p>{{ translation.not_listed }}</p>
             {% endif %}
           </section>
           {{ content }}
@@ -66,10 +66,10 @@ layout: default
               <h2>{{ translation.meeting_materials }}</h2>
               {% if meeting.eras_resources and meeting.eras_resources != empty %}
                 <ul class="resource-list">
-                  {% for resource in meeting.eras_resources %}<li><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}
+                  {% for resource in meeting.eras_resources %}<li><div><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a>{% if resource.eras_file_label or resource.author_date %}<br><small>{{ resource.eras_file_label | default: resource.file_type }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</small>{% endif %}</div></li>{% endfor %}
                 </ul>
               {% else %}
-                <p>{{ translation.content_pending_review }}</p>
+                <p>{{ translation.not_listed }}</p>
               {% endif %}
               {% if meeting.meeting_url %}<p><a class="text-link" href="{{ meeting.meeting_url }}" rel="external">{{ translation.external_link }}</a></p>{% endif %}
             </div>
@@ -84,7 +84,7 @@ layout: default
                   {% endfor %}
                 </ul>
               {% else %}
-                <p>{{ translation.content_pending_review }}</p>
+                <p>{{ translation.not_listed }}</p>
               {% endif %}
             </div>
           </section>

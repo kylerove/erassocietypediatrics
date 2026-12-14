@@ -430,6 +430,7 @@ Rules:
 - `institution_id` is an ordered array of zero or more institution IDs.
 - At least one of `author_id` or `institution_id` must be nonempty; either may be `[]` when the other supplies the complete attribution, and both may be populated.
 - `file_type` is a MIME type such as `application/pdf` or `application/vnd.openxmlformats-officedocument.presentationml.presentation`.
+- `author_date` is the source document date, not its intake, export, or filesystem date. An unapproved resource may use `null` when the source date is unknown; approval requires a complete date.
 - Exactly one of `file_path` or `external_url` is required.
 - `file_path` is repository-relative and may not contain an absolute local filesystem path.
 - `external_url` is an absolute HTTP(S) URL for a resource that should remain
@@ -768,15 +769,15 @@ Rules:
 - `protocol_name` exists only under locale mappings and stores only the clinical pathway name; it excludes the literal `ERAS Protocol` suffix and institution names. Non-detail templates append institution names, while the protocol-detail template appends ` ERAS Protocol` and then the institution name or names.
 - `protocol_specialty`, `included_procedures`, `case_identification`, `description`, `included_stakeholders`, all four `audit_*` narratives, `barriers_continued_challenges`, and `solutions_implemented` exist only under locale mappings.
 - `included_procedures` and `included_stakeholders` are ordered YAML arrays of strings. Stakeholder values describe general roles, not contributor IDs.
-- An approved protocol requires a nonblank English `protocol_name` and brief `description`, a nonempty English `included_stakeholders` array, and source-backed English narratives in both `barriers_continued_challenges` and `solutions_implemented`. These values may remain `null` or empty only while the protocol is an unapproved draft.
-- `assignment_model` is `opt-in` or `opt-out`.
+- An approved protocol requires a nonblank English `protocol_name` and brief `description`, and a nonempty English `included_stakeholders` array. `barriers_continued_challenges` and `solutions_implemented` may be `null` when unavailable (omitted on the rendered protocol page).
+- `assignment_model` is `opt-in` or `opt-out`. An unapproved draft may use `null` when the source does not establish how cases are assigned; approval requires one of the two documented values.
 - `audit_tools_resources`, `audit_people`, `audit_reports`, and `audit_frequency_timing` are separate Markdown-capable block-scalar narratives and may each be `null` when unknown. They describe audit practice, not current performance or endorsement. `audit_tools_resources` covers systems, data, definitions, and supporting resources; `audit_people` covers responsible roles and teams and is not a contributor-ID list; `audit_reports` covers reports, dashboards, and other outputs; and `audit_frequency_timing` covers cadence, timing, triggers, and follow-up. Downloadable audit artifacts resolve through `resource_id` rather than embedding file paths.
 - `solutions_implemented` is the narrative counterpart to `barriers_continued_challenges`.
 - Champion fields are ordered numeric contributor-ID arrays and may be `[]` when unknown or not applicable.
 - `resource_id` is an ordered numeric resource-ID array and may be `[]`.
 - `publication_id` is an ordered string array of BibTeX citekeys and may be `[]`. Preserve authored order, reject duplicates, and require every key to resolve case-sensitively and exactly once in the canonical bibliography. A key does not require a publication YAML record unless the citation is also selected for the top-level Publications page.
 - `contraindications` remains a language-neutral root field under the accepted translation allowlist. It may be `null` when unknown.
-- `start_date` and `last_revision_date` remain required keys. Either may be `null` only while the record is `"NOT APPROVED"` when the source material cannot establish the date; do not infer dates. Approved records require exact, quoted, valid `YYYY-MM-DD` values for both keys.
+- `start_date` and `last_revision_date` remain required keys. Either may be `null` (rendered as `Not listed`) or a quoted, valid `YYYY-MM-DD` string on both draft and approved protocols; do not infer unknown dates.
 - `last_revision_date` is informational. The site has no recurring re-review cycle, expiry, staleness warning, or automatic approval change.
 
 ### Protocol/process-measure relationships

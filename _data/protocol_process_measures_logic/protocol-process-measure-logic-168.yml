@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 168
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm requires wound assessment
+      and skin care on POD 0 and POD 1.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

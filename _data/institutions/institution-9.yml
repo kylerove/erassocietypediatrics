@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/karolinska-institutet-mark.svg
 city: "Stockholm"
 region: null
 country: "Sweden"
-longitude: null
-latitude: null
+longitude: 18.0687
+latitude: 59.3294
 translations:
   en:
     short_name: "KI"

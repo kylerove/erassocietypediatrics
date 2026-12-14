@@ -18,7 +18,7 @@ module ErasSite
       "guidelines" => %w[title description],
       "meetings" => %w[title],
       "publications" => %w[population_and_design pediatric_eras_relevance why_selected limitations],
-      "protocols" => %w[protocol_name description barriers_continued_challenges solutions_implemented],
+      "protocols" => %w[protocol_name description],
       "process_measures" => %w[process_measure_label process_measure_description],
       "protocol_process_measures_logic" => %w[protocol_process_measure_logic_description]
     }.freeze
@@ -117,14 +117,11 @@ module ErasSite
     def validate_protocol(record, path)
       integer_array(record["institution_id"], "institution_id", path, nonempty: true)
       nullable_string(record["contraindications"], "contraindications", path)
-      if record["approved"] == "APPROVED"
-        date_string(record["start_date"], "start_date", path)
-        date_string(record["last_revision_date"], "last_revision_date", path)
-      else
-        nullable_date(record["start_date"], "start_date", path)
-        nullable_date(record["last_revision_date"], "last_revision_date", path)
+      nullable_date(record["start_date"], "start_date", path)
+      nullable_date(record["last_revision_date"], "last_revision_date", path)
+      unless record["approved"] == "NOT APPROVED" && record["assignment_model"].nil?
+        controlled(record["assignment_model"], "assignment_model", Schema::ASSIGNMENT_MODELS, path)
       end
-      controlled(record["assignment_model"], "assignment_model", Schema::ASSIGNMENT_MODELS, path)
       integer_array(record["surgery_champion_id"], "surgery_champion_id", path)
       integer_array(record["anesthesiology_champion_id"], "anesthesiology_champion_id", path)
       integer_array(record["resource_id"], "resource_id", path)
@@ -330,7 +327,11 @@ module ErasSite
       repository_path(file_path, "file_path", path, prefix: "assets/resources/") unless file_path.nil?
       url(external_url, "external_url", path) unless external_url.nil?
       mime(record["file_type"], "file_type", path)
-      date_string(record["author_date"], "author_date", path)
+      if record["approved"] == "APPROVED"
+        date_string(record["author_date"], "author_date", path)
+      else
+        nullable_date(record["author_date"], "author_date", path)
+      end
     end
 
     def validate_translations(entity_key, value, fields, path)

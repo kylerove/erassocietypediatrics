@@ -77,11 +77,11 @@ layout: default
             </tr>
             <tr>
               <th scope="row">{{ translation.start_date }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.start_date }}</td>{% endfor %}
+              {% for protocol in protocols %}<td>{{ protocol.start_date | default: translation.not_listed }}</td>{% endfor %}
             </tr>
             <tr>
               <th scope="row">{{ translation.last_revision_date }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.last_revision_date }}</td>{% endfor %}
+              {% for protocol in protocols %}<td>{{ protocol.last_revision_date | default: translation.not_listed }}</td>{% endfor %}
             </tr>
             <tr>
               <th scope="row">{{ translation.assignment_model }}</th>

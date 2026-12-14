@@ -1,0 +1,13 @@
+resource_id: 87
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-eras-source-package.zip
+file_type: application/zip
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: clinical source package (ZIP)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

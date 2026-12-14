@@ -6,8 +6,8 @@
 
 options(stringsAsFactors = FALSE, warn = 1)
 
-required_r_version <- "4.5.0"
-required_yaml_version <- "2.3.10"
+required_r_version <- "4.6.2"
+required_yaml_version <- "2.3.12"
 
 fail <- function(message) {
   writeLines(paste0("Contributor institution map: ", message), con = stderr())
@@ -792,7 +792,7 @@ if (length(eligible_contributor_indices) > 0L) {
     )
   }
 }
-referenced_ids <- unique(referenced_ids)
+referenced_ids <- unique(c(referenced_ids, approved_institution_ids))
 
 represented_indices <- match(referenced_ids, institutions$institution_id)
 represented <- institutions[represented_indices, , drop = FALSE]

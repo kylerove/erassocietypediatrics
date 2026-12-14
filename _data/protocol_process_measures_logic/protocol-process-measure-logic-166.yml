@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 166
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm removes a urinary catheter,
+      if present, by 04:00 on POD 1; assess voiding 6 hours after removal and perform a bladder scan
+      if there is no urination.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

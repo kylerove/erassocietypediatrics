@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 133
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm and inpatient guide v19
+      specify compression stockings for postpubertal children and those older than 13 years, with
+      hospital-policy guidance in the inpatient guide.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

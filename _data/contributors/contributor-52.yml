@@ -1,0 +1,21 @@
+contributor_id: 52
+display_name: "Aaron C. Mason"
+given_name: "Aaron"
+middle_name: "C."
+family_name: "Mason"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Pediatric Plastic and Craniofacial Surgeon"
+institution_id:
+  - 33
+profile_image_path: assets/images/contributors/aaron-mason.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Mason+AC%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Plastic and Reconstructive Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

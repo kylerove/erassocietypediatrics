@@ -1,0 +1,80 @@
+protocol_id: 16
+institution_id:
+- 3
+contraindications: The December 2024 algorithm lists reconstruction involving colonic anastomosis,
+  severe constipation, and surgeon judgment as exclusions. Its note says bowel preparation or slower
+  diet introduction need not exclude the entire perioperative pathway and recommends team discussion.
+  NSAID-specific contraindications include solitary kidney, CKD stage 2 or greater, allergy, or inadequate
+  urine output; these are medication restrictions, not blanket pathway exclusions.
+start_date: "2019-07-01"
+last_revision_date: "2024-12-30"
+assignment_model: opt-out
+surgery_champion_id:
+- 43
+- 44
+anesthesiology_champion_id:
+- 25
+resource_id:
+- 73
+- 74
+- 75
+- 76
+- 77
+- 78
+- 79
+- 80
+- 81
+- 82
+- 83
+- 84
+- 85
+- 87
+- 89
+- 90
+publication_id:
+- chan2021bladder
+- strine2024pursue
+- rove2026pursue
+- michael2026constipation
+translations:
+  en:
+    protocol_name: Bladder reconstruction
+    protocol_specialty: Pediatric Urology
+    included_procedures:
+    - Lower urinary tract reconstruction with or without small-intestinal anastomosis, including bladder
+      augmentation and Mitrofanoff/Monti continent channels with or without MACE.
+    - Lengthy repairs of complex urogenital anomalies, including bladder neck repair, exstrophy, cloaca,
+      abdominoplasty, and other complex cases.
+    case_identification: Opt-out pathway for eligible bladder reconstruction procedures; preoperative
+      urology counseling and the reconstruction and anesthesia order sets identify pathway patients.
+      The supplied counseling document is an unfilled EHR template, not a patient record.
+    description: Institutional bladder reconstruction ERAS pathway contributed by Nicholas E. Burjek
+      from Ann & Robert H. Lurie Children's Hospital of Chicago. The program began in July 2019 and
+      was updated in December 2024. The algorithm is dated December 30, 2024, and a separate anesthesia
+      guide is dated November 19, 2024 in its filename. Participation in PURSUE is research context;
+      this record describes the local Lurie implementation.
+    included_stakeholders:
+    - Urology and transplant surgery
+    - Anesthesiology, regional anesthesia, and acute pain service
+    - Perioperative and inpatient nursing
+    - Physical and occupational therapy
+    - Dietitians
+    - Case management and discharge planning
+    - Information management
+    - Improvement consultants
+    - Patients, families, and caregivers
+    audit_tools_resources: The 2021 implementation study (Chan et al.) describes adherence audits
+      across 24 institutional pathway elements and cyclic performance evaluations.
+    audit_people: Multidisciplinary stakeholder review as described in the 2021 implementation study.
+    audit_reports: Historical implementation evaluation tracked pathway adherence, length of stay,
+      complications, readmission, and unplanned return to the operating room within 30 days.
+    audit_frequency_timing: Every 6–9 months as reported in the 2021 implementation study.
+    barriers_continued_challenges: The 2021 implementation study (Chan et al.) describes initial
+      implementation barriers and variable element adherence during rollout.
+    solutions_implemented: The 2021 implementation study (Chan et al.) describes early multidisciplinary
+      stakeholder engagement, standardized order sets, open communication, and repeated adherence
+      review. The clinical materials also support structured family education and coordinated
+      home-supply planning.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

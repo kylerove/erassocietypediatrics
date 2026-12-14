@@ -1,0 +1,13 @@
+resource_id: 80
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-preoperative-guide-2020-05-14.pdf
+file_type: application/pdf
+author_date: "2020-05-14"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: preoperative family guide (May 2020)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

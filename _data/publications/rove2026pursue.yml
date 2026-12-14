@@ -1,0 +1,31 @@
+publication_id: rove2026pursue
+rank: 2
+title: "Enhanced Recovery After Surgery in Pediatric Urology Patients Undergoing Complex Lower Urinary Tract Reconstruction"
+year: 2026
+journal: "JAMA Surgery"
+publication_type: prospective_cohort_study
+doi: "10.1001/jamasurg.2026.3703"
+pmid: "42647038"
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/42647038/
+pdf_url: null
+translations:
+  en:
+    population_and_design: >-
+      Prospective eight-center PURSUE study of 153 patients aged 4-24 years
+      undergoing complex lower urinary tract reconstruction (catheterizable
+      channel creation, bladder augmentation, and/or bladder neck procedures),
+      propensity matched to 153 historical controls
+    pediatric_eras_relevance: >-
+      Direct multicenter pediatric reconstructive-urology ERAS effectiveness and
+      implementation evidence
+    why_selected: >-
+      Landmark multicenter pediatric urology ERAS trial demonstrating doubled
+      median protocol adherence (8 to 16 of 20 elements), shorter length of stay
+      (8.0 to 5.3 days), 74% lower postoperative opioid use without worse pain,
+      and reduced complications (72.5% to 60.1%)
+    limitations: >-
+      Nonrandomized design using propensity-matched historical controls;
+      patients with unmanaged neurogenic bowel were excluded
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

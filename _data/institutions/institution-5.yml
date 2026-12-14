@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/johns-hopkins-university-school-of-me
 city: "Baltimore"
 region: "Maryland"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -76.6122
+latitude: 39.2904
 translations:
   en:
     short_name: "Johns Hopkins"

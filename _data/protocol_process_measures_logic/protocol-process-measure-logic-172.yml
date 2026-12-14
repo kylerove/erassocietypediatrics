@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 172
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm prescribes 12 oxycodone
+      5 mg tablets for 3 days, taken every 6 hours PRN with acetaminophen when needed, alongside
+      alternating oral acetaminophen/ibuprofen every 3 hours for the first week (then as needed) and
+      diazepam 2 mg every 6 hours PRN with ibuprofen if needed (12 tablets for 3 days). Acetaminophen/ibuprofen
+      doses and weight-based outpatient adjustments are not stated.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,17 @@
+institution_id: 35
+name: "The University of Queensland"
+organization_type: university
+website: https://www.uq.edu.au/
+logo_path: assets/images/institutions/the-university-of-queensland-lockup.svg
+logo_mark_path: assets/images/institutions/the-university-of-queensland-mark.svg
+city: "Brisbane"
+region: "Queensland"
+country: "Australia"
+longitude: 153.0281
+latitude: -27.4679
+translations:
+  en:
+    short_name: "UQ"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -2,10 +2,17 @@
 
 require "pathname"
 require "uri"
+require "yaml"
 require_relative "../lib/eras_site/image_inspector"
 
 destination = Pathname(ARGV.fetch(0, "_site")).expand_path
 abort("Build destination does not exist: #{destination}") unless destination.directory?
+
+config_path = File.expand_path("../_config.yml", __dir__)
+site_config = File.file?(config_path) ? (YAML.safe_load(File.read(config_path)) || {}) : {}
+raw_site_url = ARGV[1] || ENV["SITE_URL"] || site_config["url"].to_s
+site_origin = raw_site_url.strip.empty? ? nil : URI.parse(raw_site_url.strip)
+site_baseurl = site_config["baseurl"].to_s.chomp("/")
 
 failures = []
 html_files = destination.glob("**/*.html").sort
@@ -25,19 +32,29 @@ prohibited_public_text_patterns = {
   "internal approval key" => /(?:[\"']approved[\"']|\bapproved)\s*[:=]/i,
   "internal reviewer identifier" => /\breviewer_id\b/i,
   "internal review date" => /\breview_date\b/i,
+  "local absolute filesystem path" => %r{(?:/Users/|/Library/WebServer/)},
   "prototype banner" => /Design prototype/i,
   "prototype illustrative notice" => /illustrative placeholders/i
 }.freeze
 
-def local_target(destination, source_file, raw_url)
+def local_target(destination, source_file, raw_url, site_origin: nil, site_baseurl: "")
   return nil if raw_url.nil? || raw_url.empty?
   return nil if raw_url.start_with?("#", "mailto:", "tel:", "data:", "javascript:")
 
   uri = URI.parse(raw_url)
-  return nil if uri.scheme || uri.host
+  if uri.scheme || uri.host
+    return nil unless site_origin &&
+                      uri.scheme == site_origin.scheme &&
+                      uri.host == site_origin.host &&
+                      uri.port == site_origin.port
+  end
 
   path = uri.path
   return nil if path.nil? || path.empty?
+  if !site_baseurl.empty? && (path == site_baseurl || path.start_with?("#{site_baseurl}/"))
+    path = path.delete_prefix(site_baseurl)
+    path = "/" if path.empty?
+  end
 
   candidate = if path.start_with?("/")
                 destination.join(path.delete_prefix("/"))
@@ -73,7 +90,7 @@ html_files.each do |file|
   if social_image.nil?
     failures << "#{relative}: missing social preview image"
   else
-    social_target = local_target(destination, file, social_image)
+    social_target = local_target(destination, file, social_image, site_origin: site_origin, site_baseurl: site_baseurl)
     if social_target == :invalid || social_target.nil?
       failures << "#{relative}: social preview image must be a local generated asset"
     elsif !social_target.to_s.start_with?(destination.join("assets/generated/social").to_s)
@@ -84,7 +101,7 @@ html_files.each do |file|
   end
 
   body.scan(/\b(?:href|src)="([^"]+)"/).flatten.each do |url|
-    target = local_target(destination, file, url)
+    target = local_target(destination, file, url, site_origin: site_origin, site_baseurl: site_baseurl)
     if target == :invalid
       failures << "#{relative}: invalid URL #{url.inspect}"
     elsif target && !target.exist?
@@ -107,6 +124,8 @@ end
 if social_card_targets.length != html_files.length
   failures << "expected one generated social preview for each HTML page"
 end
+leftover_social_svgs = destination.glob("assets/generated/social/**/*.svg")
+failures << "intermediate SVG social cards were not cleaned up (#{leftover_social_svgs.length})" unless leftover_social_svgs.empty?
 
 public_text_extensions = %w[.css .html .js .json .svg .txt .webmanifest .xml].freeze
 destination.glob("**/*").sort.each do |file|
@@ -141,7 +160,7 @@ if sitemap_path.file?
   end
 end
 
-private_roots = %w[.github _data _r _references docs lib outputs scripts test tmp].freeze
+private_roots = %w[.github _data _r _references deploy docs lib outputs scripts test tmp].freeze
 private_roots.each do |root|
   failures << "private source tree was published: #{root}/" if destination.join(root).exist?
 end

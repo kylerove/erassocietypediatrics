@@ -1,0 +1,18 @@
+resource_id: 66
+author_id:
+- 3
+- 40
+- 25
+- 41
+- 42
+institution_id:
+- 3
+file_path: assets/resources/lurie/gi-colorectal-algorithm.pdf
+file_type: application/pdf
+author_date: "2022-07-28"
+translations:
+  en:
+    title: 'Lurie Children''s — GI/colorectal surgery: clinical algorithm (July 2022)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

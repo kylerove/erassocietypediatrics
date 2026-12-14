@@ -7,8 +7,8 @@ logo_mark_path: assets/images/institutions/ariadne-labs-lockup.svg
 city: "Boston"
 region: "Massachusetts"
 country: "United States"
-longitude: null
-latitude: null
+longitude: -71.0598
+latitude: 42.3584
 translations:
   en:
     short_name: "Ariadne Labs"

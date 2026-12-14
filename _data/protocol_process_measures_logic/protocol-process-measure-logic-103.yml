@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 103
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide specifies pregabalin 25
+      mg for weight <50 kg or 50 mg for weight >50 kg, or gabapentin 5 mg/kg (maximum 300 mg), plus
+      a scopolamine patch. The source does not state the pregabalin branch at exactly 50 kg. The pre/intraoperative
+      order set limits scopolamine to age ≥12 years AND weight >40 kg.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

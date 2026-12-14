@@ -1,0 +1,22 @@
+contributor_id: 64
+display_name: "Prem Venugopal"
+given_name: "Prem"
+middle_name: null
+family_name: "Venugopal"
+credentials: "MBBS, MS, MCh, FRACS"
+title:
+  - "Director of Paediatric Cardiac Surgery"
+  - "Associate Professor"
+institution_id:
+  - 35
+profile_image_path: assets/images/contributors/prem-venugopal.jpg
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Venugopal+P%5BAuthor%5D+cardiac
+translations:
+  en:
+    specialty: "Pediatric Cardiothoracic Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

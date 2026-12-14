@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 169
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm orders docusate 100 mg
+      PO BID on POD 0 to start POD 1. If PCA is required, add polyethylene glycol 17 g BID starting
+      POD 1.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

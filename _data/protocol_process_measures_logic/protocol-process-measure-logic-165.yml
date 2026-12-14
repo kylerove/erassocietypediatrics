@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 165
+translations:
+  en:
+    protocol_process_measure_logic_description: The July 2025 Nuss algorithm continues oral diazepam
+      every 6 hours, starts oral acetaminophen and IV ketorolac every 6 hours, and considers pregabalin
+      every 12 hours for neuropathic symptoms or liquid gabapentin TID for 3 days (specific doses
+      are not stated in the algorithm).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

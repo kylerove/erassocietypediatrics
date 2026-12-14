@@ -276,7 +276,10 @@ Jekyll::Hooks.register :site, :post_write do |site|
       svg_path
     ]
     stdout, stderr, status = Open3.capture3(*command, chdir: site.dest)
-    next if status.success? && File.file?(png_path) && File.size?(png_path)
+    if status.success? && File.file?(png_path) && File.size?(png_path)
+      FileUtils.rm_f(svg_path)
+      next
+    end
 
     details = stderr.strip.empty? ? stdout.strip : stderr.strip
     raise Jekyll::Errors::FatalException,

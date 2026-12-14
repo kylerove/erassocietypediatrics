@@ -1,0 +1,14 @@
+resource_id: 84
+author_id: []
+institution_id:
+- 3
+file_path: assets/resources/lurie/urology-postop-augmentation-order-set-v5.doc
+file_type: application/msword
+author_date: "2026-10-20"
+translations:
+  en:
+    title: 'Lurie Children''s — Bladder reconstruction: postoperative augmentation order set (version
+      5; legacy DOC)'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -20,6 +20,15 @@ module ErasSite
     SESSION_ROLE_KEYS = {
       "other" => "meeting_contributor"
     }.freeze
+    MIME_LABELS = {
+      "application/pdf" => "PDF",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document" => "DOCX",
+      "application/msword" => "DOC",
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation" => "PPTX",
+      "application/zip" => "ZIP",
+      "text/plain" => "TXT",
+      "text/html" => "Web"
+    }.freeze
 
     def generate(site)
       indexes = site.data.fetch("entities", {})
@@ -85,6 +94,13 @@ module ErasSite
         contributor["eras_institution_names"] = linked.map { |institution| institution["name"] }
         contributor["eras_role_keys"] = Array(relationships.dig(id, "role_keys"))
         contributor["eras_url"] = "/contributors/#contributor-#{id}"
+        portrait = contributor["profile_image_path"]
+        if portrait&.start_with?("assets/images/contributors/")
+          derivative = portrait.sub("assets/images/contributors/", "assets/images/contributors/600/")
+          if File.file?(site.in_source_dir(derivative))
+            contributor["eras_portrait_1x"] = derivative
+          end
+        end
       end
     end
 
@@ -92,8 +108,15 @@ module ErasSite
       contributors = indexed.fetch("contributors", {})
       institutions = indexed.fetch("institutions", {})
       indexed.fetch("resources", {}).each_value do |resource|
-        resource["eras_authors"] = Array(resource["author_id"]).filter_map { |id| contributors[id.to_s] }
-        resource["eras_institutions"] = Array(resource["institution_id"]).filter_map { |id| institutions[id.to_s] }
+        authors = Array(resource["author_id"]).filter_map { |id| contributors[id.to_s] }
+        insts = Array(resource["institution_id"]).filter_map { |id| institutions[id.to_s] }
+        resource["eras_authors"] = authors
+        resource["eras_institutions"] = insts
+        ext_label = resource["file_path"] && File.extname(resource["file_path"]).delete_prefix(".").upcase
+        resource["eras_file_label"] = MIME_LABELS.fetch(resource["file_type"].to_s, ext_label.to_s.empty? ? resource["file_type"].to_s : ext_label)
+        attribution_parts = authors.map { |a| a["display_name"] }
+        attribution_parts.concat(insts.map { |i| i["name"] }) if attribution_parts.empty?
+        resource["eras_attribution"] = attribution_parts.join(", ")
       end
     end
 
@@ -166,7 +189,8 @@ module ErasSite
           session["eras_resources"] = Array(session["resource_id"]).filter_map { |value| resources[value.to_s] }
         end
         meeting["eras_sessions"] = sessions
-        meeting["eras_resources"] = Array(meeting["resource_id"]).filter_map { |value| resources[value.to_s] }
+        all_resource_ids = (Array(meeting["resource_id"]) + sessions.flat_map { |s| Array(s["resource_id"]) }).uniq
+        meeting["eras_resources"] = all_resource_ids.filter_map { |value| resources[value.to_s] }
         meeting["eras_contributors"] = contributor_ids.uniq.filter_map { |value| contributors[value.to_s] }
         meeting["eras_url"] = entity_url(site, "meetings", "meeting_id", id, "/meetings/")
         starts_at = meeting_start_time(meeting["datetime"], meeting["timezone"])

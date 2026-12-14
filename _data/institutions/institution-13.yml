@@ -1,17 +1,17 @@
 institution_id: 13
 name: "Alberta Children's Hospital"
 organization_type: childrens_hospital
-website: https://www.childrenshospital.ab.ca
+website: https://www.albertahealthservices.ca/ach/ach.aspx
 logo_path: assets/images/institutions/alberta-childrens-hospital-lockup.svg
 logo_mark_path: assets/images/institutions/alberta-childrens-hospital-lockup.svg
 city: "Calgary"
 region: "Alberta"
 country: "Canada"
-longitude: null
-latitude: null
+longitude: -114.0853
+latitude: 51.0501
 translations:
   en:
     short_name: "ACH"
 approved: "APPROVED"
 reviewer_id: 1
-review_date: "2026-07-27"
+review_date: "2026-12-13"

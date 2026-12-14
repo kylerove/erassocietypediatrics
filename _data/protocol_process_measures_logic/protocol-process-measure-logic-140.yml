@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 140
+translations:
+  en:
+    protocol_process_measure_logic_description: The December 2024 algorithm sits the patient up on
+      POD 0, then out of bed twice daily on POD 1 and three times daily on POD 2, using chair transfers
+      for nonambulatory patients and walking for ambulatory patients. PT begins POD 1, with OT as
+      indicated and usual mobility equipment available.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,67 @@
+protocol_id: 15
+institution_id:
+- 3
+contraindications: The 2022 algorithm excludes urgent/emergent GI surgery, including fulminant colitis,
+  trauma or perforation requiring stoma creation, and other urgent bowel surgery; it also lists short
+  gut syndrome and intestinal dysmotility. Research eligibility is narrower than clinical pathway
+  eligibility.
+start_date: "2019-10-01"
+last_revision_date: null
+assignment_model: opt-out
+surgery_champion_id:
+- 3
+- 40
+- 42
+anesthesiology_champion_id:
+- 25
+- 41
+resource_id:
+- 66
+- 67
+- 68
+- 69
+- 70
+- 71
+- 72
+publication_id:
+- raval2026enrich
+translations:
+  en:
+    protocol_name: GI / colorectal surgery
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Elective gastrointestinal and colorectal operations (the 2022 algorithm lists ages 10–19; its
+      appendix lists ages 10–18).
+    - Stoma reversal; bowel surgery or stoma creation for prior medical conditions or cancer; surgery
+      for familial adenomatous polyposis or inflammatory bowel disease.
+    - The anesthesia guide describes stoma reversal, total colectomy, proctectomy, ileocecectomy,
+      and open procedures, with incision-specific regional techniques.
+    case_identification: Opt-out pathway for eligible elective GI/colorectal procedures using the
+      GI ERAS order sets. The 2022 algorithm also calls for evaluation of ENRICH-US eligibility,
+      e-consent, and REDCap enrollment for eligible research participants. Staff identify the
+      patient as an ERAS patient during transfer from PACU to the floor.
+    description: Institutional GI/colorectal ERAS pathway contributed by Nicholas E. Burjek from Ann
+      & Robert H. Lurie Children's Hospital of Chicago. The program began in October 2019 as part
+      of ENRICH-US. The clinical algorithm and program summary were last updated July 28, 2022, and
+      an accompanying anesthesia guide is dated September 27, 2023.
+    included_stakeholders:
+    - Pediatric surgery, including surgical advanced practice nursing
+    - Pediatric anesthesiology and pain management
+    - Perioperative and inpatient nursing
+    - Improvement consultants
+    - Pharmacy
+    - Information management
+    - Child Life and certified wound/ostomy nursing as needed
+    audit_tools_resources: The 2022 algorithm describes REDCap research enrollment and tracking of
+      14 ENRICH-US elements; its appendix links to the study data dictionary. Routine local audit
+      tooling is not detailed in the attached documents.
+    audit_people: null
+    audit_reports: The algorithm states goals for length of stay, opioid use, postsurgical complications,
+      and post-discharge healthcare utilization. The supplied 2026 ENRICH-US publication is multicenter
+      research evidence, not a current Lurie audit report.
+    audit_frequency_timing: null
+    barriers_continued_challenges: "In the Lurie Children's-led, 18-site ENRICH-US trial (Raval et al., 2026), key barriers included coordinating pathway elements across multiple clinical teams and organizational levels, uneven organizational readiness and attitudes toward ERPs, lengthy timelines and variable feasibility for building EHR order sets, low pediatric GI surgical volume at some centers, turnover among site principal investigators and coordinators, and pandemic-era elective surgery pauses, workforce shortages, and supply-chain disruptions. Ongoing challenges include measuring implementation quality meaningfully, sustaining high patient-level fidelity (≥13 of 17 tracked elements)—particularly addressing lower observed fidelity among Hispanic or Latino patients despite Spanish-translated materials—and extending the pathway beyond adolescents (ages 10–18, predominantly IBD) to younger children and congenital GI surgical populations."
+    solutions_implemented: "Implementation in the ENRICH-US trial (Raval et al., 2026) was structured around the 5 Active Implementation Frameworks (5AIFs) and a multidisciplinary site implementation team (clinicians, quality improvement leaders, and patient advocate liaisons) supported by a project charter and regular meetings. Core strategies included a 1-year, 12-session monthly Breakthrough Series Learning Collaborative focused on organizational culture, leadership engagement, anesthesia–surgery alignment, and sustainability planning; embedding ERP elements into EHR order sets (which, alongside site culture and attitudes, correlated significantly with higher implementation fidelity); a shared implementation toolkit and repository of order sets, stakeholder handouts, leadership pitches, and tailored patient/family and clinician videos (with Spanish translations); and quarterly REDCap adherence and length-of-stay feedback reports paired with 6- and 12-month site implementation report cards informed by quantitative surveys and qualitative focus groups."
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

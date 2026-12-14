@@ -1,0 +1,13 @@
+protocol_process_measure_logic_id: 106
+translations:
+  en:
+    protocol_process_measure_logic_description: 'The 2023 anesthesia guide selects a block by incision:
+      unilateral QL or ESP for stoma reversal; QL on the stoma side plus contralateral ESP or bilateral
+      ESP for total colectomy; bilateral QL for lower midline/Pfannenstiel proctectomy; bilateral
+      rectus sheath for periumbilical extraction incisions with local at port sites; bilateral ESP
+      if laparoscopic incision sites are uncertain. Open procedures may receive thoracic epidural.
+      For conversion after blocks, involve the regional team before epidural placement to manage cumulative
+      local anesthetic dose.'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

@@ -1,0 +1,12 @@
+protocol_process_measure_logic_id: 119
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide makes PCA use a decision
+      with surgery; if used, hydromorphone PCA is demand-only at 2 micrograms/kg, without continuous
+      opioid infusion. Selected patients with chronic pain, prior opioid use, a large incision, or
+      anticipated high opioid requirements may receive postoperative ketamine 1.7 micrograms/kg/minute
+      for 24 hours only with a demand-only PCA. Pain service follows patients with PCA, ketamine,
+      nerve catheter, or epidural; otherwise surgery owns floor rescue-opioid and adjunct orders.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

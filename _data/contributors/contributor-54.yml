@@ -1,0 +1,20 @@
+contributor_id: 54
+display_name: "Katherine Anderson"
+given_name: "Katherine"
+middle_name: null
+family_name: "Anderson"
+credentials: "RN, CPN, CNIII"
+title:
+  - "Pediatric Registered Nurse"
+institution_id:
+  - 1
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: null
+translations:
+  en:
+    specialty: "Pediatric Nursing"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"

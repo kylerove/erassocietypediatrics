@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 109
+translations:
+  en:
+    protocol_process_measure_logic_description: The 2023 anesthesia guide advises avoiding fentanyl
+      at induction and minimizing opioids through regional anesthesia and non-opioid analgesics. It
+      does not specify a numeric intraoperative morphine-equivalent threshold.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-13"
