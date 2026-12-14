@@ -70,7 +70,7 @@ GEM
       safe_yaml (~> 1.0)
       terminal-table (>= 1.8, < 4.0)
       webrick (~> 1.7)
-    jekyll-polyglot (1.9.0)
+    jekyll-polyglot (1.14.0)
       jekyll (>= 4.0, >= 3.0)
     jekyll-sass-converter (3.1.0)
       sass-embedded (~> 1.75)
@@ -137,7 +137,7 @@ PLATFORMS
 
 DEPENDENCIES
   jekyll (= 4.4.1)
-  jekyll-polyglot (= 1.9.0)
+  jekyll-polyglot (= 1.14.0)
   jekyll-scholar (= 7.3.0)
   jekyll-sitemap (= 1.4.0)
   minitest (= 5.26.1)
