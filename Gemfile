@@ -9,6 +9,6 @@ gem "jekyll-sitemap", "1.4.0"
 gem "webrick", "1.9.2"
 
 group :test do
-  gem "minitest", "5.26.1"
+  gem "minitest", "6.1.0"
   gem "rake", "13.0.3"
 end
