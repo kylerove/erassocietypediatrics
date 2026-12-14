@@ -1314,8 +1314,33 @@
     renderAll();
   }
 
+  function initShuffleLists() {
+    toArray(document.querySelectorAll("[data-shuffle-list]")).forEach(function (list) {
+      if (list.getAttribute("data-shuffle-enhanced") === "true") {
+        return;
+      }
+      var items = toArray(list.children);
+      if (items.length < 2) {
+        return;
+      }
+      list.setAttribute("data-shuffle-enhanced", "true");
+      for (var i = items.length - 1; i > 0; i -= 1) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var temp = items[i];
+        items[i] = items[j];
+        items[j] = temp;
+      }
+      var fragment = document.createDocumentFragment();
+      items.forEach(function (item) {
+        fragment.appendChild(item);
+      });
+      list.appendChild(fragment);
+    });
+  }
+
   function init() {
     initSitePanels();
+    initShuffleLists();
     uniqueElements(toArray(document.querySelectorAll("[data-local-search], [data-search-root], [data-search-form]"))).forEach(initLocalSearch);
     uniqueElements(toArray(document.querySelectorAll("[data-filter-root], [data-filter-form]"))).forEach(initFilters);
     uniqueElements(toArray(document.querySelectorAll("[data-pathway-filter-root]"))).forEach(initProtocolPathwayFilter);

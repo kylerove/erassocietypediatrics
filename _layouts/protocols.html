@@ -26,7 +26,7 @@ layout: default
       <button class="filter-reset" type="reset" data-filter-reset>{{ translation.clear_filters }}</button>
     </form>
       <p class="filter-status" role="status" aria-live="polite" data-filter-status></p>
-      <div class="card-grid card-grid-three" id="protocol-list" data-filter-list>
+      <div class="card-grid card-grid-three" id="protocol-list" data-filter-list data-shuffle-list>
         {% for protocol in protocols %}
           {% assign localized = protocol.translations[active_language] %}
           {% assign logo_institutions = protocol.eras_institutions | where_exp: "institution", "institution.logo_mark_path or institution.logo_path" %}

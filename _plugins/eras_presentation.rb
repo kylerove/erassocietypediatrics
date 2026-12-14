@@ -254,6 +254,7 @@ module ErasSite
       published.fetch("process_measures", []).sort_by! do |measure|
         [phase_order.fetch(measure["phase_of_care"], 99), measure["process_measure_number"].to_i, measure["process_measure_id"].to_i]
       end
+      interleave_protocols_by_institution!(published.fetch("protocols", []))
       published.fetch("publications", []).sort_by! do |publication|
         [publication["rank"].to_i, publication["eras_id"].to_s]
       end
@@ -272,6 +273,24 @@ module ErasSite
           [1, assignment["term_order"].to_i, assignment["position_order"].to_i, assignment["eras_id"].to_i]
         end
       end
+    end
+
+    def interleave_protocols_by_institution!(protocols)
+      return if protocols.length <= 1
+
+      buckets = protocols.group_by do |protocol|
+        ids = Array(protocol["institution_id"])
+        ids.length > 1 ? [0, 0] : [1, ids.first.to_i]
+      end
+      ordered_groups = buckets.sort_by { |key, _| key }.map do |_, list|
+        list.sort_by { |protocol| protocol["protocol_id"].to_i }
+      end
+      interleaved = []
+      until ordered_groups.empty?
+        ordered_groups.each { |group| interleaved << group.shift unless group.empty? }
+        ordered_groups.reject!(&:empty?)
+      end
+      protocols.replace(interleaved)
     end
 
     def meeting_start_time(value, timezone)
