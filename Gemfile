@@ -10,5 +10,5 @@ gem "webrick", "1.9.2"
 
 group :test do
   gem "minitest", "5.26.1"
-  gem "rake", "13.0.3"
+  gem "rake", "13.4.2"
 end
