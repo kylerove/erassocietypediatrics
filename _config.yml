@@ -133,4 +133,6 @@ exclude:
   - Rakefile
   - README.md
   - THIRD_PARTY_NOTICES.md
+  - .Rprofile
+  - renv/
   - renv.lock

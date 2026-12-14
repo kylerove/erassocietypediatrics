@@ -53,7 +53,10 @@ module Jekyll
           "--output", output_path
         ]
 
-        stdout, stderr, status = Open3.capture3(*command, chdir: site.source)
+        working_directory = [site.source, File.expand_path("..", __dir__)].find do |dir|
+          File.file?(File.join(dir, ".Rprofile"))
+        end || site.source
+        stdout, stderr, status = Open3.capture3(*command, chdir: working_directory)
         unless status.success?
           details = stderr.strip.empty? ? stdout.strip : stderr.strip
           raise Jekyll::Errors::FatalException,
