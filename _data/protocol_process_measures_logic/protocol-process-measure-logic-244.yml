@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 244
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative holding medications: gabapentin 300 mg PO once (consider 600 mg if >50 kg; 7.5 mg/kg
+      if <50 kg), acetaminophen 15 mg/kg PO once (max 1,000 mg), scopolamine 1.5 mg transdermal patch,
+      and aprepitant 40 mg PO (>40 kg) or 1 mg/kg liquid (<40 kg).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

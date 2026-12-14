@@ -1,0 +1,17 @@
+institution_id: 48
+name: "St. Jude Children's Research Hospital"
+organization_type: childrens_hospital
+website: https://www.stjude.org/
+logo_path: assets/images/institutions/st-jude-childrens-research-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/st-jude-childrens-research-hospital-mark.svg
+city: "Memphis"
+region: "Tennessee"
+country: "United States"
+longitude: -90.0427
+latitude: 35.1525
+translations:
+  en:
+    short_name: "St. Jude Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

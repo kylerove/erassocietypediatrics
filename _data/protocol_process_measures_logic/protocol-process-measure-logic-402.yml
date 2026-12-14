@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 402
+translations:
+  en:
+    protocol_process_measure_logic_description: Administer perioperative acetaminophen
+      combined with regional analgesia and general anesthesia to minimize opioid exposure;
+      avoid routine NSAIDs (e.g., ketorolac) in postsurgical neonates due to bleeding
+      concerns (Brindle et al. 2020; Pilkington et al. 2024).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

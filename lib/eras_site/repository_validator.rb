@@ -482,7 +482,11 @@ module ErasSite
 
       institution_names = institutions.filter_map { |institution| institution.data["name"] }
       expected = "#{name} ERAS Protocol"
-      expected += " (#{institution_names.join('; ')})" unless institution_names.empty?
+      if institution_names.length >= 3
+        expected += " (Multicenter)"
+      elsif !institution_names.empty?
+        expected += " (#{institution_names.join('; ')})"
+      end
       if page.data["title"] != expected
         collector.add(page.relative_path, "protocol page title must be `#{expected}`")
       end
@@ -493,7 +497,11 @@ module ErasSite
         short_name || institution.data["name"]
       end
       expected_breadcrumb = "#{name} ERAS Protocol"
-      expected_breadcrumb += " (#{concise_names.join('; ')})" unless concise_names.empty?
+      if concise_names.length >= 3
+        expected_breadcrumb += " (Multicenter)"
+      elsif !concise_names.empty?
+        expected_breadcrumb += " (#{concise_names.join('; ')})"
+      end
       final_breadcrumb = Array(page.data["breadcrumbs"]).last
       if !final_breadcrumb.is_a?(Hash) || final_breadcrumb["title"] != expected_breadcrumb
         collector.add(page.relative_path, "protocol final breadcrumb title must be `#{expected_breadcrumb}`")

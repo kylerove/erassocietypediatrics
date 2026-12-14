@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 270
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      No soaking or swimming for 2 weeks, no sports or excessive exercise for 2 weeks, light exercise
+      permitted at 1 week, and 2-week surgical clinic follow-up.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

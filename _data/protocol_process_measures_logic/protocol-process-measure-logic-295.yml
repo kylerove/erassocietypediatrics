@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 295
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preemptive day-of-surgery analgesia ordered by surgery: acetaminophen (15 mg/kg <40 kg; 650 mg 40–59
+      kg; 1,000 mg >60 kg), gabapentin (15 mg/kg <12 yr/<40 kg; 600 mg 40–59 kg; 900 mg >60 kg), and celecoxib
+      (none ≤19 kg; 100 mg 20–39 kg; 200 mg >40 kg; caution/adjust for renal impairment).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

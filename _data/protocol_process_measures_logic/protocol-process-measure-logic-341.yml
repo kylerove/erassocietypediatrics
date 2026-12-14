@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 341
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Caudal Duramorph 30 mcg/kg (max 2 mg) for all eligible patients; add bilateral quadratus lumborum
+      or rectus sheath blocks (0.2% ropivacaine <30 kg or 0.5% >30 kg plus clonidine 1 mcg/kg per side)
+      if planned incision spans >3 dermatomes or neuraxial block is contraindicated.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,15 @@
+resource_id: 120
+author_id: 
+  - 3
+  - 24
+institution_id:
+  - 37
+file_path: assets/resources/choa/ibd-eras-clinical-guidelines.pdf
+file_type: application/pdf
+author_date: "2017-09-15"
+translations:
+  en:
+    title: "Children's Healthcare of Atlanta — Pediatric IBD ERAS clinical guidelines"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,17 @@
+institution_id: 58
+name: "Cohen Children's Medical Center"
+organization_type: childrens_hospital
+website: https://childrenshospital.northwell.edu/
+logo_path: assets/images/institutions/cohen-childrens-medical-center-lockup.svg
+logo_mark_path: assets/images/institutions/cohen-childrens-medical-center-mark.svg
+city: "New Hyde Park"
+region: "New York"
+country: "United States"
+longitude: -73.7082
+latitude: 40.7524
+translations:
+  en:
+    short_name: "Cohen Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

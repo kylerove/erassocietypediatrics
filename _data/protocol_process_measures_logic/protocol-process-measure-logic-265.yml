@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 265
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Initiate clear liquids immediately in PACU (goal 30 mL prior to floor transfer), then 4 oz water/hour
+      (16 oz q4h) logged hourly by patient and nursing, plus inpatient nutrition consult on POD 0–1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

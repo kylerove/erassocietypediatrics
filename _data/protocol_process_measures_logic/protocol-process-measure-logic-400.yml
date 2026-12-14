@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 400
+translations:
+  en:
+    protocol_process_measure_logic_description: Use goal-directed perioperative fluid
+      management to maintain tissue perfusion while preventing hypovolemia, fluid
+      overload, hyponatremia, and hyperglycemia (Brindle et al. 2020 — Moderate quality
+      / Weak).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

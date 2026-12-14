@@ -1,0 +1,22 @@
+contributor_id: 80
+display_name: "Joseph D. Tobias"
+given_name: "Joseph"
+middle_name: "D."
+family_name: "Tobias"
+credentials: "MD"
+title:
+  - "Chief, Department of Anesthesiology and Pain Medicine"
+  - "Professor of Anesthesiology and Pediatrics"
+institution_id:
+  - 34
+profile_image_path: "assets/images/contributors/joseph-tobias.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.nationwidechildrens.org/find-a-doctor/profiles/joseph-d-tobias"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Tobias+JD%5BAuthor%5D+Nationwide"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

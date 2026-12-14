@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Sedation
-    process_measure_description: Sedation in the immediate postoperative period was given
+    process_measure_description: Administered protocol-defined immediate postoperative sedation or emergence-delirium prophylaxis
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

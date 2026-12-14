@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Early D/C of excess drains
-    process_measure_description: Any excess drains were removed by POD indicated by protocol
+    process_measure_description: Removed surgical drains or catheters within the protocol-specified timeframe
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

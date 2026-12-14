@@ -1,0 +1,16 @@
+resource_id: 161
+author_id:
+  - 77
+  - 78
+  - 80
+institution_id:
+  - 34
+external_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7682613/"
+file_type: text/html
+author_date: "2020-11-18"
+translations:
+  en:
+    title: "Opioid-Sparing Anesthetic Technique for Pediatric Patients Undergoing Adenoidectomy: A Pilot Study (Open-Access Full Text, PMC7682613)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 328
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Gum chewing (1 stick for 60 minutes TID) to promote gut motility and bowel stimulant administered
+      on POD 1 if no bowel movement.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

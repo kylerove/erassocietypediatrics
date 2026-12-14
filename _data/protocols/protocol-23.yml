@@ -1,0 +1,65 @@
+protocol_id: 23
+institution_id:
+- 37
+contraindications: >-
+  Excludes newborns and children <1 year old, cardiac and neonatal ICU patients, patients with cerebral
+  palsy, non-neonatal thoracotomies, acute care surgery (appendectomies, gallstone pancreatitis, traumatic
+  perforations), patients with severe motility disorders/ARM requiring customization, and patients deemed
+  by the surgeon to require individualized care.
+start_date: '2017-08-11'
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 24
+- 3
+anesthesiology_champion_id: []
+resource_id:
+- 120
+- 121
+- 122
+- 158
+publication_id:
+- short2018colorectal
+- short2022ibdtoolkit
+- heiss2018engagement
+translations:
+  en:
+    protocol_name: IBD / GI Surgery
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Ileocecectomy for inflammatory bowel disease (IBD)
+    - Colectomy and proctectomy
+    - J-pouch reconstruction
+    - Stoma closure performed by pediatric general surgery
+    case_identification: >-
+      Older children and adolescents with IBD scheduled for elective colorectal/GI surgery identified
+      during preoperative pediatric surgery clinic evaluation and enrolled onto the dedicated CHOA IBD
+      ERAS order set and patient engagement checklist.
+    description: >-
+      Institutional pediatric inflammatory bowel disease (IBD) and elective GI surgery ERAS clinical guideline,
+      order set, and patient engagement checklist developed at Children's Healthcare of Atlanta (CHOA)
+      and Emory University School of Medicine.
+    included_stakeholders:
+    - Pediatric surgery (surgeon-led) and pediatric surgical advanced practice nurses (APPs)
+    - Pediatric anesthesiology and pain management
+    - Preoperative, PACU, and inpatient floor nursing
+    - Child Life and patient advocates
+    - Psychology, wound/ostomy/continence (WOC) nursing, pharmacy, and physical therapy
+    audit_tools_resources: >-
+      Patient-facing ERAS Goals and Accomplishments daily checklist and dedicated EHR pre- and postoperative
+      IBD ERAS order sets.
+    audit_people: Multidisciplinary surgeon-led ERAS team.
+    audit_reports: >-
+      Early CHOA colorectal/IBD ERAS outcomes were published by Short et al. (2018) and informed the subsequent
+      multicenter ENRICH-US trial.
+    audit_frequency_timing:
+    barriers_continued_challenges: >-
+      Building initial multidisciplinary buy-in across surgical, perioperative, and inpatient services
+      for pediatric GI ERAS adoption.
+    solutions_implemented: >-
+      Secured dedicated partners in anesthesiology and pain management from program launch, created standardized
+      clinical guidelines and EHR order sets, and engaged patients and families directly using the ERAS
+      Lego video and daily Goals and Accomplishments checklist.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

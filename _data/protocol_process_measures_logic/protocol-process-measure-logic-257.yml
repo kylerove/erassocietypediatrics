@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 257
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative and postoperative chemical and mechanical DVT prophylaxis: enoxaparin (40 mg SC for
+      BMI <50; 60 mg SC for BMI ≥50, q12h postoperatively) plus sequential compression devices (SCDs).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

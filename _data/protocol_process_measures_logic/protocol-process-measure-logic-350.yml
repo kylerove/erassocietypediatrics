@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 350
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      No routine IV PCA; scheduled acetaminophen 15 mg/kg IV q6h × 3 doses then PO q6h and IV ketorolac
+      0.5 mg/kg q6h × 3 days (max 15 mg, transitioning to PO ibuprofen 10 mg/kg q6h); oxycodone 0.1 mg/kg
+      PO q4h PRN and IV hydromorphone 5 mcg/kg q2h PRN breakthrough (notify pain service if ≥3 doses in
+      8 hours).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

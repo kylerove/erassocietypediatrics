@@ -1,0 +1,22 @@
+contributor_id: 75
+display_name: "Daniel K. Low"
+given_name: "Daniel"
+middle_name: "K."
+family_name: "Low"
+credentials: "MD"
+title:
+  - "Associate Professor, Anesthesiology and Pain Medicine"
+  - "Attending Pediatric Anesthesiologist"
+institution_id:
+  - 30
+profile_image_path: "assets/images/contributors/daniel-low.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.seattlechildrens.org/directory/daniel-king-wai-low/"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Low+DK%5BAuthor%5D+Seattle"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

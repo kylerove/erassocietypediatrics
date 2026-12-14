@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 351
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Reduced postoperative D5-LR maintenance (<2 yr full; 2–13 yr 2/3; >13 yr 1/2 maintenance) with gentle
+      10 mL/kg LR boluses only if oliguric; saline-lock IV and discontinue maintenance fluids within 24
+      hours of surgery on POD 1 (unless ileostomy).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 249
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled acetaminophen 15 mg/kg PO q6h (max 1,000 mg), ibuprofen 10 mg/kg PO (max 800 mg), and
+      gabapentin 300 mg PO BID (5 mg/kg if <50 kg); optional diazepam 0.05 mg/kg PO q6h (max 2 mg) PRN
+      muscle spasm/chest tightness; oxycodone 0.1 mg/kg PO q4h (max 10 mg) PRN severe pain.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

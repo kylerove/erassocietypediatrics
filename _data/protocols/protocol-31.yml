@@ -1,0 +1,82 @@
+protocol_id: 31
+institution_id:
+- 13
+contraindications: Excluded preterm infants <32 weeks gestational age, infants older
+  than 28 days of life at operation, physiologically unstable neonates, and neonates
+  with major life-limiting comorbidities (Pilkington et al. 2024).
+start_date: '2021-05-17'
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 30
+- 22
+anesthesiology_champion_id:
+- 82
+resource_id:
+- 162
+- 163
+- 164
+publication_id:
+- pilkington2024nicu
+- brindle2020neonatalintestinal
+- pilkington2024neonatal
+- pentz2025neonatalimpl
+- pilkington2024neonatalpain
+- pentz2025nonpharmpain
+translations:
+  en:
+    protocol_name: NICU Intestinal Surgery
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Neonatal laparotomy for intestinal resection in a closed NICU (term and near-term
+      neonates ≥32 weeks gestational age and <28 days of life)
+    - Congenital intestinal atresia or web repair
+    - Neonatal anorectal malformation abdominal/intestinal operations
+    - Segmental volvulus and related neonatal intestinal surgical diagnoses
+    case_identification: Prospective closed-NICU enrollment of eligible surgical neonates
+      (<28 days of life, ≥32 weeks gestational age) undergoing laparotomy for intestinal
+      resection at Alberta Children's Hospital (Calgary, Canada), identified collaboratively
+      by pediatric surgery, neonatology, and NICU nursing.
+    description: Closed-NICU neonatal intestinal surgery ERAS implementation protocol
+      developed at Alberta Children's Hospital / University of Calgary by Mercedes
+      Pilkington, Mary E. Brindle, and multidisciplinary colleagues (Pilkington et
+      al., Journal of Pediatric Surgery 2024; Pentz et al. 2025), operationalizing
+      the ERAS® Society Consensus Guidelines for Perioperative Care in Neonatal Intestinal
+      Surgery (Brindle et al., World Journal of Surgery 2020) and subsequent neonatal
+      ERAS pain guidelines (Pilkington et al. 2024; Pentz et al. 2025). Prospective
+      light-touch implementation demonstrated 73% pooled adherence across 13 audited
+      recommendations with reduced opioid use, zero surgical site infections, and
+      zero mortality.
+    included_stakeholders:
+    - Pediatric general surgeons and surgical ERAS guideline champions
+    - Neonatologists and closed-NICU clinical team
+    - Pediatric anesthesiologists
+    - NICU registered nurses and bedside nursing champions
+    - Parents and caregivers (integrated into hands-on bedside care and discharge
+      readiness)
+    audit_tools_resources: Structured chart review auditing adherence across 13 core
+      neonatal ERAS recommendations alongside multi-methods healthcare professional
+      implementation evaluation (PARIHS framework semi-structured interviews and surveys;
+      Pentz et al. 2025).
+    audit_people: Multidisciplinary pediatric surgery, neonatology, pediatric anesthesiology,
+      and NICU nursing guideline champions and research team.
+    audit_reports: 'Element-by-element adherence reporting (0–100% range; 73% pooled
+      adherence) alongside 30-day clinical outcomes: NICU LOS (median 16 d), hospital
+      LOS (median 20 d), ventilator days (median 2.5 d), opioid utilization, SSI (0%),
+      re-intubation, readmission, reoperation, and mortality (0%).'
+    audit_frequency_timing: Prospective per-patient chart audit through 30 days post-discharge
+      plus iterative qualitative stakeholder feedback cycles.
+    barriers_continued_challenges: Variable element-level compliance (0–100%) under
+      light-touch implementation—particularly maintaining strict neonatal normothermia,
+      limiting opioids, and achieving early enteral feeding—alongside documentation
+      challenges in measuring adherence across handoffs between NICU and operating
+      room teams.
+    solutions_implemented: 'Identified and deployed top stakeholder-endorsed facilitation
+      strategies from the multi-methods evaluation (Pentz et al. 2025): designated
+      multidisciplinary guideline champions across surgery, anesthesia, neonatology,
+      and NICU nursing; structured pre- and postoperative multidisciplinary huddles
+      with checklists; targeted clinical reminders and staff education; and feedback
+      of adherence/outcome results to drive buy-in and parental engagement.'
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

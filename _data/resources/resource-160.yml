@@ -1,0 +1,15 @@
+resource_id: 160
+author_id:
+  - 36
+  - 74
+institution_id:
+  - 30
+external_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551114/"
+file_type: text/html
+author_date: "2026-10-01"
+translations:
+  en:
+    title: "Perspectives in Pediatric Ambulatory Anesthesia: Part 2 — One Center's 15-Year Experience (Open-Access Full Text, PMC13551114)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

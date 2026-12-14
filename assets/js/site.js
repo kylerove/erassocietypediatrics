@@ -609,10 +609,717 @@
     applyFilters();
   }
 
+  function initProtocolPathwayFilter(root) {
+    if (!root || root.getAttribute("data-pathway-enhanced") === "true") {
+      return;
+    }
+    var tabs = toArray(root.querySelectorAll("[data-pathway-phase]"));
+    var rows = toArray(root.querySelectorAll("[data-phase-row]"));
+    if (!tabs.length || !rows.length) {
+      return;
+    }
+    root.setAttribute("data-pathway-enhanced", "true");
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var selected = tab.getAttribute("data-pathway-phase") || "all";
+        tabs.forEach(function (btn) {
+          var active = btn === tab;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        rows.forEach(function (row) {
+          var match = selected === "all" || row.getAttribute("data-phase-row") === selected;
+          row.hidden = !match;
+        });
+      });
+    });
+  }
+
+  function initProtocolCompare(root) {
+    if (!root || root.getAttribute("data-compare-enhanced") === "true") {
+      return;
+    }
+    var dataNode = document.getElementById("protocol-compare-data");
+    if (!dataNode) {
+      return;
+    }
+    var payload;
+    try {
+      payload = JSON.parse(dataNode.textContent || "{}");
+    } catch (error) {
+      return;
+    }
+    var protocols = Array.isArray(payload.protocols) ? payload.protocols : [];
+    var processMeasures = Array.isArray(payload.process_measures) ? payload.process_measures : [];
+    var phases = Array.isArray(payload.phases) ? payload.phases : [];
+    var i18n = payload.i18n || {};
+    if (!protocols.length) {
+      return;
+    }
+    root.setAttribute("data-compare-enhanced", "true");
+
+    var byId = {};
+    protocols.forEach(function (protocol) {
+      var map = {};
+      (protocol.measures || []).forEach(function (item) {
+        var key = String(item.pm_id);
+        if (!map[key]) { map[key] = []; }
+        map[key].push(item);
+      });
+      protocol._measureMap = map;
+      byId[String(protocol.id)] = protocol;
+    });
+
+    var specialties = [];
+    protocols.forEach(function (protocol) {
+      if (protocol.specialty && specialties.indexOf(protocol.specialty) === -1) {
+        specialties.push(protocol.specialty);
+      }
+    });
+    specialties.sort(function (a, b) { return a.localeCompare(b); });
+
+    function initialSlots() {
+      var params = new window.URLSearchParams(window.location.search);
+      var rawParam = params.get("protocols") || params.get("p") || "";
+      var requested = rawParam.split(",").map(function (part) { return part.trim(); }).filter(function (id) {
+        return id && Object.prototype.hasOwnProperty.call(byId, id);
+      });
+      var unique = [];
+      requested.forEach(function (id) {
+        if (unique.indexOf(id) === -1 && unique.length < 3) {
+          unique.push(id);
+        }
+      });
+
+      if (unique.length === 1) {
+        var anchor = byId[unique[0]];
+        var peers = protocols.filter(function (candidate) {
+          return String(candidate.id) !== unique[0] && candidate.specialty === anchor.specialty;
+        }).sort(function (a, b) {
+          return (b.is_multicenter ? 1 : 0) - (a.is_multicenter ? 1 : 0) || (b.measure_count - a.measure_count);
+        });
+        peers.slice(0, 2).forEach(function (peer) {
+          unique.push(String(peer.id));
+        });
+      } else if (unique.length === 0) {
+        var defaults = ["8", "18", "16"].filter(function (id) {
+          return Object.prototype.hasOwnProperty.call(byId, id);
+        });
+        if (defaults.length >= 2) {
+          unique = defaults;
+        } else {
+          unique = protocols.slice(0, 3).map(function (p) { return String(p.id); });
+        }
+      }
+
+      return [unique[0] || "", unique[1] || "", unique[2] || ""];
+    }
+
+    var state = {
+      slots: initialSlots(),
+      specialty: "all",
+      phase: "all",
+      highlightDiffs: true,
+      diffOnly: false
+    };
+
+    var countNode = root.querySelector("[data-compare-count]");
+    var specialtiesNode = root.querySelector("[data-compare-specialties]");
+    var slotNodes = toArray(root.querySelectorAll("[data-compare-slot]"));
+    var phasesNode = root.querySelector("[data-compare-phases]");
+    var legendNode = root.querySelector("[data-compare-legend]");
+    var highlightInput = root.querySelector("[data-compare-highlight]");
+    var diffOnlyInput = root.querySelector("[data-compare-diff-only]");
+    var copyBtn = root.querySelector("[data-compare-copy]");
+    var printBtn = root.querySelector("[data-compare-print]");
+    var matrixTable = root.querySelector("[data-compare-matrix]");
+    var theadNode = root.querySelector("[data-compare-thead]");
+    var tbodyNode = root.querySelector("[data-compare-tbody]");
+    var emptyNode = root.querySelector("[data-compare-empty]");
+    var metaAccordion = root.querySelector("[data-compare-meta-accordion]");
+    var metaTbody = root.querySelector("[data-compare-meta-tbody]");
+
+    function activeSlotEntries() {
+      var list = [];
+      state.slots.forEach(function (id, slotIndex) {
+        if (id && byId[id]) {
+          list.push({ slotIndex: slotIndex, protocol: byId[id] });
+        }
+      });
+      return list;
+    }
+
+    function syncUrl() {
+      if (!window.history || typeof window.history.replaceState !== "function") {
+        return;
+      }
+      var ids = state.slots.filter(Boolean);
+      var nextUrl = new window.URL(window.location.href);
+      if (ids.length) {
+        nextUrl.searchParams.set("protocols", ids.join(","));
+      } else {
+        nextUrl.searchParams.delete("protocols");
+      }
+      window.history.replaceState({}, "", nextUrl.pathname + nextUrl.search + nextUrl.hash);
+    }
+
+    function shortInstitutionLabel(protocol) {
+      if (protocol.is_multicenter) {
+        return (i18n.multicenter || "Multicenter") + " (" + protocol.institution_count + " sites)";
+      }
+      if (protocol.institutions && protocol.institutions.length) {
+        return protocol.institutions[0].short_name || protocol.institutions[0].name;
+      }
+      return "";
+    }
+
+    function fullInstitutionSummary(protocol) {
+      if (protocol.is_multicenter) {
+        return (i18n.multicenter || "Multicenter") + " (" + protocol.institution_count + " " + String(i18n.institutions || "institutions").toLowerCase() + ")";
+      }
+      if (protocol.institutions && protocol.institutions.length) {
+        return protocol.institutions[0].name;
+      }
+      return "";
+    }
+
+    function createEl(tag, className, text) {
+      var el = document.createElement(tag);
+      if (className) { el.className = className; }
+      if (text != null) { el.textContent = text; }
+      return el;
+    }
+
+    function renderSpecialties() {
+      var frag = document.createDocumentFragment();
+      var allBtn = createEl("button", "compare-pill" + (state.specialty === "all" ? " is-active" : ""), i18n.all_specialties || "All specialties");
+      allBtn.type = "button";
+      allBtn.setAttribute("aria-pressed", state.specialty === "all" ? "true" : "false");
+      allBtn.addEventListener("click", function () {
+        state.specialty = "all";
+        renderSpecialties();
+        renderSlots();
+      });
+      frag.appendChild(allBtn);
+
+      specialties.forEach(function (spec) {
+        var isActive = state.specialty === spec;
+        var btn = createEl("button", "compare-pill" + (isActive ? " is-active" : ""), spec);
+        btn.type = "button";
+        btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        btn.addEventListener("click", function () {
+          state.specialty = spec;
+          renderSpecialties();
+          renderSlots();
+        });
+        frag.appendChild(btn);
+      });
+      specialtiesNode.replaceChildren(frag);
+    }
+
+    function renderSlots() {
+      var activeCount = state.slots.filter(Boolean).length;
+      if (countNode) {
+        countNode.textContent = "Comparing " + activeCount + " of 3 protocols";
+      }
+
+      var filteredProtocols = state.specialty === "all"
+        ? protocols
+        : protocols.filter(function (p) { return p.specialty === state.specialty; });
+
+      slotNodes.forEach(function (slotEl, idx) {
+        var currentId = state.slots[idx];
+        var protocol = currentId ? byId[currentId] : null;
+        slotEl.classList.toggle("is-empty", !protocol);
+        var frag = document.createDocumentFragment();
+
+        var headRow = createEl("div", "compare-slot-head");
+        var label = createEl("label", "compare-slot-label", "Protocol " + (idx + 1));
+        var selectId = "compare-slot-select-" + (idx + 1);
+        label.setAttribute("for", selectId);
+        headRow.appendChild(label);
+
+        if (protocol) {
+          var clearBtn = createEl("button", "compare-slot-clear");
+          clearBtn.type = "button";
+          clearBtn.setAttribute("aria-label", "Remove Protocol " + (idx + 1));
+          clearBtn.title = "Clear slot";
+          var clearIcon = createEl("i", "fa-solid fa-xmark");
+          clearIcon.setAttribute("aria-hidden", "true");
+          clearBtn.appendChild(clearIcon);
+          clearBtn.addEventListener("click", function () {
+            state.slots[idx] = "";
+            syncUrl();
+            renderAll();
+          });
+          headRow.appendChild(clearBtn);
+        }
+        frag.appendChild(headRow);
+
+        var select = createEl("select", "compare-slot-select");
+        select.id = selectId;
+        var blankOpt = document.createElement("option");
+        blankOpt.value = "";
+        blankOpt.textContent = protocol ? "— Clear slot —" : "+ Add a protocol to compare…";
+        select.appendChild(blankOpt);
+
+        var optionPool = filteredProtocols.slice();
+        if (protocol && optionPool.indexOf(protocol) === -1) {
+          optionPool.unshift(protocol);
+        }
+        optionPool.slice().sort(function (a, b) {
+          return a.specialty.localeCompare(b.specialty) || a.name.localeCompare(b.name);
+        }).forEach(function (candidate) {
+          var opt = document.createElement("option");
+          opt.value = String(candidate.id);
+          opt.textContent = candidate.name + " — " + shortInstitutionLabel(candidate);
+          if (String(candidate.id) === currentId) {
+            opt.selected = true;
+          }
+          select.appendChild(opt);
+        });
+
+        select.addEventListener("change", function () {
+          var chosen = select.value;
+          if (chosen) {
+            var existingIdx = state.slots.indexOf(chosen);
+            if (existingIdx !== -1 && existingIdx !== idx) {
+              state.slots[existingIdx] = state.slots[idx];
+            }
+          }
+          state.slots[idx] = chosen;
+          syncUrl();
+          renderAll();
+        });
+        frag.appendChild(select);
+
+        if (protocol) {
+          var metaWrap = createEl("div", "compare-slot-summary");
+          var firstInst = protocol.institutions && protocol.institutions[0];
+          if (!protocol.is_multicenter && firstInst && firstInst.logo_url) {
+            var mark = document.createElement("img");
+            mark.src = firstInst.logo_url;
+            mark.alt = "";
+            mark.width = 20;
+            mark.height = 20;
+            mark.className = "compare-slot-mark";
+            metaWrap.appendChild(mark);
+          } else if (protocol.is_multicenter) {
+            metaWrap.appendChild(createEl("span", "compare-slot-multi-badge", protocol.institution_count + " sites"));
+          }
+          var parts = [
+            fullInstitutionSummary(protocol),
+            protocol.specialty,
+            protocol.assignment_label,
+            protocol.measure_count + " elements"
+          ].filter(Boolean);
+          metaWrap.appendChild(createEl("span", "compare-slot-sub", parts.join(" · ")));
+          frag.appendChild(metaWrap);
+        } else {
+          frag.appendChild(createEl("p", "compare-slot-hint", "Choose any protocol above to align its elements side by side."));
+        }
+
+        slotEl.replaceChildren(frag);
+      });
+    }
+
+    function buildRowsForSelected(entries) {
+      var phaseBuckets = {};
+      var phaseCounts = {};
+      var totalCount = 0;
+      var sharedAll = 0;
+      var sharedTwo = 0;
+      var uniqueOne = 0;
+
+      phases.forEach(function (p) {
+        phaseBuckets[p.key] = [];
+        phaseCounts[p.key] = 0;
+      });
+
+      processMeasures.forEach(function (pm) {
+        var key = String(pm.id);
+        var cells = entries.map(function (entry) {
+          return entry.protocol._measureMap[key] || [];
+        });
+        var presentCount = cells.filter(function (arr) { return arr.length > 0; }).length;
+        if (presentCount === 0) {
+          return;
+        }
+        var differs = entries.length > 1 && presentCount < entries.length;
+        totalCount += 1;
+        if (presentCount === entries.length) {
+          sharedAll += 1;
+        } else if (entries.length === 3 && presentCount === 2) {
+          sharedTwo += 1;
+        } else {
+          uniqueOne += 1;
+        }
+
+        var bucketKey = Object.prototype.hasOwnProperty.call(phaseBuckets, pm.phase) ? pm.phase : "postop";
+        phaseCounts[bucketKey] += 1;
+        phaseBuckets[bucketKey].push({
+          pm: pm,
+          cells: cells,
+          presentCount: presentCount,
+          differs: differs
+        });
+      });
+
+      return {
+        phaseBuckets: phaseBuckets,
+        phaseCounts: phaseCounts,
+        totalCount: totalCount,
+        sharedAll: sharedAll,
+        sharedTwo: sharedTwo,
+        uniqueOne: uniqueOne
+      };
+    }
+
+    function renderPhasePillsAndLegend(entries, summary) {
+      var frag = document.createDocumentFragment();
+      var allBtn = createEl("button", "compare-phase-pill" + (state.phase === "all" ? " is-active" : ""), (i18n.all_phases || "All phases") + " (" + summary.totalCount + ")");
+      allBtn.type = "button";
+      allBtn.setAttribute("aria-pressed", state.phase === "all" ? "true" : "false");
+      allBtn.addEventListener("click", function () {
+        state.phase = "all";
+        renderMatrixAndMeta();
+      });
+      frag.appendChild(allBtn);
+
+      phases.forEach(function (phase) {
+        var count = summary.phaseCounts[phase.key] || 0;
+        if (count === 0) { return; }
+        var isActive = state.phase === phase.key;
+        var btn = createEl("button", "compare-phase-pill compare-phase-pill--" + phase.key + (isActive ? " is-active" : ""), phase.label + " (" + count + ")");
+        btn.type = "button";
+        btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        btn.addEventListener("click", function () {
+          state.phase = phase.key;
+          renderMatrixAndMeta();
+        });
+        frag.appendChild(btn);
+      });
+      phasesNode.replaceChildren(frag);
+
+      if (legendNode) {
+        if (entries.length === 3) {
+          legendNode.textContent = summary.sharedAll + " shared across all 3 · " + summary.sharedTwo + " in 2 protocols · " + summary.uniqueOne + " unique to 1";
+        } else if (entries.length === 2) {
+          legendNode.textContent = summary.sharedAll + " shared by both · " + summary.uniqueOne + " unique to 1";
+        } else if (entries.length === 1) {
+          legendNode.textContent = summary.totalCount + " canonical elements — select a 2nd or 3rd protocol above to compare";
+        } else {
+          legendNode.textContent = "Select up to 3 protocols above to begin comparing";
+        }
+      }
+    }
+
+    function buildInstitutionsCell(protocol) {
+      var td = createEl("td", "compare-inst-subcell");
+      var insts = protocol.institutions || [];
+      if (!insts.length) {
+        td.textContent = i18n.not_listed || "Not listed";
+        return td;
+      }
+      if (!protocol.is_multicenter) {
+        var inst = insts[0];
+        var wrap = createEl("div", "compare-inst-single");
+        if (inst.logo_url) {
+          var img = document.createElement("img");
+          img.src = inst.logo_url;
+          img.alt = "";
+          img.width = 20;
+          img.height = 20;
+          img.loading = "lazy";
+          wrap.appendChild(img);
+        }
+        wrap.appendChild(createEl("span", "", inst.name));
+        td.appendChild(wrap);
+        return td;
+      }
+
+      var strip = createEl("div", "compare-inst-marks-strip");
+      var maxVisible = 8;
+      var visible = insts.slice(0, maxVisible);
+      var remaining = insts.slice(maxVisible);
+      visible.forEach(function (inst) {
+        var badge = createEl("span", "compare-inst-mark-badge");
+        badge.title = inst.name;
+        if (inst.logo_url) {
+          var img = document.createElement("img");
+          img.src = inst.logo_url;
+          img.alt = inst.short_name || inst.name;
+          img.width = 18;
+          img.height = 18;
+          img.loading = "lazy";
+          badge.appendChild(img);
+        } else {
+          badge.textContent = (inst.short_name || inst.name).slice(0, 4);
+        }
+        strip.appendChild(badge);
+      });
+      if (remaining.length > 0) {
+        var more = createEl("span", "compare-inst-more-chip", "+" + remaining.length);
+        more.title = remaining.map(function (i) { return i.name; }).join(", ");
+        strip.appendChild(more);
+      }
+      td.appendChild(strip);
+      return td;
+    }
+
+    function renderMatrixAndMeta() {
+      var entries = activeSlotEntries();
+      var summary = buildRowsForSelected(entries);
+      if (state.phase !== "all" && !(summary.phaseCounts[state.phase] > 0)) {
+        state.phase = "all";
+      }
+      renderPhasePillsAndLegend(entries, summary);
+
+      matrixTable.classList.toggle("compare-highlight-diffs", state.highlightDiffs);
+      matrixTable.setAttribute("data-col-count", String(entries.length));
+
+      if (entries.length === 0) {
+        theadNode.replaceChildren();
+        tbodyNode.replaceChildren();
+        metaTbody.replaceChildren();
+        metaAccordion.hidden = true;
+        emptyNode.hidden = false;
+        emptyNode.textContent = "Select at least one protocol above to view and compare pathway elements.";
+        return;
+      }
+
+      metaAccordion.hidden = false;
+      emptyNode.hidden = true;
+
+      // Build THEAD (Row 1: Protocol Columns; Row 2: Institutions Subheader)
+      var theadFrag = document.createDocumentFragment();
+      var headerRow = document.createElement("tr");
+      headerRow.className = "compare-head-row";
+      var thMeasure = createEl("th", "compare-col-label", i18n.process_measure || "Process measure");
+      thMeasure.scope = "col";
+      headerRow.appendChild(thMeasure);
+
+      entries.forEach(function (entry) {
+        var p = entry.protocol;
+        var th = createEl("th", "compare-col-protocol compare-col-protocol--" + (entry.slotIndex + 1));
+        th.scope = "col";
+        th.appendChild(createEl("span", "compare-col-inst-eyebrow", shortInstitutionLabel(p)));
+        var link = createEl("a", "compare-col-title", p.name);
+        link.href = p.url;
+        th.appendChild(link);
+        headerRow.appendChild(th);
+      });
+      theadFrag.appendChild(headerRow);
+
+      var instRow = document.createElement("tr");
+      instRow.className = "compare-inst-subrow";
+      var thInst = createEl("th", "compare-inst-sublabel", i18n.institutions || "Institutions");
+      thInst.scope = "row";
+      instRow.appendChild(thInst);
+      entries.forEach(function (entry) {
+        instRow.appendChild(buildInstitutionsCell(entry.protocol));
+      });
+      theadFrag.appendChild(instRow);
+      theadNode.replaceChildren(theadFrag);
+
+      // Build TBODY grouped by Phase
+      var tbodyFrag = document.createDocumentFragment();
+      var renderedRows = 0;
+
+      phases.forEach(function (phase) {
+        if (state.phase !== "all" && state.phase !== phase.key) {
+          return;
+        }
+        var rows = (summary.phaseBuckets[phase.key] || []).filter(function (row) {
+          return !state.diffOnly || row.differs;
+        });
+        if (!rows.length) {
+          return;
+        }
+
+        var groupTr = createEl("tr", "compare-phase-group-row compare-phase-group-row--" + phase.key);
+        var groupTh = document.createElement("th");
+        groupTh.colSpan = entries.length + 1;
+        groupTh.scope = "colgroup";
+        var groupWrap = createEl("div", "compare-phase-group-inner");
+        groupWrap.appendChild(createEl("span", "compare-phase-group-title", phase.label));
+        groupWrap.appendChild(createEl("span", "compare-phase-group-count", String(rows.length)));
+        groupTh.appendChild(groupWrap);
+        groupTr.appendChild(groupTh);
+        tbodyFrag.appendChild(groupTr);
+
+        rows.forEach(function (row) {
+          renderedRows += 1;
+          var tr = createEl("tr", "compare-measure-row" + (row.differs ? " is-diff" : " is-shared"));
+          var th = createEl("th", "compare-measure-cell");
+          th.scope = "row";
+          var titleLine = createEl("div", "compare-measure-title-line");
+          titleLine.appendChild(createEl("strong", "compare-measure-label", row.pm.label));
+          if (row.differs) {
+            titleLine.appendChild(createEl("span", "compare-diff-pill", i18n.differs || "Differs"));
+          }
+          th.appendChild(titleLine);
+          if (row.pm.description) {
+            th.appendChild(createEl("span", "compare-measure-desc", row.pm.description));
+          }
+          tr.appendChild(th);
+
+          row.cells.forEach(function (items) {
+            if (!items.length) {
+              var emptyTd = createEl("td", "compare-spec-cell is-absent");
+              emptyTd.appendChild(createEl("span", "compare-absent-label", "— " + (i18n.not_included || "Not included")));
+              tr.appendChild(emptyTd);
+              return;
+            }
+            var td = createEl("td", "compare-spec-cell is-present");
+            items.forEach(function (item, itemIdx) {
+              var block = createEl("div", "compare-spec-item" + (itemIdx > 0 ? " compare-spec-item--extra" : ""));
+              var check = createEl("span", "compare-check-dot", "✓");
+              check.setAttribute("aria-hidden", "true");
+              block.appendChild(check);
+              block.appendChild(createEl("span", "compare-spec-text", item.logic || row.pm.description || "Included"));
+              td.appendChild(block);
+            });
+            tr.appendChild(td);
+          });
+          tbodyFrag.appendChild(tr);
+        });
+      });
+
+      tbodyNode.replaceChildren(tbodyFrag);
+      if (renderedRows === 0) {
+        emptyNode.hidden = false;
+        emptyNode.textContent = state.diffOnly
+          ? "All visible process measures are shared across the selected protocols. Turn off “Differences only” to view every element."
+          : "No process measures available for the selected filter.";
+      }
+
+      // Build Collapsible Metadata & Resources Table (aligned to same columns)
+      var metaFrag = document.createDocumentFragment();
+      function addMetaRow(labelText, cellBuilder) {
+        var tr = document.createElement("tr");
+        var th = createEl("th", "compare-meta-label", labelText);
+        th.scope = "row";
+        tr.appendChild(th);
+        entries.forEach(function (entry) {
+          var td = createEl("td", "compare-meta-cell");
+          cellBuilder(td, entry.protocol);
+          tr.appendChild(td);
+        });
+        metaFrag.appendChild(tr);
+      }
+
+      addMetaRow(i18n.assignment_model || "Assignment model", function (td, p) {
+        td.appendChild(createEl("span", "pd-pill pd-pill--assignment", p.assignment_label || i18n.not_listed || "Not listed"));
+      });
+
+      addMetaRow((i18n.start_date || "Start date") + " / " + (i18n.last_revision_date || "Last revision"), function (td, p) {
+        td.textContent = (p.start_date || "—") + " / " + (p.last_revision_date || "—");
+      });
+
+      addMetaRow(i18n.included_procedures || "Included procedures", function (td, p) {
+        if (p.included_procedures && p.included_procedures.length) {
+          var ul = createEl("ul", "compare-meta-list");
+          p.included_procedures.forEach(function (proc) {
+            ul.appendChild(createEl("li", "", proc));
+          });
+          td.appendChild(ul);
+        } else {
+          td.appendChild(createEl("span", "pd-muted", i18n.not_listed || "Not listed"));
+        }
+      });
+
+      addMetaRow(i18n.contraindications || "Contraindications", function (td, p) {
+        td.textContent = p.contraindications || (i18n.not_listed || "Not listed");
+      });
+
+      addMetaRow(i18n.protocol_resources || "Resources", function (td, p) {
+        if (p.resources && p.resources.length) {
+          var ul = createEl("ul", "compare-resource-list");
+          p.resources.forEach(function (res) {
+            var li = document.createElement("li");
+            var icon = createEl("i", (res.icon || "fa-solid fa-file") + " fa-fw resource-inline-icon resource-inline-icon--" + (res.kind || "file"));
+            icon.setAttribute("aria-hidden", "true");
+            li.appendChild(icon);
+            var a = document.createElement("a");
+            a.href = res.url;
+            a.textContent = res.title;
+            if (res.is_external) { a.rel = "external"; }
+            li.appendChild(a);
+            ul.appendChild(li);
+          });
+          td.appendChild(ul);
+        } else {
+          td.appendChild(createEl("span", "pd-muted", i18n.not_listed || "Not listed"));
+        }
+      });
+
+      addMetaRow("", function (td, p) {
+        var btn = createEl("a", "button button-outline button-small compare-view-link");
+        btn.href = p.url;
+        btn.textContent = (i18n.view_full_protocol || "View full protocol") + " ";
+        var arrow = createEl("i", "fa-solid fa-arrow-right");
+        arrow.setAttribute("aria-hidden", "true");
+        btn.appendChild(arrow);
+        td.appendChild(btn);
+      });
+
+      metaTbody.replaceChildren(metaFrag);
+    }
+
+    function renderAll() {
+      renderSpecialties();
+      renderSlots();
+      renderMatrixAndMeta();
+    }
+
+    if (highlightInput) {
+      highlightInput.addEventListener("change", function () {
+        state.highlightDiffs = !!highlightInput.checked;
+        matrixTable.classList.toggle("compare-highlight-diffs", state.highlightDiffs);
+      });
+    }
+    if (diffOnlyInput) {
+      diffOnlyInput.addEventListener("change", function () {
+        state.diffOnly = !!diffOnlyInput.checked;
+        renderMatrixAndMeta();
+      });
+    }
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        syncUrl();
+        var original = copyBtn.textContent;
+        var finish = function (msg) {
+          copyBtn.textContent = msg;
+          window.setTimeout(function () { copyBtn.textContent = original; }, 1600);
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(window.location.href).then(function () {
+            finish("Link copied!");
+          }).catch(function () {
+            finish("URL updated");
+          });
+        } else {
+          finish("URL updated");
+        }
+      });
+    }
+    if (printBtn) {
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+    }
+
+    renderAll();
+  }
+
   function init() {
     initSitePanels();
     uniqueElements(toArray(document.querySelectorAll("[data-local-search], [data-search-root], [data-search-form]"))).forEach(initLocalSearch);
     uniqueElements(toArray(document.querySelectorAll("[data-filter-root], [data-filter-form]"))).forEach(initFilters);
+    uniqueElements(toArray(document.querySelectorAll("[data-pathway-filter-root]"))).forEach(initProtocolPathwayFilter);
+    uniqueElements(toArray(document.querySelectorAll("[data-protocol-compare]"))).forEach(initProtocolCompare);
   }
 
   if (document.readyState === "loading") {

@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 342
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Opioid-free intraoperative induction and maintenance (propofol 1–2 mg/kg, ketamine 0.5 mg/kg induction
+      + 0.2 mg/kg/hr maintenance stopped 45–60 min before emergence, sevoflurane or propofol TIVA for
+      high PONV risk); rescue IV hydromorphone or morphine permitted upon emergence/extubation.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

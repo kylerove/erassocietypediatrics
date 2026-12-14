@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 226
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative optimization of medical comorbidities, anemia, and nutritional status prior to elective
+      GI surgery (Table 2: Optimize medical comorbidities).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

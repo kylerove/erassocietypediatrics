@@ -1,0 +1,17 @@
+institution_id: 45
+name: "John R. Oishei Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.ochbuffalo.org/
+logo_path: assets/images/institutions/john-r-oishei-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/john-r-oishei-childrens-hospital-mark.svg
+city: "Buffalo"
+region: "New York"
+country: "United States"
+longitude: -78.8673
+latitude: 42.9001
+translations:
+  en:
+    short_name: "Oishei Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

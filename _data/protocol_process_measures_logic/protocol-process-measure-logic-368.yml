@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 368
+translations:
+  en:
+    protocol_process_measure_logic_description: Preemptive oral acetaminophen administered
+      preoperatively per ambulatory surgery center ERP instructions.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

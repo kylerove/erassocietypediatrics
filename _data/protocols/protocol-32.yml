@@ -1,0 +1,87 @@
+protocol_id: 32
+institution_id:
+- 25
+contraindications: Non-operative management cases (e.g., delayed appendiceal phlegmon/abscess
+  managed initially with antibiotics and interval appendectomy) follow separate non-operative
+  protocols; postoperative TPN, imaging, and percutaneous drainage follow explicit
+  severity-stratified criteria rather than routine use.
+start_date: '2015-05-01'
+last_revision_date:
+assignment_model: opt-out
+surgery_champion_id:
+- 29
+- 31
+anesthesiology_champion_id:
+- 83
+resource_id: []
+publication_id:
+- yousef2017appendicitis
+- yousef2018riskstrat
+- yousef2018tpn
+- shbat2014gangrenous
+- ferreira2024appendicitised
+- cipolla2026quebeceras
+- emil2026appendectomyguideline
+translations:
+  en:
+    protocol_name: Appendicitis & Appendectomy
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Laparoscopic appendectomy for simple (uncomplicated) acute pediatric appendicitis
+    - Laparoscopic appendectomy for gangrenous nonperforated pediatric appendicitis
+      (abridged postoperative antibiotic pathway)
+    - Laparoscopic appendectomy for perforated pediatric appendicitis (4-grade severity-stratified
+      clinical pathway / Pediatric Appendicitis Grade [PAG])
+    case_identification: Service-wide standardized pediatric surgery clinical pathway
+      applied to all children presenting with acute appendicitis undergoing appendectomy
+      at The Montreal Children's Hospital (McGill University Health Centre), integrated
+      with the hospital's provincially supported Quebec pediatric ERAS program and
+      stratified prospectively at operation by disease severity grade.
+    description: Longstanding, prospectively validated pediatric appendicitis and
+      appendectomy clinical pathway from The Montreal Children's Hospital (Harvey
+      E. Beardmore Division of Pediatric Surgery, McGill University Health Centre),
+      led by Sherif Emil, Julia Ferreira, Gianluca Bertolizio, and the Quebec pediatric
+      ERAS working group (Shbat et al. 2014; Yousef et al. 2017, 2018; Ferreira et
+      al. 2024; Cipolla et al. 2026) and culminating in the 2026 ERAS® Society Guideline
+      Recommendations for Pediatric Appendectomy (Emil et al., World Journal of Surgery
+      2026). Full pathway standardization significantly reduced postoperative intra-abdominal
+      abscesses (17.4% to 9.8%, p = 0.001) and shortened hospital length of stay across
+      gangrenous and perforated cohorts while maintaining 0% wound infections in uncomplicated
+      cases.
+    included_stakeholders:
+    - Pediatric general surgeons and surgical trainees (Harvey E. Beardmore Division
+      of Pediatric Surgery)
+    - Pediatric anesthesiologists (McGill / Montreal Children's Hospital)
+    - Dedicated pediatric ERAS nurse coordinator and nurse practitioners
+    - Emergency department, operating room, and inpatient surgical nursing staff
+    - Medical librarian, research personnel (CommiSur Lab / CanCORPS), and allied
+      health professionals
+    audit_tools_resources: Prospective appendicitis clinical pathway database incorporating
+      intraoperative 4-grade perforation / Pediatric Appendicitis Grade (PAG) scoring,
+      antibiotic/TPN adherence tracking, parental anxiety/education outcomes (APAIS/PRODISQ),
+      and institutional ERAS working-group monitoring.
+    audit_people: Pediatric surgery ERAS champions, dedicated ERAS nurse coordinator,
+      pediatric anesthesiology leads, and surgical quality/research staff.
+    audit_reports: Prospective severity-adjusted outcome comparisons tracking postoperative
+      intra-abdominal abscess (reduced from 17.4% to 9.8%), hospital LOS (gangrenous
+      reduced from 3.18 to 2.10 d; perforated significantly shortened), appropriate
+      TPN utilization, wound infection, readmissions, and documented post-discharge
+      clinic follow-up (100% at median 25 days).
+    audit_frequency_timing: Continuous prospective case-level data capture with routine
+      multidisciplinary ERAS working-group review and provincially supported Quebec
+      pediatric ERAS program governance.
+    barriers_continued_challenges: Historically wide inter-surgeon variability in
+      classifying appendicitis severity (simple vs. gangrenous vs. perforated), antibiotic
+      duration, drain placement, postoperative TPN initiation, and discharge criteria—as
+      well as persistently high parental preoperative anxiety and work productivity
+      loss despite improved educational materials (Ferreira et al. 2024).
+    solutions_implemented: Embedded an objective intraoperative severity classification
+      (4-grade perforation grading / Pediatric Appendicitis Grade) driving standardized
+      operative technique, primary skin closure without drains, abridged 2-dose antibiotics
+      for gangrenous appendicitis, strict TPN/imaging/drainage criteria, objective
+      clinical discharge milestones, a comprehensive family appendicitis educational
+      guide (96.2% parent recommendation), and a provincially funded regional pediatric
+      ERAS program with a dedicated ERAS nurse coordinator (Cipolla et al. 2026).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

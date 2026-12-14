@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 236
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Goal-directed intraoperative and early postoperative fluid management to maintain euvolemia and
+      avoid fluid overload.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

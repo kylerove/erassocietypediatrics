@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 216
+translations:
+  en:
+    protocol_process_measure_logic_description: Use minimally invasive (laparoscopic or robotic) approach
+      as oncologically feasible.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

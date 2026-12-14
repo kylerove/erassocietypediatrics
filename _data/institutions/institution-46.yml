@@ -1,0 +1,17 @@
+institution_id: 46
+name: "St. Louis Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.stlouischildrens.org/
+logo_path: assets/images/institutions/st-louis-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/st-louis-childrens-hospital-mark.svg
+city: "St. Louis"
+region: "Missouri"
+country: "United States"
+longitude: -90.2643
+latitude: 38.6373
+translations:
+  en:
+    short_name: "St. Louis Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

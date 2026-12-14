@@ -1,0 +1,17 @@
+institution_id: 56
+name: "UF Health Shands Children's Hospital"
+organization_type: childrens_hospital
+website: https://ufhealth.org/locations/uf-health-shands-childrens-hospital
+logo_path: assets/images/institutions/uf-health-shands-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/uf-health-shands-childrens-hospital-lockup.svg
+city: "Gainesville"
+region: "Florida"
+country: "United States"
+longitude: -82.3426
+latitude: 29.6397
+translations:
+  en:
+    short_name: "UF Health Shands Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

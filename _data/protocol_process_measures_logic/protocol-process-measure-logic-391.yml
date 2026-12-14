@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 391
+translations:
+  en:
+    protocol_process_measure_logic_description: Immediate operating-theatre (on-table)
+      tracheal extubation as a cornerstone of the pathway—achieved in 89.3% (108/121)
+      of enrolled patients, significantly reducing postoperative mechanical ventilation
+      duration (Andugala et al. 2024).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

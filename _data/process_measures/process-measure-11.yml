@@ -4,7 +4,7 @@ phase_of_care: intraop
 translations:
   en:
     process_measure_label: Euvolemia
-    process_measure_description: Total intraoperative crystalloids were within range/amount specified
+    process_measure_description: Intraoperative fluid management maintained euvolemia or goal-directed hydration per protocol
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 37
 translations:
   en:
-    protocol_process_measure_logic_description: no temperature values recorded outside range
+    protocol_process_measure_logic_description: Patient kept between 36–37.9°C between procedure start and stop times (no temperature values recorded outside range)
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

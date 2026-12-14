@@ -1,0 +1,22 @@
+contributor_id: 86
+display_name: "Erica J. Traxel"
+given_name: "Erica"
+middle_name: "J."
+family_name: "Traxel"
+credentials: "MD"
+title:
+  - "Associate Professor of Surgery, Division of Urologic Surgery"
+  - "Attending Pediatric Urologist"
+institution_id:
+  - 46
+profile_image_path: "assets/images/contributors/erica-traxel.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://physicians.wustl.edu/people/erica-j-traxel-md/"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Traxel+EJ%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

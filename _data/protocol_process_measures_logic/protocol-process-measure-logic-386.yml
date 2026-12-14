@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 386
+translations:
+  en:
+    protocol_process_measure_logic_description: Multidisciplinary preoperative selection,
+      risk stratification (by age, weight, and comprehensive Aristotle score), and
+      team/family alignment for lower-risk congenital cardiac surgical patients enrolled
+      on the fast-track ERAS pathway (Andugala et al. 2024).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

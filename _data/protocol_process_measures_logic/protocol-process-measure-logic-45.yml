@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 45
 translations:
   en:
-    protocol_process_measure_logic_description: if any risk factors [duration > 90 min, age ≥ 12, BMI ≥ 95th percentile, history of VTE or malignancy, trauma activation, orthopedic procedure, age ≥ 18 and BMI ≥ 30, central line present or on estrogen products]
+    protocol_process_measure_logic_description: Intraoperative sequential compression device (SCD) applied if any risk factors [duration > 90 min, age ≥ 12, BMI ≥ 95th percentile, history of VTE or malignancy, trauma activation, orthopedic procedure, age ≥ 18 and BMI ≥ 30, central line present or on estrogen products]
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

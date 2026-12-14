@@ -1,0 +1,15 @@
+institution_id: 40
+name: "Sunrise Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.sunrisechildrenshospital.com/
+city: "Las Vegas"
+region: "Nevada"
+country: "United States"
+longitude: -115.1398
+latitude: 36.1699
+translations:
+  en:
+    short_name: "Sunrise Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

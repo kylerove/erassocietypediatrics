@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 252
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Continue non-opioid analgesia (acetaminophen, ibuprofen, gabapentin) at discharge; outpatient opioid
+      prescriptions are provided case by case based on inpatient pain control and opioid use.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

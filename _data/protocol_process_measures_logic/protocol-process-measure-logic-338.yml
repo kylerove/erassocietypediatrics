@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 338
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative oral midazolam 0.5 mg/kg once (max 20 mg), Eberhart PONV risk assessment, no routine
+      preoperative IV fluids, and no routine opioid premedication (continue morning dose only if on chronic
+      opioid therapy).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

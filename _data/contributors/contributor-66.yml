@@ -1,0 +1,22 @@
+contributor_id: 66
+display_name: "Kyle J. Van Arendonk"
+given_name: "Kyle"
+middle_name: "J."
+family_name: "Van Arendonk"
+credentials: "MD, PhD, FACS"
+title:
+  - "Associate Professor of Surgery"
+  - "Pediatric Surgeon"
+institution_id:
+  - 34
+profile_image_path: assets/images/contributors/kyle-van-arendonk.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nationwidechildrens.org/find-a-doctor/profiles/kyle-j-vanarendonk
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Van+Arendonk+KJ%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 213
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Maintain intraoperative normothermia between 36°C and 38°C during skin-to-skin time using a pre-warmed
+      room and active warming device.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 316
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Place sequential compression devices (SCDs) in preoperative holding for children >12 years old and
+      activate prior to induction.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,21 @@
+contributor_id: 65
+display_name: "Taylor H. Jacobs"
+given_name: "Taylor"
+middle_name: "H."
+family_name: "Jacobs"
+credentials: "MD"
+title:
+  - "Surgical Research Fellow"
+institution_id:
+  - 34
+profile_image_path: assets/images/contributors/taylor-jacobs.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nationwidechildrens.org/research/areas-of-research/center-for-perinatal-research/our-labs/besner-lab/lab-staff
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Jacobs+TH%5BAuthor%5D+pediatric
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

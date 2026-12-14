@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 296
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Bilateral QL blocks after induction for laparoscopic cases (0.25% bupivacaine 0.5 mL/kg, max 30
+      mL/side, + clonidine 1 mcg/kg/side) or T9–T11 thoracic epidural for open procedures (bupivacaine
+      0.25% + Duramorph + clonidine bolus and continuous infusion per epidural addendum).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

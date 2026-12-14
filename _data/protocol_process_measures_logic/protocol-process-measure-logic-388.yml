@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 388
+translations:
+  en:
+    protocol_process_measure_logic_description: Fast-track pediatric cardiac anesthetic
+      protocol minimizing prolonged sedation and respiratory depression to facilitate
+      immediate operating-theatre extubation.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

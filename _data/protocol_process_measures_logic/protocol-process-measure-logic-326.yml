@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 326
+translations:
+  en:
+    protocol_process_measure_logic_description: Remove nasogastric tube prior to anesthesia reversal and
+      avoid postoperative NGT placement.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,17 @@
+institution_id: 43
+name: "Boston Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.childrenshospital.org/
+logo_path: assets/images/institutions/boston-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/boston-childrens-hospital-mark.svg
+city: "Boston"
+region: "Massachusetts"
+country: "United States"
+longitude: -71.1059
+latitude: 42.3372
+translations:
+  en:
+    short_name: "Boston Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

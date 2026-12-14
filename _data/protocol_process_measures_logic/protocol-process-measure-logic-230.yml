@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 230
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Perioperative venous thromboembolism (VTE) prophylaxis with sequential compression devices and/or
+      pharmacologic prophylaxis per age and risk criteria.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

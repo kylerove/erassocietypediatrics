@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 330
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled multimodal pain control with acetaminophen (15 mg/kg PO q6h), gabapentin (10 mg/kg PO
+      q8h × 72 h, max 300 mg), and ketorolac (0.5 mg/kg IV q6–8h × 72 h, max 15 mg), transitioning to
+      oral meds on POD 1; IV morphine or hydromorphone for breakthrough pain only.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

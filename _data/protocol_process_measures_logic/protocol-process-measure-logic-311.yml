@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 311
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative counseling by surgeon and nursing staff with ERAS informational packet, clinical course
+      and discharge expectations, preoperative nutritional screening, PONV risk scoring, and day-prior
+      phone call confirming family review.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

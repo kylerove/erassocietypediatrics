@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Early feeding
-    process_measure_description: Patient had diet orders on or by specific POD
+    process_measure_description: Initiated oral or enteral nutrition within the protocol-specified postoperative timeframe
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

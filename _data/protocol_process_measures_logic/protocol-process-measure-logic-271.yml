@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 271
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Detailed preadmission counseling by APP (including preset discharge criteria), surgeon/APP follow-up
+      phone instructions, ERAS Lego educational video, printed/PPT materials, and consults with Child
+      Life, Pain, Psychology, and WOC nursing.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

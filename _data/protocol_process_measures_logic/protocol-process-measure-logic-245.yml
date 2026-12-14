@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 245
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Surgeon-performed bilateral intercostal nerve cryoablation at thoracic levels 3–7 followed by bilateral
+      thoracoscopic intercostal nerve blocks at levels 3–7 using 0.5% bupivacaine with epinephrine (0.5
+      mg/kg, max 25 mL total).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

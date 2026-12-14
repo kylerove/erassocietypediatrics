@@ -1,0 +1,12 @@
+protocol_process_measure_logic_id: 405
+translations:
+  en:
+    protocol_process_measure_logic_description: Administer scheduled acetaminophen
+      regularly during the early postoperative period (not PRN) unless contraindicated
+      (High / Strong), paired with non-pharmacological adjuncts including oral/lingual
+      sucrose or dextrose, non-nutritive sucking, skin-to-skin care, and music therapy
+      during minor painful procedures such as NG/OG tube placement (Brindle et al.
+      2020; Pentz et al. 2025).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

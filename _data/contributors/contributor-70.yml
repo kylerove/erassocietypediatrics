@@ -1,0 +1,22 @@
+contributor_id: 70
+display_name: "Michael Phillips"
+given_name: "Michael"
+middle_name: null
+family_name: "Phillips"
+credentials: "MD, MSCR, FACS"
+title:
+  - "Associate Professor of Surgery"
+  - "Pediatric Surgeon"
+institution_id:
+  - 39
+profile_image_path: assets/images/contributors/michael-phillips.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.med.unc.edu/surgery/pedssurgery/directory/michael-phillips-md/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Phillips+MR%5BAuthor%5D+pediatric+surgery
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

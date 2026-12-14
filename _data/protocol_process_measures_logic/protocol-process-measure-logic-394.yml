@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 394
+translations:
+  en:
+    protocol_process_measure_logic_description: Early protocolized removal of invasive
+      monitoring lines, pacing wires, and surgical drains supporting safe discharge
+      (median hospital LOS 4 days, IQR 4–5 days).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

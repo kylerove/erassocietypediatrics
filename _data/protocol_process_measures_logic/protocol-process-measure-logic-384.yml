@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 384
+translations:
+  en:
+    protocol_process_measure_logic_description: Structured postoperative recovery
+      observation (minimum 3 hours of monitoring prior to same-day discharge in the
+      16–35 month adenoidectomy pathway) with mandatory caregiver discharge video
+      review and explicit stop/admission triggers for oxygen desaturation, laryngospasm,
+      supplemental oxygen need, or clinician/family concern (Raman et al. 2017).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,6 +1,14 @@
 <header class="page-header">
   <div class="container page-header-grid">
-    <h1>{{ page.title }}</h1>
-    {% include breadcrumbs.html translation=include.translation %}
+    <div class="page-header-main">
+      <h1>{{ page.title }}</h1>
+      {% if include.subtitle %}<p class="page-header-subtitle">{{ include.subtitle }}</p>{% endif %}
+    </div>
+    <div class="page-header-side">
+      {% include breadcrumbs.html translation=include.translation %}
+      {% if include.action_url and include.action_label %}
+        <a class="page-header-action" href="{{ include.action_url | relative_url }}">{{ include.action_label }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      {% endif %}
+    </div>
   </div>
 </header>

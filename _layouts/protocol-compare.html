@@ -4,119 +4,210 @@ layout: default
 {% assign active_language = site.active_lang | default: page.lang | default: site.default_lang %}
 {% assign translation = site.data.translations | where: "language", active_language | first %}
 {% assign protocols = site.data.eras.published.protocols %}
-{% include page-header.html translation=translation %}
-<section class="section-pad-sm">
-  <div class="container">
-    {% include neutral-notice.html id="compare-neutral-notice" heading=translation.neutral_inclusion_heading message=translation.protocol_neutral_notice %}
+{% assign process_measures = site.data.eras.published.process_measures %}
+{% include page-header.html translation=translation subtitle=translation.compare_subtitle %}
+<section class="section-pad-sm protocol-compare-canvas">
+  <div class="container compare-container">
     {% if protocols and protocols != empty %}
-      <div class="phase-table-scroll" role="region" aria-label="{{ page.title | escape }}" tabindex="0">
-        <table class="phase-table protocol-comparison-table">
-          <caption class="sr-only">{{ page.title }}</caption>
-          <thead>
-            <tr>
-              <th scope="col">{{ translation.protocol_name }}</th>
-              {% for protocol in protocols %}
-                {% assign localized = protocol.translations[active_language] %}
-                <th scope="col">
-                  {{ localized.protocol_name }}
-                  {% if protocol.eras_institution_names and protocol.eras_institution_names != empty %}
-                    <span class="protocol-institution">({{ protocol.eras_institution_names | join: '; ' }})</span>
-                  {% endif %}
-                </th>
-              {% endfor %}
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">{{ translation.institution }}</th>
-              {% for protocol in protocols %}
-                <td>
-                  <div class="institution-logo-list">
-                    {% for institution in protocol.eras_institutions %}
-                      {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
-                      <div>
-                        {% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="64" height="36" alt="" loading="lazy">{% endif %}
-                        <span>{{ institution.name }}</span>
-                      </div>
-                    {% endfor %}
-                  </div>
-                </td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.specialty }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.translations[active_language].protocol_specialty }}</td>{% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.included_procedures }}</th>
-              {% for protocol in protocols %}
-                {% assign localized = protocol.translations[active_language] %}
-                <td>{% if localized.included_procedures and localized.included_procedures != empty %}<ul>{% for item in localized.included_procedures %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}</td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.contraindications }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.contraindications }}</td>{% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.case_identification }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.translations[active_language].case_identification }}</td>{% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.stakeholders }}</th>
-              {% for protocol in protocols %}
-                {% assign localized = protocol.translations[active_language] %}
-                <td>{% if localized.included_stakeholders and localized.included_stakeholders != empty %}<ul>{% for item in localized.included_stakeholders %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}</td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.start_date }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.start_date | default: translation.not_listed }}</td>{% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.last_revision_date }}</th>
-              {% for protocol in protocols %}<td>{{ protocol.last_revision_date | default: translation.not_listed }}</td>{% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.assignment_model }}</th>
-              {% for protocol in protocols %}
-                {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
-                <td>{{ translation[assignment_translation_key] }}</td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.pathway_elements }}</th>
-              {% for protocol in protocols %}
-                <td>
-                  {% for phase in protocol.eras_pathway %}
-                    <h3>{{ translation[phase.translation_key] }}</h3>
-                    <ul>
-                      {% for measure in phase.measures %}
-                        {% assign localized_measure = measure.translations[active_language] %}
-                        {% assign localized_logic = measure.logic_translations[active_language] %}
-                        <li><strong>{{ localized_measure.process_measure_label }}</strong><br>{{ localized_measure.process_measure_description }}{% if localized_logic.protocol_process_measure_logic_description %} ({{ localized_logic.protocol_process_measure_logic_description }}){% endif %}</li>
-                      {% endfor %}
-                    </ul>
-                  {% endfor %}
-                </td>
-              {% endfor %}
-            </tr>
-            <tr>
-              <th scope="row">{{ translation.protocol_resources }}</th>
-              {% for protocol in protocols %}
-                <td>
-                  {% if protocol.eras_resources and protocol.eras_resources != empty %}
-                    <ul class="resource-list">{% for resource in protocol.eras_resources %}<li><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw resource-inline-icon resource-inline-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"></i><a href="{{ resource.external_url | default: resource.file_path | relative_url }}"{% if resource.external_url %} rel="external"{% endif %}>{{ resource.translations[active_language].title }}</a></li>{% endfor %}</ul>
-                  {% endif %}
-                  <a class="text-link" href="{{ protocol.eras_url | relative_url }}">{{ translation.view_details }}</a>
-                </td>
-              {% endfor %}
-            </tr>
-          </tbody>
-        </table>
+      <div class="compare-workspace" data-protocol-compare>
+        <section class="compare-dock" aria-label="{{ translation.compare_protocols }}">
+          <div class="compare-dock-top">
+            <div class="compare-dock-meta">
+              <span class="compare-count-label" data-compare-count></span>
+              <div class="compare-specialty-pills" data-compare-specialties role="group" aria-label="{{ translation.filter_by_specialty }}"></div>
+            </div>
+            <div class="compare-dock-actions">
+              <button type="button" class="compare-action-btn" data-compare-copy>{{ translation.copy_share_link }}</button>
+              <button type="button" class="compare-action-btn" data-compare-print>{{ translation.print_comparison }}</button>
+            </div>
+          </div>
+          <div class="compare-slots-grid" data-compare-slots>
+            <div class="compare-slots-spacer" aria-hidden="true">
+              <span class="compare-spacer-eyebrow">{{ translation.process_measure }}</span>
+              <span class="compare-spacer-note">{{ translation.protocol_specific_specification }}</span>
+            </div>
+            <div class="compare-slot-card compare-slot-card--1" data-compare-slot="0"></div>
+            <div class="compare-slot-card compare-slot-card--2" data-compare-slot="1"></div>
+            <div class="compare-slot-card compare-slot-card--3" data-compare-slot="2"></div>
+          </div>
+        </section>
+
+        <div class="compare-toolbar" data-compare-toolbar>
+          <div class="compare-phase-pills" data-compare-phases role="group" aria-label="{{ translation.phase }}"></div>
+          <div class="compare-legend-pill" data-compare-legend role="status" aria-live="polite"></div>
+          <div class="compare-toggles">
+            <label class="compare-switch">
+              <input type="checkbox" data-compare-highlight checked>
+              <span class="compare-switch-track" aria-hidden="true"></span>
+              <span>{{ translation.highlight_differences }}</span>
+            </label>
+            <label class="compare-switch">
+              <input type="checkbox" data-compare-diff-only>
+              <span class="compare-switch-track" aria-hidden="true"></span>
+              <span>{{ translation.differences_only }}</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="compare-matrix-card" data-compare-matrix-card>
+          <div class="compare-matrix-scroll" role="region" aria-label="{{ page.title | escape }}" tabindex="0">
+            <table class="compare-matrix compare-highlight-diffs" data-compare-matrix>
+              <caption class="sr-only">{{ page.title }}</caption>
+              <thead data-compare-thead></thead>
+              <tbody data-compare-tbody></tbody>
+            </table>
+          </div>
+          <p class="compare-empty-state" data-compare-empty hidden></p>
+        </div>
+
+        <details class="protocol-accordion compare-meta-accordion" data-compare-meta-accordion open>
+          <summary class="protocol-accordion-summary">
+            <span class="protocol-accordion-title">{{ translation.protocol_overview_eligibility_resources }}</span>
+            <span class="protocol-accordion-tags">{{ translation.assignment_model }} &middot; {{ translation.included_procedures }} &middot; {{ translation.protocol_resources }}</span>
+          </summary>
+          <div class="compare-meta-scroll" role="region" aria-label="{{ translation.protocol_overview_eligibility_resources | escape }}" tabindex="0">
+            <table class="compare-matrix compare-meta-table" data-compare-meta-table>
+              <tbody data-compare-meta-tbody></tbody>
+            </table>
+          </div>
+        </details>
       </div>
+
+      <script type="application/json" id="protocol-compare-data">
+        {
+          "i18n": {
+            "all_specialties": {{ translation.all_specialties | jsonify }},
+            "all_phases": {{ translation.all_phases | jsonify }},
+            "multicenter": {{ translation.multicenter | jsonify }},
+            "institution": {{ translation.institution | jsonify }},
+            "institutions": {{ translation.institutions | jsonify }},
+            "process_measure": {{ translation.process_measure | jsonify }},
+            "not_included": {{ translation.not_included | jsonify }},
+            "not_listed": {{ translation.not_listed | jsonify }},
+            "differs": {{ translation.differs | jsonify }},
+            "view_full_protocol": {{ translation.view_full_protocol | jsonify }},
+            "assignment_model": {{ translation.assignment_model | jsonify }},
+            "start_date": {{ translation.start_date | jsonify }},
+            "last_revision_date": {{ translation.last_revision_date | jsonify }},
+            "included_procedures": {{ translation.included_procedures | jsonify }},
+            "contraindications": {{ translation.contraindications | jsonify }},
+            "protocol_resources": {{ translation.protocol_resources | jsonify }},
+            "copy_share_link": {{ translation.copy_share_link | jsonify }},
+            "pathway_elements": {{ translation.pathway_elements | jsonify }}
+          },
+          "phases": [
+            { "key": "preop", "label": {{ translation.preoperative | jsonify }} },
+            { "key": "intraop", "label": {{ translation.intraoperative | jsonify }} },
+            { "key": "postop", "label": {{ translation.postoperative | jsonify }} },
+            { "key": "home", "label": {{ translation.home_phase | jsonify }} }
+          ],
+          "process_measures": [
+            {% for pm in process_measures %}
+              {% assign pm_loc = pm.translations[active_language] %}
+              {
+                "id": {{ pm.process_measure_id | jsonify }},
+                "phase": {{ pm.phase_of_care | jsonify }},
+                "number": {{ pm.process_measure_number | jsonify }},
+                "label": {{ pm_loc.process_measure_label | jsonify }},
+                "description": {{ pm_loc.process_measure_description | jsonify }}
+              }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ],
+          "protocols": [
+            {% for protocol in protocols %}
+              {% assign localized = protocol.translations[active_language] %}
+              {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
+              {% assign p_count = 0 %}
+              {% for phase in protocol.eras_pathway %}{% assign p_count = p_count | plus: phase.measures.size %}{% endfor %}
+              {
+                "id": {{ protocol.protocol_id | jsonify }},
+                "name": {{ localized.protocol_name | jsonify }},
+                "specialty": {{ localized.protocol_specialty | jsonify }},
+                "url": {{ protocol.eras_url | relative_url | jsonify }},
+                "start_date": {{ protocol.start_date | default: "" | jsonify }},
+                "last_revision_date": {{ protocol.last_revision_date | default: "" | jsonify }},
+                "assignment_model": {{ protocol.assignment_model | default: "" | jsonify }},
+                "assignment_label": {{ translation[assignment_translation_key] | default: "" | jsonify }},
+                "is_multicenter": {% if protocol.institution_id.size > 1 %}true{% else %}false{% endif %},
+                "institution_count": {{ protocol.institution_id.size | jsonify }},
+                "institutions": [
+                  {% for institution in protocol.eras_institutions %}
+                    {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
+                    {
+                      "name": {{ institution.name | jsonify }},
+                      "short_name": {{ institution.translations[active_language].short_name | default: institution.name | jsonify }},
+                      "logo_url": {% if institution_logo_path %}{{ institution_logo_path | relative_url | jsonify }}{% else %}null{% endif %},
+                      "url": {{ institution.eras_url | relative_url | jsonify }}
+                    }{% unless forloop.last %},{% endunless %}
+                  {% endfor %}
+                ],
+                "included_procedures": {{ localized.included_procedures | default: empty | jsonify }},
+                "contraindications": {{ protocol.contraindications | default: "" | jsonify }},
+                "resources": [
+                  {% for resource in protocol.eras_resources %}
+                    {
+                      "title": {{ resource.translations[active_language].title | jsonify }},
+                      "url": {% if resource.external_url %}{{ resource.external_url | jsonify }}{% else %}{{ resource.file_path | relative_url | jsonify }}{% endif %},
+                      "is_external": {% if resource.external_url %}true{% else %}false{% endif %},
+                      "icon": {{ resource.eras_file_icon | default: "fa-solid fa-file" | jsonify }},
+                      "kind": {{ resource.eras_file_kind | default: "file" | jsonify }}
+                    }{% unless forloop.last %},{% endunless %}
+                  {% endfor %}
+                ],
+                "measure_count": {{ p_count | jsonify }},
+                "measures": [
+                  {% assign first_measure = true %}
+                  {% for phase in protocol.eras_pathway %}
+                    {% for measure in phase.measures %}
+                      {% unless first_measure %},{% endunless %}{% assign first_measure = false %}
+                      {% assign localized_measure = measure.translations[active_language] %}
+                      {% assign localized_logic = measure.logic_translations[active_language] %}
+                      {
+                        "pm_id": {{ measure.process_measure_id | jsonify }},
+                        "phase": {{ phase.key | jsonify }},
+                        "label": {{ localized_measure.process_measure_label | jsonify }},
+                        "logic": {{ localized_logic.protocol_process_measure_logic_description | default: "" | jsonify }}
+                      }
+                    {% endfor %}
+                  {% endfor %}
+                ]
+              }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ]
+        }
+      </script>
+
+      <noscript>
+        <div class="phase-table-scroll" role="region" aria-label="{{ page.title | escape }}" tabindex="0">
+          <table class="phase-table protocol-comparison-table">
+            <caption class="sr-only">{{ page.title }}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{{ translation.protocol_name }}</th>
+                <th scope="col">{{ translation.institution }}</th>
+                <th scope="col">{{ translation.specialty }}</th>
+                <th scope="col">{{ translation.assignment_model }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for protocol in protocols %}
+                {% assign localized = protocol.translations[active_language] %}
+                {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
+                <tr>
+                  <th scope="row"><a href="{{ protocol.eras_url | relative_url }}">{{ localized.protocol_name }}</a></th>
+                  <td>{{ protocol.eras_institution_names | join: '; ' }}</td>
+                  <td>{{ localized.protocol_specialty }}</td>
+                  <td>{{ translation[assignment_translation_key] }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </noscript>
     {% else %}
       {% include empty-state.html message=translation.no_protocols %}
     {% endif %}
+
+    {% include neutral-notice.html id="compare-neutral-notice" heading=translation.neutral_inclusion_heading message=translation.protocol_neutral_notice %}
   </div>
 </section>

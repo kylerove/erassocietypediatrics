@@ -1,0 +1,22 @@
+contributor_id: 68
+display_name: "Kirk W. Reichard"
+given_name: "Kirk"
+middle_name: "W."
+family_name: "Reichard"
+credentials: "MD, MBA, FACS, FAAP"
+title:
+  - "Clinical Director, Division of General Surgery"
+  - "Surgical Director, Bariatric Surgery Program"
+institution_id:
+  - 38
+profile_image_path: assets/images/contributors/kirk-reichard.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nemours.org/find-a-doctor/7670-kirk-reichard-surgery-wilmington.html
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Reichard+KW%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

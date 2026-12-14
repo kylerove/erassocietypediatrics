@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 353
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Daily weights on POD 1, continuous cardiorespiratory and pulse oximetry monitoring for 48 hours
+      following intrathecal morphine, and early ostomy/discharge teaching starting POD 0.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

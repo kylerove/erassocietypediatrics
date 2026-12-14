@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 289
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Saline-lock peripheral IV on POD 0–1 when tolerating PO; monitor oral intake against urine and stoma
+      output to achieve positive oral fluid balance (intake > output by 500 mL) prior to discharge.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

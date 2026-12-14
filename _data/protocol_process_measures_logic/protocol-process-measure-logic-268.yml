@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 268
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Maintenance D5 1/2 NS + 20 mEq KCl at 80 mL/hr on POD 0; discontinue IV fluids and heparin-lock
+      IV at 6:00 AM on POD 1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

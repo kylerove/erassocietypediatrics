@@ -1,0 +1,17 @@
+institution_id: 44
+name: "Duke Children's Hospital & Health Center"
+organization_type: childrens_hospital
+website: https://www.dukehealth.org/hospitals/duke-childrens-hospital
+logo_path: assets/images/institutions/duke-childrens-hospital-lockup.png
+logo_mark_path: assets/images/institutions/duke-childrens-hospital-mark.svg
+city: "Durham"
+region: "North Carolina"
+country: "United States"
+longitude: -78.9382
+latitude: 36.0074
+translations:
+  en:
+    short_name: "Duke Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

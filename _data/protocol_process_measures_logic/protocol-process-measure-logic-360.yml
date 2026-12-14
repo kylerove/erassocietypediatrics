@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 360
+translations:
+  en:
+    protocol_process_measure_logic_description: Center-wide opioid-free / opioid-sparing
+      anesthesia (OFA) using short-acting anesthetics and multimodal non-opioid adjuncts,
+      auditing intraoperative morphine milligram equivalents (MME) via AdaptX X-bar
+      and S charts.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

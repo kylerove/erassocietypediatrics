@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 352
+translations:
+  en:
+    protocol_process_measure_logic_description: Remove Foley catheter within 24 hours of surgery on POD
+      1 if still present.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

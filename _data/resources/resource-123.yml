@@ -1,0 +1,14 @@
+resource_id: 123
+author_id: 
+  - 70
+institution_id:
+  - 39
+file_path: assets/resources/unc/pediatric-colorectal-eras-pathway-2019.pdf
+file_type: application/pdf
+author_date: "2019-05-01"
+translations:
+  en:
+    title: "UNC Children's Hospital — Pediatric colorectal ERAS pathway (May 2019, PDF)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

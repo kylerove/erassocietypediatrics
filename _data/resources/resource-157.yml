@@ -1,0 +1,24 @@
+resource_id: 157
+author_id:
+  - 1
+  - 61
+  - 44
+  - 2
+institution_id:
+  - 1
+  - 3
+  - 11
+  - 23
+  - 30
+  - 41
+  - 46
+  - 47
+external_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7684811/
+file_type: text/html
+author_date: "2020-11-23"
+translations:
+  en:
+    title: "PURSUE Study Protocol — Design and development of the PURSUE multicentre pilot and exploratory study (Rove et al., BMJ Open 2020, Open Access)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 327
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Clear liquids once awake in PACU (scorecard: carbohydrate drink within 3 hours of PACU arrival),
+      advancing to solid/regular diet on POD 0–2 as tolerated.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

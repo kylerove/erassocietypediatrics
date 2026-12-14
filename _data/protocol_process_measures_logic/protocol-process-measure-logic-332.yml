@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 332
+translations:
+  en:
+    protocol_process_measure_logic_description: Remove indwelling urinary catheter in the OR or by POD
+      1 unless otherwise directed by surgeon.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

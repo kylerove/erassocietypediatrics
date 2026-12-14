@@ -15,7 +15,8 @@ resource_id:
 - 16
 - 19
 - 91
-publication_id: []
+publication_id:
+- thompson2023pectus
 translations:
   en:
     protocol_name: Pectus

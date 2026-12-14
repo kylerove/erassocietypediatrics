@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 395
+translations:
+  en:
+    protocol_process_measure_logic_description: Condensed, protocol-driven PICU stay
+      targeting 2–6 hours (median 4.5 hours, IQR 4.1–5.6 hours) followed by direct
+      same-day transfer to the inpatient cardiac ward, with 0% ICU readmission within
+      24 hours (Andugala et al. 2024).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

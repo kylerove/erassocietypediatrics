@@ -1,0 +1,57 @@
+protocol_id: 22
+institution_id:
+- 38
+contraindications: >-
+  Designed for adolescents undergoing elective laparoscopic sleeve gastrectomy; specific exclusion criteria
+  are not separately enumerated in the pathway sheet.
+start_date:
+last_revision_date: '2024-02-22'
+assignment_model: opt-out
+surgery_champion_id:
+- 68
+- 69
+anesthesiology_champion_id: []
+resource_id:
+- 117
+- 118
+- 119
+- 158
+publication_id:
+- svetanoff2023bariatric
+translations:
+  en:
+    protocol_name: Laparoscopic Sleeve Gastrectomy
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Pediatric and adolescent laparoscopic sleeve gastrectomy
+    case_identification: >-
+      Standardized clinical pathway and dedicated postoperative EMR order set applied to adolescents undergoing
+      laparoscopic sleeve gastrectomy through the Nemours Weight Management / Bariatric program.
+    description: >-
+      Comprehensive pre-hospital through post-discharge ERAS protocol from Nemours Children's Hospital,
+      Delaware for adolescents undergoing laparoscopic sleeve gastrectomy, targeting structured oral hydration,
+      frequent ambulation, opioid-sparing analgesia, aggressive PONV prophylaxis, and 23-hour discharge.
+    included_stakeholders:
+    - Patients and caregivers
+    - Pediatric bariatric surgery
+    - Pediatric anesthesiology
+    - Perioperative and inpatient nursing
+    - Pharmacy and inpatient bariatric nutrition / dietitians
+    audit_tools_resources: >-
+      Patient-facing bedside hourly oral intake chart and every-2-hour walking chart paired with nursing
+      flowsheet documentation.
+    audit_people: Bariatric surgery team, inpatient nursing, and clinical QI investigators.
+    audit_reports: >-
+      Program outcomes presented at APSA 2024 (attached slide deck) evaluating ERAS implementation and
+      length of stay in pediatric laparoscopic sleeve gastrectomy.
+    audit_frequency_timing:
+    barriers_continued_challenges: >-
+      Measuring compliance accurately for nursing-intensive pathway elements such as ambulation frequency
+      and hourly oral intake volume.
+    solutions_implemented: >-
+      Paired explicit nursing communication orders with patient bedside intake and walking logs, standardized
+      the postoperative EMR order set, and began streamlining nursing flowsheet documentation to improve
+      compliance tracking across all pathway elements.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

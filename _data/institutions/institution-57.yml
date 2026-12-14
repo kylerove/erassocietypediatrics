@@ -1,0 +1,17 @@
+institution_id: 57
+name: "MUSC Shawn Jenkins Children's Hospital"
+organization_type: childrens_hospital
+website: https://children.muschealth.org/
+logo_path: assets/images/institutions/musc-shawn-jenkins-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/musc-shawn-jenkins-childrens-hospital-mark.svg
+city: "Charleston"
+region: "South Carolina"
+country: "United States"
+longitude: -79.9502
+latitude: 32.785
+translations:
+  en:
+    short_name: "MUSC Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

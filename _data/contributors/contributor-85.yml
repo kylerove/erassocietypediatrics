@@ -1,0 +1,22 @@
+contributor_id: 85
+display_name: "Douglas E. Coplen"
+given_name: "Douglas"
+middle_name: "E."
+family_name: "Coplen"
+credentials: "MD"
+title:
+  - "Director, Pediatric Urology"
+  - "Professor of Surgery, Division of Urologic Surgery"
+institution_id:
+  - 46
+profile_image_path: "assets/images/contributors/douglas-coplen.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://physicians.wustl.edu/people/douglas-e-coplen-md/"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Coplen+DE%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

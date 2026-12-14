@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 243
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative ERAS education reviewed with the patient and family in the Chest Wall Clinic covering
+      perioperative care expectations, postoperative medications, discharge criteria, and anticipated
+      length of stay.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

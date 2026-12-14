@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 260
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Bilateral single-shot quadratus lumborum (QL) nerve blocks using 0.2% ropivacaine (max 20 mL per
+      side, 40 mL total).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

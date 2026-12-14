@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 306
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled acetaminophen q6h, celecoxib BID (>19 kg), and gabapentin TID (split initial dose); avoid
+      long-acting IV opioids in PACU (use fentanyl PRN); stop PCA on POD 1 and transition to PO oxycodone
+      0.05 mg/kg q4h PRN (max 10 mg).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 344
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Intraoperative ketamine infusion plus IV acetaminophen 15 mg/kg (max 1 g) and IV ketorolac 0.5 mg/kg
+      (max 15 mg) at emergence.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

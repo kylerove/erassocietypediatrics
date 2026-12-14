@@ -1,0 +1,13 @@
+resource_id: 115
+author_id: []
+institution_id:
+  - 34
+file_path: assets/resources/nationwide/pectus-key-driver-diagram.pdf
+file_type: application/pdf
+author_date: "2026-03-20"
+translations:
+  en:
+    title: "Nationwide Children's — Pectus ERAS key driver diagram"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

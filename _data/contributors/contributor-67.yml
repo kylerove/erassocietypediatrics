@@ -1,0 +1,22 @@
+contributor_id: 67
+display_name: "Ralph J. Beltran"
+given_name: "Ralph"
+middle_name: "J."
+family_name: "Beltran"
+credentials: "MD"
+title:
+  - "Associate Professor of Clinical Anesthesiology and Pain Medicine"
+  - "Pediatric Anesthesiologist"
+institution_id:
+  - 34
+profile_image_path: assets/images/contributors/ralph-beltran.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nationwidechildrens.org/find-a-doctor/profiles/ralph-j-beltran
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Beltran+RJ%5BAuthor%5D+anesthesia
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

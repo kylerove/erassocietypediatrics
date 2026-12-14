@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 250
+translations:
+  en:
+    protocol_process_measure_logic_description: Stool softener administered starting POD 1 for patients
+      requiring opioids.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

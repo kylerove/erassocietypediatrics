@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 251
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Standardized EMR pectus postoperative order set and PA/lateral chest radiographs obtained in PACU
+      and repeated on POD 1 morning or day of discharge to confirm bar position and evaluate for pneumothorax.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

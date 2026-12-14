@@ -1,0 +1,21 @@
+contributor_id: 71
+display_name: "Erik G. Pearson"
+given_name: "Erik"
+middle_name: "G."
+family_name: "Pearson"
+credentials: "MD, FACS"
+title:
+  - "Pediatric Surgeon"
+institution_id:
+  - 40
+profile_image_path: assets/images/contributors/erik-pearson.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.nvpediatricsurgery.com/
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Pearson+EG%5BAuthor%5D+pediatric
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

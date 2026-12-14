@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 299
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Minimize intraoperative opioids (use fentanyl only if needed; limit preoperative fentanyl to 100
+      mcg for awake epidural placement and avoid additional intraop fentanyl).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

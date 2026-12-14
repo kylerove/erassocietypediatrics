@@ -1,0 +1,22 @@
+contributor_id: 74
+display_name: "Lynn D. Martin"
+given_name: "Lynn"
+middle_name: "D."
+family_name: "Martin"
+credentials: "MD, MBA"
+title:
+  - "Professor Emeritus, Anesthesiology and Pain Medicine"
+  - "Founding Medical Director, Bellevue Clinic and Surgery Center"
+institution_id:
+  - 30
+profile_image_path: "assets/images/contributors/lynn-martin.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.seattlechildrens.org/directory/lynn-d-martin/"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Martin+LD%5BAuthor%5D+Seattle"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

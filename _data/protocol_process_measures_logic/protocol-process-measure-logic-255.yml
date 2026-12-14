@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 255
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Clear liquid diet starting 8 hours before surgery; Gatorade 10 mL/kg (max 20 oz) started 3 hours
+      prior and finished by 2 hours prior to surgery.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

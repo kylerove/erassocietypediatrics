@@ -1,0 +1,14 @@
+resource_id: 124
+author_id: 
+  - 70
+institution_id:
+  - 39
+file_path: assets/resources/unc/pediatric-colorectal-eras-pathway-2019.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2019-05-01"
+translations:
+  en:
+    title: "UNC Children's Hospital — Pediatric colorectal ERAS pathway and epidural addendum (May 2019, DOCX)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

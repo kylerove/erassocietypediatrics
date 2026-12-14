@@ -34,7 +34,7 @@ layout: default
             <div class="card-body">
               <div hidden>{% for institution in protocol.eras_institutions %}<span data-filter-option-field="institution" data-filter-option-value="{{ institution.eras_id | escape }}">{{ institution.name }}</span>{% endfor %}</div>
               {% if protocol.institution_id.size > 1 %}<span class="status-pill">{{ translation.multicenter }}</span>{% endif %}
-              {% if logo_institutions and logo_institutions != empty %}
+              {% if logo_institutions and logo_institutions != empty and protocol.institution_id.size < 3 %}
                 <div class="institution-logo-list">
                   {% for institution in logo_institutions %}
                     {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
@@ -42,7 +42,7 @@ layout: default
                   {% endfor %}
                 </div>
               {% endif %}
-              <h2>{{ localized.protocol_name }}{% if protocol.eras_institution_names %} <span class="protocol-institution">({{ protocol.eras_institution_names | join: '; ' }})</span>{% endif %}</h2>
+              <h2>{{ localized.protocol_name }}{% if protocol.institution_id.size < 3 and protocol.eras_institution_names %} <span class="protocol-institution">({{ protocol.eras_institution_names | join: '; ' }})</span>{% endif %}</h2>
               <p>{{ localized.description }}</p>
               <span class="mini-badge">{{ localized.protocol_specialty }}</span>
             </div>
@@ -53,6 +53,10 @@ layout: default
       <p class="filter-empty" data-filter-empty hidden>{{ translation.no_filter_results }}</p>
     {% else %}
       {% include empty-state.html message=translation.no_protocols %}
+    {% endif %}
+    {% assign trimmed_content = content | strip %}
+    {% if trimmed_content != "" %}
+      <section class="prose section-pad-sm">{{ content }}</section>
     {% endif %}
   </div>
 </section>

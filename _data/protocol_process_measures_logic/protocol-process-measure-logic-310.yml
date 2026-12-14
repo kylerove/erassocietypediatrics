@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 310
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Discharge opioid stewardship guideline: 0 opioid doses prescribed if no opioids were used in the
+      last 24 hours of hospitalization, and 5 doses if opioids were required in the last 24 hours.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

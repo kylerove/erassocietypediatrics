@@ -1,0 +1,85 @@
+protocol_id: 27
+institution_id:
+- 30
+contraindications: Designed for healthy ambulatory surgical patients (ASA physical
+  status 1–2) undergoing low-acuity outpatient operations at Seattle Children's freestanding
+  Bellevue Clinic and Surgery Center; complex inpatient surgeries requiring planned
+  main-hospital admission are managed separately (higher-acuity cases with planned
+  transfer follow a dedicated main-hospital transfer policy).
+start_date: '2021-01-25'
+last_revision_date:
+assignment_model: opt-out
+surgery_champion_id:
+- 36
+anesthesiology_champion_id:
+- 74
+- 75
+resource_id:
+- 159
+- 160
+publication_id:
+- martin2022ambulatory
+- chiem2024lhs
+- chiem2026perspectives
+translations:
+  en:
+    protocol_name: Center-Wide Ambulatory Surgery
+    protocol_specialty: Pediatric Ambulatory Surgery
+    included_procedures:
+    - Pediatric otolaryngology ambulatory procedures (myringotomy tubes, adenotonsillectomy)
+    - Pediatric urology ambulatory procedures (inguinal/genital operations, buried
+      penis repair)
+    - Pediatric general surgery ambulatory procedures (inguinal and umbilical hernia
+      repair)
+    - Pediatric ophthalmology (strabismus surgery), plastic surgery (nevus removal),
+      oral surgery, and orthopedic arthroscopy/ACL reconstruction
+    case_identification: Applied center-wide across all eligible pediatric ambulatory
+      surgical patients scheduled at Seattle Children's Bellevue Clinic and Surgery
+      Center, tracked continuously through EHR-extracted real-world data dashboards.
+    description: Center-wide Enhanced Recovery Program (ERP) implemented at Seattle
+      Children's Bellevue Clinic and Surgery Center across all ambulatory surgical
+      specialties (Martin, Merguerian et al., Anesthesia & Analgesia 2022). Building
+      on a baseline gap analysis of 19 pediatric ERAS elements, the multidisciplinary
+      team expanded active elements from 11 to 16 of 19 across three phased PDSA implementation
+      cycles, significantly reducing PACU length of stay while maintaining stable
+      pain scores, unchanged surgical complication rates, and sustained family satisfaction
+      (91.1%). Core verified elements from published abstracts and open-access companion
+      reports are listed below and can be expanded with exact Table 1 thresholds from
+      the primary manuscript.
+    included_stakeholders:
+    - Pediatric surgeons across otolaryngology, urology, general surgery, ophthalmology,
+      plastic surgery, oral surgery, and orthopedics
+    - Pediatric anesthesiologists (12) and certified registered nurse anesthetists
+      (23 CRNAs)
+    - Preoperative, operating room, and PACU nursing teams
+    - Child life specialists and in-person medical interpreters
+    - Ambulatory surgery center leadership and quality improvement/informatics team
+    audit_tools_resources: Self-serve real-world EHR data extraction via AdaptX generating
+      automated statistical process control (SPC) charts (prime-corrected P-charts
+      for OFA, preop carbohydrate drink, preop acetaminophen, and PACU normothermia;
+      X-bar/S charts for PACU LOS, maximum PACU pain score, intraop/PACU MME, and
+      discharge opioid dose counts; U-charts for PONV and family calls; T-charts and
+      funnel charts for 30-day readmissions).
+    audit_people: Anesthesiology and surgical quality improvement champions, ASC medical
+      leadership, nursing leaders, and multidisciplinary perioperative staff.
+    audit_reports: Continuously updated SPC dashboards shared transparently in anesthesia
+      workrooms, nursing bulletin boards, monthly division staff meetings, and daily
+      morning all-team safety huddles.
+    audit_frequency_timing: Real-time continuous EHR monitoring reviewed at daily
+      morning huddles and monthly multidisciplinary quality meetings across iterative
+      PDSA cycles.
+    barriers_continued_challenges: Limited post-discharge patient follow-up during
+      the initial ERP rollout, transient increases in PACU LOS and rescue opioids
+      when COVID-era higher-acuity cases not amenable to regional anesthesia were
+      performed with planned main-hospital transfer, and sustaining adherence across
+      staffing changes and rotating/new surgical faculty.
+    solutions_implemented: Structured the rollout into a baseline preparation phase
+      plus three phased PDSA cycles using consensus-driven countermeasures, EHR prompts
+      and modified challenge-response flow/safety checklists, a multilingual mobile
+      perioperative instruction app with in-person interpreters and child life support,
+      and subsequent surgical division PDSA cycles revising discharge electronic order
+      sets to reduce prescribed outpatient opioid doses without increasing 90-day
+      refills.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

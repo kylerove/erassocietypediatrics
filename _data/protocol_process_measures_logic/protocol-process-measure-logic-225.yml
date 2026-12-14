@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 225
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preadmission patient and caregiver ERAS education covering perioperative expectations, recovery
+      milestones, and discharge criteria, supported by multilingual handouts and videos.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

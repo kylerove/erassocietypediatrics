@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 192
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Avoid excess intraperitoneal or subcutaneous drains (distinct from necessary urinary drainage catheters/stents).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

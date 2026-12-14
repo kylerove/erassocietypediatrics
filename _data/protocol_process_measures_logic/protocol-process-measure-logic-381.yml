@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 381
+translations:
+  en:
+    protocol_process_measure_logic_description: Structured PACU tracheal extubation
+      workflow supporting rapid operating room turnover alongside serial Pediatric
+      Anesthesia Emergence Delirium (PAED) monitoring (Alghamdi et al. 2020).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 201
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Adjunctive non-opioid postoperative pain medication (scheduled acetaminophen and NSAID unless contraindicated).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

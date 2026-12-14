@@ -1,0 +1,72 @@
+protocol_id: 30
+institution_id:
+- 59
+contraindications: Enrolled selected lower-preoperative-risk congenital cardiac surgery
+  patients (11.2% of overall surgical volume during 2019–2023); higher-complexity
+  or high-risk preoperative lesions were excluded from fast-track same-day ICU-to-ward
+  ERAS enrollment.
+start_date: '2019-10-01'
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 64
+- 81
+anesthesiology_champion_id: []
+resource_id: []
+publication_id:
+- andugala2024cardiac
+translations:
+  en:
+    protocol_name: Cardiac Surgery
+    protocol_specialty: Pediatric Cardiac Surgery
+    included_procedures:
+    - 'Atrial septal defect (ASD) closure (most common procedure: 47.9% of enrolled
+      cohort)'
+    - Selected lower-complexity congenital heart operations including ventricular
+      septal defect (VSD) repair, vascular ring repair, and comparable low-risk lesions
+    case_identification: Selected lower-risk pediatric cardiac surgical patients enrolled
+      prospectively by the Queensland Paediatric Cardiac Service multidisciplinary
+      team at Queensland Children's Hospital (South Brisbane, Australia) based on
+      age, weight, and comprehensive Aristotle complexity score (median age 4.8 years,
+      IQR 2.8–8.8; median CPB 40 min, cross-clamp 24.5 min).
+    description: First structured multidisciplinary pediatric cardiac Enhanced Recovery
+      After Surgery (ERAS) pathway implemented in Australia at Queensland Children's
+      Hospital, South Brisbane (Andugala, Alphonso, Venugopal et al., Heart, Lung
+      & Circulation 2024). Evaluated across 121 propensity-matched ERAS patients (October
+      2019–July 2023), the pathway achieved 89.3% operating-theatre (on-table) extubation,
+      a condensed median PICU stay of 4.5 hours (IQR 4.1–5.6) enabling direct same-day
+      ward transfer with 0% 24-hour ICU readmissions, and significantly shorter mechanical
+      ventilation, ICU LOS, and hospital LOS (median 4 days) without increasing complications,
+      cardiac reinterventions, or 30-day readmissions. Verified pathway elements from
+      published reports are listed below and can be expanded with exact institutional
+      drug/drain thresholds if the full manuscript PDF is provided.
+    included_stakeholders:
+    - Pediatric cardiothoracic surgeons (Queensland Paediatric Cardiac Service)
+    - Pediatric cardiac anaesthetists and pain management nursing
+    - Pediatric intensive care unit (PICU) physicians and nurses
+    - Cardiac ward nursing and allied health staff
+    - Queensland Paediatric Cardiac Research and audit team
+    audit_tools_resources: Dedicated hospital cardiac ERAS database (retrospective
+      Oct 2019–May 2021, prospective from June 2021) using propensity score matching
+      by age, weight, and comprehensive Aristotle score against historical pre-ERAS
+      controls.
+    audit_people: Queensland Paediatric Cardiac Service multidisciplinary ERAS team
+      (cardiac surgery, PICU, anaesthesia, cardiac nursing, and research biostatisticians).
+    audit_reports: Continuous compliance and outcomes monitoring tracking mechanical
+      ventilation duration, on-table extubation rate (89.3%), ICU LOS (median 4.5
+      h), 24-hour ICU readmission (0%), hospital LOS (median 4 d), cardiac reintervention
+      (2.5%), complications, and 30-day readmissions.
+    audit_frequency_timing: Continuous prospective audit and compliance monitoring
+      since June 2021.
+    barriers_continued_challenges: Careful preoperative risk stratification to ensure
+      patient safety during accelerated 2–6 hour PICU stays and direct same-day transfer
+      to the inpatient cardiac ward—a major culture shift from overnight ICU admission
+      norms in pediatric cardiac surgery.
+    solutions_implemented: Established clear multidisciplinary enrollment criteria
+      (age, weight, Aristotle score), coordinated fast-track anesthesia enabling 89.3%
+      on-table extubation, implemented structured 2–6 hour PICU observation pathways
+      for same-day ward transfer, and instituted continuous prospective compliance
+      and outcome auditing.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

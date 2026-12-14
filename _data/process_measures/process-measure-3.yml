@@ -4,7 +4,7 @@ phase_of_care: preop
 translations:
   en:
     process_measure_label: Avoid prolonged fasting
-    process_measure_description: Ate regular (baseline) diet night before and avoided prolonged clear-liquid diet
+    process_measure_description: Avoided prolonged preoperative fasting according to protocol diet and clear-liquid guidelines
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 261
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Intraoperative dexamethasone 8 mg IV (first dose) plus basal propofol infusion (50 mcg/kg/min ideal
+      body weight).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 231
+translations:
+  en:
+    protocol_process_measure_logic_description: Minimally invasive surgical approach (laparoscopic or
+      robot-assisted) whenever feasible.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

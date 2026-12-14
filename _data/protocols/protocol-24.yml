@@ -1,0 +1,56 @@
+protocol_id: 24
+institution_id:
+- 39
+contraindications: >-
+  Pathway designed for pediatric colorectal surgery patients >2 years of age; celecoxib is omitted for
+  children ≤19 kg and dose-adjusted with gabapentin for renal impairment; promethazine in PACU is contraindicated
+  in children <2 years.
+start_date:
+last_revision_date: '2019-05-01'
+assignment_model: opt-in
+surgery_champion_id:
+- 70
+anesthesiology_champion_id: []
+resource_id:
+- 123
+- 124
+- 158
+publication_id: []
+translations:
+  en:
+    protocol_name: Pediatric Colorectal Surgery
+    protocol_specialty: Pediatric Colorectal
+    included_procedures:
+    - Open pediatric colorectal surgery (patients >2 years of age)
+    - Laparoscopic pediatric colorectal surgery (patients >2 years of age)
+    case_identification: >-
+      Pediatric colorectal patients >2 years of age identified in surgery clinic by the surgeon and APN
+      for pre-admission anemia/nutritional optimization, ERAS education, and day-of-surgery pathway orders.
+    description: >-
+      Comprehensive academic medical center ERAS pathway from UNC Children's Hospital standardizing preoperative,
+      intraoperative, PACU, floor, epidural, and post-discharge care for open and laparoscopic pediatric
+      colorectal surgery patients >2 years old (updated May 2019).
+    included_stakeholders:
+    - Pediatric surgeons and surgical advanced practice nurses (APNs)
+    - Pediatric anesthesiologists and pediatric acute pain service
+    - Perioperative, PACU, and inpatient nursing
+    - Pediatric gastroenterology
+    - Child Life, WOC nursing, and PT/OT
+    audit_tools_resources: >-
+      Epic ambulation distance charting, institutional opioid stewardship tracking, and NSQIP-P complication
+      surveillance.
+    audit_people: Pediatric surgery quality improvement and opioid stewardship teams.
+    audit_reports: >-
+      Post-discharge outcomes tracked include 30-day readmissions, emergency department visits, length
+      of stay, inpatient and home opioid utilization, and NSQIP-P complications.
+    audit_frequency_timing:
+    barriers_continued_challenges: >-
+      Correctly identifying pediatric ERAS patients across their entire surgical care episode and reliably
+      tracking compliance with pathway orders and outcome metrics.
+    solutions_implemented: >-
+      Published electronic pathway specifications with an open-procedure epidural dosing addendum, structured
+      Epic ambulation recording, and linked discharge prescribing to an explicit inpatient-opioid-guided
+      stewardship rule.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

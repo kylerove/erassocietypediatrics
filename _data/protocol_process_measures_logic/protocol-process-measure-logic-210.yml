@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 210
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Pre-incision regional anesthesia (epidural, TAP, QL, or ESP catheter preferred, individualized to
+      incision and patient factors).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

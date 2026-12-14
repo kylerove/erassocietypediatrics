@@ -1,0 +1,17 @@
+institution_id: 37
+name: "Children's Healthcare of Atlanta"
+organization_type: childrens_hospital
+website: https://www.choa.org/
+logo_path: assets/images/institutions/childrens-healthcare-of-atlanta-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-healthcare-of-atlanta-mark.svg
+city: "Atlanta"
+region: "Georgia"
+country: "United States"
+longitude: -84.388
+latitude: 33.749
+translations:
+  en:
+    short_name: "CHOA"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

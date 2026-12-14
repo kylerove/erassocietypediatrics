@@ -9,33 +9,249 @@ layout: default
 {% if localized.audit_tools_resources or localized.audit_people or localized.audit_reports or localized.audit_frequency_timing %}
   {% assign has_audit = true %}
 {% endif %}
-{% include page-header.html translation=translation %}
-<section class="section-pad-sm"><div class="container">
-  {% if protocol %}
-  <div class="detail-grid">
-    <aside class="detail-sidebar"><nav class="detail-outline" aria-label="{{ page.title | escape }}"><a href="#overview">{{ translation.overview }}</a><a href="#surgery-champions">{{ translation.surgery_champion }}</a><a href="#anesthesia-champions">{{ translation.anesthesia_champion }}</a>{% if protocol.eras_pathway and protocol.eras_pathway != empty %}<a href="#pathway-elements">{{ translation.pathway_elements }}</a>{% endif %}{% if has_audit %}<a href="#audit-details">{{ translation.audit_details }}</a>{% endif %}<a href="#protocol-resources">{{ translation.protocol_resources }}</a>{% if page.eras_reference_keys and page.eras_reference_keys != empty %}<a href="#references">{{ translation.references }}</a>{% endif %}</nav></aside>
-    <article class="detail-content">
-      <section class="overview-card" id="overview">
-        <div class="overview-copy">{% if protocol.institution_id.size > 1 %}<span class="status-pill">{{ translation.multicenter }}</span>{% endif %}<h2>{{ translation.overview }}</h2><p>{{ localized.description }}</p></div>
-        {% if protocol.eras_institutions %}<div class="overview-logos">{% for institution in protocol.eras_institutions %}{% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}<div>{% if institution_logo_path %}<img src="{{ institution_logo_path | relative_url }}" width="84" height="52" alt="">{% endif %}<span>{{ institution.name }}</span></div>{% endfor %}</div>{% endif %}
-        {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
-        <dl class="metadata-grid"><div><dt>{{ translation.specialty }}</dt><dd>{{ localized.protocol_specialty }}</dd></div><div><dt>{{ translation.start_date }}</dt><dd>{{ protocol.start_date | default: translation.not_listed }}</dd></div><div><dt>{{ translation.last_revision_date }}</dt><dd>{{ protocol.last_revision_date | default: translation.not_listed }}</dd></div><div><dt>{{ translation.assignment_model }}</dt><dd>{{ translation[assignment_translation_key] }}</dd></div></dl>
-      </section>
-      <section id="surgery-champions"><h2>{{ translation.surgery_champion }}</h2>{% if protocol.eras_surgery_champions and protocol.eras_surgery_champions != empty %}<div class="champion-grid">{% for champion in protocol.eras_surgery_champions %}<a class="person-chip" href="{{ champion.eras_url | relative_url }}">{{ champion.display_name }}{% if champion.credentials %} <span class="credentials">{{ champion.credentials }}</span>{% endif %}</a>{% endfor %}</div>{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
-      <section id="anesthesia-champions"><h2>{{ translation.anesthesia_champion }}</h2>{% if protocol.eras_anesthesia_champions and protocol.eras_anesthesia_champions != empty %}<div class="champion-grid">{% for champion in protocol.eras_anesthesia_champions %}<a class="person-chip" href="{{ champion.eras_url | relative_url }}">{{ champion.display_name }}{% if champion.credentials %} <span class="credentials">{{ champion.credentials }}</span>{% endif %}</a>{% endfor %}</div>{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
-      <section><h2>{{ translation.included_procedures }}</h2>{% if localized.included_procedures and localized.included_procedures != empty %}<ul>{% for item in localized.included_procedures %}<li>{{ item }}</li>{% endfor %}</ul>{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
-      <section><h2>{{ translation.contraindications }}</h2><p>{% if protocol.contraindications %}{{ protocol.contraindications }}{% else %}{{ translation.not_listed }}{% endif %}</p></section>
-      <section><h2>{{ translation.case_identification }}</h2>{% if localized.case_identification %}{{ localized.case_identification | markdownify }}{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
-      {% if localized.included_stakeholders and localized.included_stakeholders != empty %}<section><h2>{{ translation.stakeholders }}</h2><ul>{% for item in localized.included_stakeholders %}<li>{{ item }}</li>{% endfor %}</ul></section>{% endif %}
-      {% if protocol.eras_pathway and protocol.eras_pathway != empty %}<section id="pathway-elements"><h2>{{ translation.pathway_elements }}</h2><p class="table-scroll-hint">{{ translation.pathway_scroll_hint }}</p><div class="phase-table-scroll" role="region" aria-label="{{ translation.pathway_elements | escape }}" tabindex="0"><table class="phase-table"><thead><tr>{% for phase in protocol.eras_pathway %}<th class="phase-{{ phase.key }}" scope="col">{{ translation[phase.translation_key] }}</th>{% endfor %}</tr></thead><tbody><tr>{% for phase in protocol.eras_pathway %}<td><ol>{% for measure in phase.measures %}{% assign localized_measure = measure.translations[active_language] %}{% assign localized_logic = measure.logic_translations[active_language] %}<li><strong>{{ localized_measure.process_measure_label }}</strong><br>{{ localized_measure.process_measure_description }}{% if localized_logic.protocol_process_measure_logic_description %} ({{ localized_logic.protocol_process_measure_logic_description }}){% endif %}</li>{% endfor %}</ol></td>{% endfor %}</tr></tbody></table></div></section>{% endif %}
-      {% if has_audit %}<section id="audit-details"><h2>{{ translation.audit_details }}</h2><div class="audit-grid">{% if localized.audit_tools_resources %}<article><h3>{{ translation.audit_tools_resources }}</h3>{{ localized.audit_tools_resources | markdownify }}</article>{% endif %}{% if localized.audit_people %}<article><h3>{{ translation.audit_people }}</h3>{{ localized.audit_people | markdownify }}</article>{% endif %}{% if localized.audit_reports %}<article><h3>{{ translation.audit_reports }}</h3>{{ localized.audit_reports | markdownify }}</article>{% endif %}{% if localized.audit_frequency_timing %}<article><h3>{{ translation.audit_frequency_timing }}</h3>{{ localized.audit_frequency_timing | markdownify }}</article>{% endif %}</div></section>{% endif %}
-      {% if localized.barriers_continued_challenges %}<section><h2>{{ translation.continued_challenges }}</h2>{{ localized.barriers_continued_challenges | markdownify }}</section>{% endif %}
-      {% if localized.solutions_implemented %}<section><h2>{{ translation.implemented_solutions }}</h2>{{ localized.solutions_implemented | markdownify }}</section>{% endif %}
-      <section id="protocol-resources"><h2>{{ translation.protocol_resources }}</h2>{% if protocol.eras_resources and protocol.eras_resources != empty %}<ul class="resource-list">{% for resource in protocol.eras_resources %}<li><span class="resource-icon resource-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw"></i></span><div class="resource-copy">{% if resource.file_path %}{% assign ext_label = resource.file_path | split: '.' | last | upcase %}<span>{{ translation.attachment }} · {{ resource.eras_file_label | default: ext_label }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</span><br><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a> · <a href="{{ resource.file_path | relative_url }}" download aria-label="{{ translation.download | escape }}: {{ resource.translations[active_language].title | escape }}">{{ translation.download }}</a>{% else %}{% if resource.eras_file_label or resource.author_date %}<span>{{ resource.eras_file_label | default: translation.external_link }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</span><br>{% endif %}<a href="{{ resource.external_url }}" rel="external">{{ resource.translations[active_language].title }}</a>{% endif %}</div></li>{% endfor %}</ul>{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
-      {{ content }}
-      {% include references.html translation=translation %}
-      <aside class="adaptation-warning"><span class="warning-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></span><div><h2>{{ translation.local_adaptation_heading }}</h2><p>{{ translation.local_adaptation_disclaimer }}</p><p>{{ translation.protocol_neutral_notice }}</p></div></aside>
-    </article>
+{% assign has_operations = false %}
+{% if has_audit or localized.barriers_continued_challenges or localized.solutions_implemented %}
+  {% assign has_operations = true %}
+{% endif %}
+{% assign total_measures = 0 %}
+{% if protocol.eras_pathway %}
+  {% for phase in protocol.eras_pathway %}
+    {% assign total_measures = total_measures | plus: phase.measures.size %}
+  {% endfor %}
+{% endif %}
+{% assign resource_count = protocol.eras_resources.size | default: 0 %}
+{% assign reference_count = page.eras_reference_keys.size | default: 0 %}
+{% capture compare_url %}/protocols/compare/{% if protocol %}?protocols={{ protocol.protocol_id }}{% endif %}{% endcapture %}
+{% include page-header.html translation=translation action_url=compare_url action_label=translation.compare_this_protocol %}
+<section class="section-pad-sm protocol-detail-canvas">
+  <div class="container">
+    {% if protocol %}
+      <article class="protocol-detail-stack">
+        <section class="protocol-hero-card" id="overview">
+          <div class="protocol-hero-top">
+            <div class="protocol-hero-badges">
+              {% if localized.protocol_specialty %}<span class="pd-pill pd-pill--specialty">{{ localized.protocol_specialty }}</span>{% endif %}
+              {% if protocol.institution_id.size > 1 %}<span class="pd-pill pd-pill--multicenter">{{ translation.multicenter }} &middot; {{ protocol.institution_id.size }} {{ translation.institutions | downcase }}</span>{% endif %}
+              {% if protocol.assignment_model %}
+                {% capture assignment_translation_key %}assignment_{{ protocol.assignment_model | replace: '-', '_' }}{% endcapture %}
+                <span class="pd-pill pd-pill--assignment">{{ translation[assignment_translation_key] }}</span>
+              {% endif %}
+              <span class="pd-summary-stats">
+                {% if total_measures > 0 %}{{ total_measures }} {{ translation.pathway_elements | downcase }}{% endif %}
+                {% if resource_count > 0 %}{% if total_measures > 0 %} &middot; {% endif %}{{ resource_count }} {{ translation.resources | downcase }}{% endif %}
+                {% if reference_count > 0 %}{% if total_measures > 0 or resource_count > 0 %} &middot; {% endif %}{{ reference_count }} {{ translation.references | downcase }}{% endif %}
+              </span>
+            </div>
+            <dl class="protocol-dates-box">
+              <div><dt>{{ translation.start_date }}</dt><dd>{{ protocol.start_date | default: translation.not_listed }}</dd></div>
+              <div><dt>{{ translation.last_revision_date }}</dt><dd>{{ protocol.last_revision_date | default: translation.not_listed }}</dd></div>
+            </dl>
+          </div>
+
+          <h2 class="protocol-hero-title">{{ localized.protocol_name }}</h2>
+
+          {% if protocol.eras_institutions and protocol.eras_institutions != empty %}
+            <div class="protocol-inst-strip" aria-label="{{ translation.institution }}">
+              {% for institution in protocol.eras_institutions %}
+                {% assign institution_logo_path = institution.logo_mark_path | default: institution.logo_path %}
+                <a class="protocol-inst-chip" href="{{ institution.eras_url | relative_url }}">
+                  {% if institution_logo_path %}
+                    <img src="{{ institution_logo_path | relative_url }}" width="22" height="22" alt="" loading="lazy">
+                  {% endif %}
+                  <span>{{ institution.name }}</span>
+                </a>
+              {% endfor %}
+            </div>
+          {% endif %}
+
+          {% if localized.description %}
+            <div class="protocol-overview-callout">
+              <p>{{ localized.description }}</p>
+            </div>
+          {% endif %}
+
+          <div class="protocol-summary-grid">
+            <div class="protocol-summary-col">
+              <div class="protocol-summary-block" id="surgery-champions">
+                <h3>{{ translation.surgery_champion }}</h3>
+                {% if protocol.eras_surgery_champions and protocol.eras_surgery_champions != empty %}
+                  <div class="pd-chip-wrap">
+                    {% for champion in protocol.eras_surgery_champions %}
+                      <a class="pd-person-chip" href="{{ champion.eras_url | relative_url }}">{{ champion.display_name }}{% if champion.credentials %} <span class="credentials">{{ champion.credentials }}</span>{% endif %}</a>
+                    {% endfor %}
+                  </div>
+                {% else %}
+                  <p class="pd-muted">{{ translation.not_listed }}</p>
+                {% endif %}
+              </div>
+              <div class="protocol-summary-block" id="anesthesia-champions">
+                <h3>{{ translation.anesthesia_champion }}</h3>
+                {% if protocol.eras_anesthesia_champions and protocol.eras_anesthesia_champions != empty %}
+                  <div class="pd-chip-wrap">
+                    {% for champion in protocol.eras_anesthesia_champions %}
+                      <a class="pd-person-chip" href="{{ champion.eras_url | relative_url }}">{{ champion.display_name }}{% if champion.credentials %} <span class="credentials">{{ champion.credentials }}</span>{% endif %}</a>
+                    {% endfor %}
+                  </div>
+                {% else %}
+                  <p class="pd-muted">{{ translation.not_listed }}</p>
+                {% endif %}
+              </div>
+            </div>
+
+            <div class="protocol-summary-col">
+              <div class="protocol-summary-block">
+                <h3>{{ translation.included_procedures }}</h3>
+                {% if localized.included_procedures and localized.included_procedures != empty %}
+                  <ul class="pd-bullet-list">
+                    {% for item in localized.included_procedures %}<li>{{ item }}</li>{% endfor %}
+                  </ul>
+                {% else %}
+                  <p class="pd-muted">{{ translation.not_listed }}</p>
+                {% endif %}
+              </div>
+              <div class="protocol-summary-block">
+                <h3>{{ translation.contraindications }}</h3>
+                <p class="pd-body-copy">{% if protocol.contraindications %}{{ protocol.contraindications }}{% else %}{{ translation.not_listed }}{% endif %}</p>
+              </div>
+            </div>
+
+            <div class="protocol-summary-col">
+              <div class="protocol-summary-block">
+                <h3>{{ translation.case_identification }}</h3>
+                {% if localized.case_identification %}
+                  <div class="pd-body-copy">{{ localized.case_identification | markdownify }}</div>
+                {% else %}
+                  <p class="pd-muted">{{ translation.not_listed }}</p>
+                {% endif %}
+              </div>
+              {% if localized.included_stakeholders and localized.included_stakeholders != empty %}
+                <div class="protocol-summary-block">
+                  <h3>{{ translation.stakeholders }}</h3>
+                  <ul class="pd-bullet-list">
+                    {% for item in localized.included_stakeholders %}<li>{{ item }}</li>{% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </section>
+
+        {% if protocol.eras_pathway and protocol.eras_pathway != empty %}
+          <section class="protocol-pathway-card" id="pathway-elements" data-pathway-filter-root>
+            <div class="protocol-pathway-header">
+              <h2>{{ translation.pathway_elements }} <span class="pd-count-pill">{{ total_measures }}</span></h2>
+              <div class="pd-phase-tabs" role="group" aria-label="{{ translation.phase }}">
+                <button type="button" class="pd-phase-tab is-active" data-pathway-phase="all" aria-pressed="true">{{ translation.all_phases }} ({{ total_measures }})</button>
+                {% for phase in protocol.eras_pathway %}
+                  <button type="button" class="pd-phase-tab" data-pathway-phase="{{ phase.key }}" aria-pressed="false">{{ translation[phase.translation_key] }} ({{ phase.measures.size }})</button>
+                {% endfor %}
+              </div>
+            </div>
+            <div class="protocol-pathway-scroll" role="region" aria-label="{{ translation.pathway_elements | escape }}" tabindex="0">
+              <table class="protocol-pathway-table">
+                <thead>
+                  <tr>
+                    <th scope="col" class="col-phase">{{ translation.phase }}</th>
+                    <th scope="col" class="col-measure">{{ translation.process_measure }}</th>
+                    <th scope="col" class="col-spec">{{ translation.protocol_specific_specification }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for phase in protocol.eras_pathway %}
+                    {% for measure in phase.measures %}
+                      {% assign localized_measure = measure.translations[active_language] %}
+                      {% assign localized_logic = measure.logic_translations[active_language] %}
+                      <tr data-phase-row="{{ phase.key }}">
+                        <td class="col-phase">
+                          <span class="phase-pill phase-pill--{{ phase.key }}">{{ translation[phase.translation_key] }}</span>
+                        </td>
+                        <td class="col-measure">
+                          <strong class="pd-measure-name">{{ localized_measure.process_measure_label }}</strong>
+                          {% if localized_measure.process_measure_description %}
+                            <span class="pd-measure-desc">{{ localized_measure.process_measure_description }}</span>
+                          {% endif %}
+                        </td>
+                        <td class="col-spec">
+                          {% if localized_logic.protocol_process_measure_logic_description %}
+                            {{ localized_logic.protocol_process_measure_logic_description }}
+                          {% else %}
+                            <span class="pd-muted">&mdash;</span>
+                          {% endif %}
+                        </td>
+                      </tr>
+                    {% endfor %}
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if has_operations %}
+          <details class="protocol-accordion" id="audit-details">
+            <summary class="protocol-accordion-summary">
+              <span class="protocol-accordion-title">{{ translation.audit_barriers_solutions }}</span>
+              <span class="protocol-accordion-tags">
+                {% if has_audit %}{{ translation.audit_details }}{% endif %}
+                {% if localized.barriers_continued_challenges %}{% if has_audit %} &middot; {% endif %}{{ translation.continued_challenges }}{% endif %}
+                {% if localized.solutions_implemented %}{% if has_audit or localized.barriers_continued_challenges %} &middot; {% endif %}{{ translation.implemented_solutions }}{% endif %}
+              </span>
+            </summary>
+            <div class="protocol-accordion-body">
+              {% if has_audit %}
+                <div class="audit-grid">
+                  {% if localized.audit_tools_resources %}<article><h3>{{ translation.audit_tools_resources }}</h3>{{ localized.audit_tools_resources | markdownify }}</article>{% endif %}
+                  {% if localized.audit_people %}<article><h3>{{ translation.audit_people }}</h3>{{ localized.audit_people | markdownify }}</article>{% endif %}
+                  {% if localized.audit_reports %}<article><h3>{{ translation.audit_reports }}</h3>{{ localized.audit_reports | markdownify }}</article>{% endif %}
+                  {% if localized.audit_frequency_timing %}<article><h3>{{ translation.audit_frequency_timing }}</h3>{{ localized.audit_frequency_timing | markdownify }}</article>{% endif %}
+                </div>
+              {% endif %}
+              {% if localized.barriers_continued_challenges or localized.solutions_implemented %}
+                <div class="protocol-ops-grid">
+                  {% if localized.barriers_continued_challenges %}
+                    <div class="protocol-ops-card">
+                      <h3>{{ translation.continued_challenges }}</h3>
+                      {{ localized.barriers_continued_challenges | markdownify }}
+                    </div>
+                  {% endif %}
+                  {% if localized.solutions_implemented %}
+                    <div class="protocol-ops-card">
+                      <h3>{{ translation.implemented_solutions }}</h3>
+                      {{ localized.solutions_implemented | markdownify }}
+                    </div>
+                  {% endif %}
+                </div>
+              {% endif %}
+            </div>
+          </details>
+        {% endif %}
+
+        <details class="protocol-accordion" open>
+          <summary class="protocol-accordion-summary">
+            <span class="protocol-accordion-title">{{ translation.resources_and_references }}</span>
+            <span class="protocol-accordion-tags">{{ translation.resources }} ({{ resource_count }}) &middot; {{ translation.references }} ({{ reference_count }})</span>
+          </summary>
+          <div class="protocol-accordion-body">
+            <section id="protocol-resources"><h2>{{ translation.protocol_resources }}</h2>{% if protocol.eras_resources and protocol.eras_resources != empty %}<ul class="resource-list">{% for resource in protocol.eras_resources %}<li><span class="resource-icon resource-icon--{{ resource.eras_file_kind | default: 'file' }}" aria-hidden="true"><i class="{{ resource.eras_file_icon | default: 'fa-solid fa-file' }} fa-fw"></i></span><div class="resource-copy">{% if resource.file_path %}{% assign ext_label = resource.file_path | split: '.' | last | upcase %}<span>{{ translation.attachment }} · {{ resource.eras_file_label | default: ext_label }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</span><br><a href="{{ resource.file_path | relative_url }}">{{ resource.translations[active_language].title }}</a> · <a href="{{ resource.file_path | relative_url }}" download aria-label="{{ translation.download | escape }}: {{ resource.translations[active_language].title | escape }}">{{ translation.download }}</a>{% else %}{% if resource.eras_file_label or resource.author_date %}<span>{{ resource.eras_file_label | default: translation.external_link }}{% if resource.author_date %} · {{ resource.author_date }}{% endif %}{% if resource.eras_attribution and resource.eras_attribution != empty %} · {{ resource.eras_attribution }}{% endif %}</span><br>{% endif %}<a href="{{ resource.external_url }}" rel="external">{{ resource.translations[active_language].title }}</a>{% endif %}</div></li>{% endfor %}</ul>{% else %}<p>{{ translation.not_listed }}</p>{% endif %}</section>
+            {% assign trimmed_content = content | strip %}
+            {% if trimmed_content != "" %}
+              <div class="prose protocol-extra-prose">{{ content }}</div>
+            {% endif %}
+            {% include references.html translation=translation %}
+          </div>
+        </details>
+
+        <aside class="adaptation-warning protocol-governance-notice">
+          <span class="warning-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></span>
+          <div>
+            <h2>{{ translation.neutral_inclusion_heading }} &mdash; {{ translation.local_adaptation_heading }}</h2>
+            <p>{{ translation.local_adaptation_disclaimer }}</p>
+            <p>{{ translation.protocol_neutral_notice }}</p>
+          </div>
+        </aside>
+      </article>
+    {% else %}
+      {% include empty-state.html message=translation.no_protocols %}
+    {% endif %}
   </div>
-  {% else %}{% include empty-state.html message=translation.no_protocols %}{% endif %}
-</div></section>
+</section>

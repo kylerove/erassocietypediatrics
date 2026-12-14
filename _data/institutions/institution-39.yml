@@ -1,0 +1,17 @@
+institution_id: 39
+name: "UNC Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.uncchildrens.org/
+logo_path: assets/images/institutions/unc-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/unc-childrens-hospital-mark.svg
+city: "Chapel Hill"
+region: "North Carolina"
+country: "United States"
+longitude: -79.0558
+latitude: 35.9132
+translations:
+  en:
+    short_name: "UNC Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

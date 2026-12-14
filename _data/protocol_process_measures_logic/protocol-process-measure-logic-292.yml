@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 292
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Pre-admission clinic education by surgeon and APN using the Peds ERAS pamphlet and yellow NPO card,
+      Child Life and WOCN visits when ostomy is planned, plus preoperative anemia and nutritional screening
+      (CBC, type & screen, albumin, prealbumin).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

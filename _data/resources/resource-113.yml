@@ -1,0 +1,13 @@
+resource_id: 113
+author_id: []
+institution_id:
+  - 34
+file_path: assets/resources/nationwide/pectus-intervention-overview.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2026-03-20"
+translations:
+  en:
+    title: "Nationwide Children's — Pectus ERAS intervention description and overview"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

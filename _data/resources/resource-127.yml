@@ -1,0 +1,14 @@
+resource_id: 127
+author_id: 
+  - 71
+institution_id:
+  - 40
+file_path: assets/resources/sunrise/eras-family-education-handout.pdf
+file_type: application/pdf
+author_date: "2023-08-15"
+translations:
+  en:
+    title: "Sunrise Children's Hospital — Enhanced recovery after surgery family education brochure"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 357
+translations:
+  en:
+    protocol_process_measure_logic_description: Preemptive oral acetaminophen administered
+      at home by parents following ASC instructions (launched September 2021 and tracked
+      continuously via prime-corrected SPC P-charts).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

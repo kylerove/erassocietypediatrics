@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 324
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Dexamethasone (0.15 mg/kg IV, max 5 mg) at induction and ondansetron (0.15 mg/kg IV, max 4 mg) at
+      end of case.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

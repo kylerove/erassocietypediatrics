@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 390
+translations:
+  en:
+    protocol_process_measure_logic_description: Multimodal opioid-sparing analgesia
+      coordinated across anaesthesia, cardiac surgery, and pain management nursing.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

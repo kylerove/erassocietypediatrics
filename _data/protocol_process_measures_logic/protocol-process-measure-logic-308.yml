@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 308
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Remove Foley catheter on POD 1 (or 6 hours after epidural removal if epidural present) and remove
+      central venous lines as soon as possible.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

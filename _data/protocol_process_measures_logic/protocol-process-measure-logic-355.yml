@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 355
+translations:
+  en:
+    protocol_process_measure_logic_description: At-home preoperative clear-liquid
+      carbohydrate drink administered by parents per ambulatory surgery center instructions
+      (launched January 2021 in ERP Phase 1 and monitored continuously via prime-corrected
+      SPC P-charts).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

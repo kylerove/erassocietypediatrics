@@ -1,0 +1,22 @@
+contributor_id: 76
+display_name: "Jennifer J. Ahn"
+given_name: "Jennifer"
+middle_name: "J."
+family_name: "Ahn"
+credentials: "MD, MS"
+title:
+  - "Associate Professor, Department of Urology"
+  - "Attending Pediatric Urologist"
+institution_id:
+  - 30
+profile_image_path: "assets/images/contributors/jennifer-ahn.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.seattlechildrens.org/directory/jennifer-jihyun-ahn/"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Ahn+JJ%5BAuthor%5D+urology"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

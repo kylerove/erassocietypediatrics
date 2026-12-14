@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 262
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Lidocaine IV bolus (0.5–1 mg/kg on induction per anesthesiologist) and infusion (1 mg/kg/hr IBW)
+      plus IV acetaminophen 1,000 mg before end of surgery.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

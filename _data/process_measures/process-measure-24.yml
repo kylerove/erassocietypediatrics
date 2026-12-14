@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Early mobilization
-    process_measure_description: Patient was documented to be out of bed by specific POD
+    process_measure_description: Mobilized patient within the protocol-specified postoperative timeframe
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

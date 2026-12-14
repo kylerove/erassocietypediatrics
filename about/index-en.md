@@ -39,4 +39,6 @@ local tailoring, institutional support, and ongoing audit and feedback {% cite c
 
 Materials on this site are educational. Local teams remain responsible for
 reviewing the evidence, adapting content to their patients and setting, and
-following their own clinical-governance processes.
+following their own clinical-governance processes. For additional pediatric
+surgical quality improvement resources, see the
+[APSA Quality and Safety Committee (QSC) ERAS QI Toolkits](https://sites.google.com/view/apsaqsc/home/enhanced-recovery).

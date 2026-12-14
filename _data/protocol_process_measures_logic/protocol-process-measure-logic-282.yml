@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 282
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Maintain near-zero fluid balance intraoperatively (limit IV fluids to 3–4 mL/kg/hr) and limit unnecessary
+      fluid boluses on surgery day.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

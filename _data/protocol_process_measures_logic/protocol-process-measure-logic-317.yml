@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 317
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Administer weight- and case-appropriate prophylactic antibiotics within 60 minutes prior to surgical
+      incision (redose if not 24-hour coverage).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -4,7 +4,7 @@ phase_of_care: intraop
 translations:
   en:
     process_measure_label: Intraop normothermia
-    process_measure_description: Patient kept between 36–37.9˚C between procedure start and stop times
+    process_measure_description: Maintained intraoperative core temperature within the protocol-specified normothermia range
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

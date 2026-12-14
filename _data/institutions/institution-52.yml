@@ -1,0 +1,17 @@
+institution_id: 52
+name: "Children's Memorial Hermann Hospital"
+organization_type: childrens_hospital
+website: https://memorialhermann.org/locations/childrens-memorial-hermann-hospital
+logo_path: assets/images/institutions/childrens-memorial-hermann-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-memorial-hermann-hospital-lockup.svg
+city: "Houston"
+region: "Texas"
+country: "United States"
+longitude: -95.3976
+latitude: 29.7136
+translations:
+  en:
+    short_name: "Children's Memorial Hermann"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

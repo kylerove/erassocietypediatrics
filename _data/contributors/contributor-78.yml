@@ -1,0 +1,22 @@
+contributor_id: 78
+display_name: "Charles A. Elmaraghy"
+given_name: "Charles"
+middle_name: "A."
+family_name: "Elmaraghy"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Chief, Department of Otolaryngology"
+  - "Professor, Department of Otolaryngology-Head and Neck Surgery"
+institution_id:
+  - 34
+profile_image_path: "assets/images/contributors/charles-elmaraghy.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.nationwidechildrens.org/find-a-doctor/profiles/charles-a-elmaraghy"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Elmaraghy+CA%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Otolaryngology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

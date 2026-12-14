@@ -186,6 +186,9 @@ module ErasSite
             next unless measure
             logic = logics[relationship["protocol_process_measure_logic_id"].to_s]
             {
+              "process_measure_id" => measure["process_measure_id"],
+              "process_measure_number" => measure["process_measure_number"],
+              "phase_of_care" => measure["phase_of_care"],
               "translations" => deep_copy(measure["translations"] || {}),
               "logic_translations" => deep_copy(logic&.fetch("translations", {}) || {})
             }
@@ -247,6 +250,10 @@ module ErasSite
     end
 
     def sort_presented_records(published)
+      phase_order = PHASES.keys.each_with_index.to_h
+      published.fetch("process_measures", []).sort_by! do |measure|
+        [phase_order.fetch(measure["phase_of_care"], 99), measure["process_measure_number"].to_i, measure["process_measure_id"].to_i]
+      end
       published.fetch("publications", []).sort_by! do |publication|
         [publication["rank"].to_i, publication["eras_id"].to_s]
       end

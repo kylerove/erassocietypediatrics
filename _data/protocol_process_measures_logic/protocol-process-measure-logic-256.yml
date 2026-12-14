@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 256
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative holding medications: gabapentin 10 mg/kg PO (max 600 mg), celecoxib 100 mg PO, scopolamine
+      1 mg transdermal patch (continued postoperatively), and aprepitant 40 mg PO.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 379
+translations:
+  en:
+    protocol_process_measure_logic_description: Dual intraoperative PONV and anti-inflammatory
+      prophylaxis with IV ondansetron (0.15 mg/kg) and IV dexamethasone (0.25 mg/kg)
+      (Alghamdi et al. 2020).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

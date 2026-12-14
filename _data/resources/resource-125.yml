@@ -1,0 +1,14 @@
+resource_id: 125
+author_id: 
+  - 71
+institution_id:
+  - 40
+file_path: assets/resources/sunrise/pediatric-surgery-eras-protocol-v1.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: "2023-08-15"
+translations:
+  en:
+    title: "Sunrise Children's Hospital — Pediatric general surgery ERAS protocol (version 1.0)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

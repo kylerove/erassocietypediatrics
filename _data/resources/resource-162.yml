@@ -1,0 +1,15 @@
+resource_id: 162
+author_id:
+  - 22
+institution_id:
+  - 13
+  - 12
+external_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7326795/"
+file_type: text/html
+author_date: "2020-05-08"
+translations:
+  en:
+    title: "Consensus Guidelines for Perioperative Care in Neonatal Intestinal Surgery: ERAS® Society Recommendations (Open-Access Full Text, PMC7326795)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

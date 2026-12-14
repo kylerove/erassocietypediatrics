@@ -1,0 +1,13 @@
+resource_id: 137
+author_id: []
+institution_id:
+  - 38
+file_path: assets/resources/enrich-us/nemours-colorectal-eras-protocol.pdf
+file_type: application/pdf
+author_date: "2024-04-07"
+translations:
+  en:
+    title: "Nemours Children's Hospital, Delaware — Pediatric colorectal ERAS protocol"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

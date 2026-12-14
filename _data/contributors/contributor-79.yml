@@ -1,0 +1,23 @@
+contributor_id: 79
+display_name: "Vidya T. Raman"
+given_name: "Vidya"
+middle_name: "T."
+family_name: "Raman"
+credentials: "MD, MBA, FASA, FAAP"
+title:
+  - "Professor of Anesthesiology"
+  - "Director of Adult Anesthesia Services"
+institution_id:
+  - 23
+  - 34
+profile_image_path: "assets/images/contributors/vidya-raman.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.cincinnatichildrens.org/bio/r/vidya-raman"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Raman+VT%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

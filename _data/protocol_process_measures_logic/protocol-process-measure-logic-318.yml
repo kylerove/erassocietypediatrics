@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 318
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Regional anesthesia (epidural, spinal, or local nerve block) planned at the discretion of anesthesiology
+      and surgery.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

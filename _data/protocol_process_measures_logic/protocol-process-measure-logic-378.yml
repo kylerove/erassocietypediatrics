@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 378
+translations:
+  en:
+    protocol_process_measure_logic_description: Opioid-free intraoperative anesthesia
+      using sevoflurane/nitrous oxide inhalation induction, propofol (1–1.5 mg/kg)
+      for endotracheal intubation, and isoflurane maintenance titrated to BIS 50–60
+      with FiO2 <30% to reduce airway fire risk, avoiding intraoperative opioids entirely
+      (Alghamdi et al. 2020).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 273
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Oral antibiotic bowel preparation with neomycin (10 mg/kg PO TID, max 1,000 mg) and metronidazole
+      (250–500 mg PO, max 500 mg) per the IBD preoperative medication table.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

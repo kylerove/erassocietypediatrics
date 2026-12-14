@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 248
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Routine physical therapy consultation prior to discharge: encouraged out of bed and ambulating to
+      the bathroom on POD 0, progressing to longer distances and stair climbing with PT assistance on
+      POD 1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

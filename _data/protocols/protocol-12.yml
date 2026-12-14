@@ -21,6 +21,7 @@ resource_id:
 - 42
 publication_id:
 - derderian2020bariatric
+- svetanoff2023bariatric
 translations:
   en:
     protocol_name: Bariatric Operations

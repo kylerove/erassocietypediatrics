@@ -1,0 +1,23 @@
+contributor_id: 81
+display_name: "Nelson Alphonso"
+given_name: "Nelson"
+middle_name: null
+family_name: "Alphonso"
+credentials: "MBBS, MS, FRCS, FRCSI, FRACS"
+title:
+  - "Director of Cardiac Surgery, Queensland Paediatric Cardiac Service"
+  - "Associate Professor, School of Medicine"
+institution_id:
+  - 59
+  - 35
+profile_image_path: "assets/images/contributors/nelson-alphonso.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://medical-school.uq.edu.au/profile/6997/nelson-alphonso"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Alphonso+N%5BAuthor%5D+cardiac"
+translations:
+  en:
+    specialty: "Pediatric Cardiothoracic Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

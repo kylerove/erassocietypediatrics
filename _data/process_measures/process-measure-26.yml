@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Early D/C IVF
-    process_measure_description: IV fluids saline locked or discontinued on or by POD indicated by protocol
+    process_measure_description: Saline-locked or discontinued maintenance IV fluids within the protocol-specified timeframe
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

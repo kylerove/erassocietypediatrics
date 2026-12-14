@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 267
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled IV acetaminophen 1,000 mg q6h × 3 doses then PO 650 mg q4h PRN, celecoxib 100 mg PO q12h,
+      and clonidine patch 0.05–1 mg/day; oxycodone 5 mg PO q4h (or morphine 2 mg IV q4h if unable to tolerate
+      PO) for breakthrough pain.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

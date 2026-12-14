@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 188
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      No formal preoperative bowel preparation; continue the patient's baseline home bowel regimen if
+      on one.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

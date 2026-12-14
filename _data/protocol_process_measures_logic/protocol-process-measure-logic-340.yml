@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 340
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Cefazolin 30 mg/kg IV (max 2 g) plus metronidazole 15 mg/kg IV (max 500 mg); if beta-lactam allergic,
+      ciprofloxacin 10 mg/kg IV (max 400 mg) plus metronidazole 15 mg/kg IV (max 500 mg).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

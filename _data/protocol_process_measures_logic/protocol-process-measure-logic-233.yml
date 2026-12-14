@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 233
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Multimodal opioid-sparing intraoperative analgesia combining regional blocks/epidurals and non-opioid
+      analgesic adjuncts (Table 2: Non-opioid analgesia).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

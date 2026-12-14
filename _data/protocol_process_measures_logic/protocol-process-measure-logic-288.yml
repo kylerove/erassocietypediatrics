@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 288
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled ketorolac 0.5 mg/kg IV q6h × 72 h (max 30 mg), gabapentin 10 mg/kg PO q8h × 72 h (max
+      600 mg; 900 mg loading), and acetaminophen 10 mg/kg PO q6h (max 650 mg/dose); morphine 3 mg IV q3h
+      PRN breakthrough pain only; transition to oral analgesia by POD 1–2.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

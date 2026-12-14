@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 206
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Clear-liquid carbohydrate load: 10 mL/kg (up to 350 mL) ClearFast or RecoverAid (or Gatorade, PowerAde,
+      Pedialyte) between 1 and 2 hours before scheduled start time; omit if age <6 months.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

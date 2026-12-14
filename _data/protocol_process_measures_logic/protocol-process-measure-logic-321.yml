@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 321
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Nasopharyngeal temperature probe, active warming (Bair Hugger), and OR temperature 70–75°F to maintain
+      core temperature ≥36.0°C (scorecard target >36.5°C on PACU arrival).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 190
+translations:
+  en:
+    protocol_process_measure_logic_description: DVT prophylaxis for patients age ≥14 years or with additional
+      venous thromboembolism risk factors.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

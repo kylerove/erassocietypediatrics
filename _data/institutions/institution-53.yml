@@ -1,0 +1,17 @@
+institution_id: 53
+name: "Texas Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.texaschildrens.org/
+logo_path: assets/images/institutions/texas-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/texas-childrens-hospital-mark.svg
+city: "Houston"
+region: "Texas"
+country: "United States"
+longitude: -95.4017
+latitude: 29.7076
+translations:
+  en:
+    short_name: "Texas Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

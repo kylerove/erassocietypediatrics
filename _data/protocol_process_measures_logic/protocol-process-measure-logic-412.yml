@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 412
+translations:
+  en:
+    protocol_process_measure_logic_description: Standardized minimally invasive laparoscopic
+      appendectomy with mandatory prospective intraoperative severity grading (4-grade
+      perforation classification / Pediatric Appendicitis Grade [PAG]) guiding all
+      postoperative care decisions (Yousef et al. 2017, 2018).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

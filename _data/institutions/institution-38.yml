@@ -1,0 +1,17 @@
+institution_id: 38
+name: "Nemours Children's Hospital, Delaware"
+organization_type: childrens_hospital
+website: https://www.nemours.org/
+logo_path: assets/images/institutions/nemours-childrens-hospital-delaware-lockup.svg
+logo_mark_path: assets/images/institutions/nemours-childrens-hospital-delaware-mark.svg
+city: "Wilmington"
+region: "Delaware"
+country: "United States"
+longitude: -75.5484
+latitude: 39.7447
+translations:
+  en:
+    short_name: "Nemours Delaware"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

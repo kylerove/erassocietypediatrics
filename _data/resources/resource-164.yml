@@ -1,0 +1,17 @@
+resource_id: 164
+author_id:
+  - 30
+  - 82
+  - 22
+institution_id:
+  - 13
+  - 12
+external_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12060878/"
+file_type: text/html
+author_date: "2025-05-06"
+translations:
+  en:
+    title: "ERAS Consensus Recommendations for Non-Pharmacological Perioperative Neonatal Pain Management (Open-Access Full Text, PMC12060878)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

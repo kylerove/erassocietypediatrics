@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 416
+translations:
+  en:
+    protocol_process_measure_logic_description: Primary skin closure of all laparoscopic
+      wounds across every appendicitis severity grade without routine drains, paired
+      with written home wound-care guidance (Yousef et al. 2017).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

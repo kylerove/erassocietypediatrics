@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 217
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      No postoperative nasogastric tube; remove prior to leaving the operating room if placed intraoperatively.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

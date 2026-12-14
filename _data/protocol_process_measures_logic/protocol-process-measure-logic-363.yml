@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 363
+translations:
+  en:
+    protocol_process_measure_logic_description: Multimodal opioid-sparing postoperative
+      analgesia in PACU and at home, maintaining low maximum PACU pain scores while
+      minimizing PACU rescue IV opioid administration.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

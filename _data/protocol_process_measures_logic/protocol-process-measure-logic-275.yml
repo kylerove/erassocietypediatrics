@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 275
+translations:
+  en:
+    protocol_process_measure_logic_description: Place sequential compression devices (SCDs) preoperatively
+      for patients age ≥12 years.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

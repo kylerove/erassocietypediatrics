@@ -1,0 +1,13 @@
+resource_id: 150
+author_id: []
+institution_id:
+- 58
+file_path: assets/resources/enrich-us/cohen-patient-recovery-checklist.pdf
+file_type: application/pdf
+author_date: '2024-04-07'
+translations:
+  en:
+    title: ENRICH-US (Cohen Children's) — Patient recovery checklist
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

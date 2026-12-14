@@ -1,0 +1,22 @@
+contributor_id: 72
+display_name: "Marcus M. Malek"
+given_name: "Marcus"
+middle_name: "M."
+family_name: "Malek"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Associate Professor of Surgery"
+  - "Director of Pediatric Surgical Oncology"
+institution_id:
+  - 41
+profile_image_path: assets/images/contributors/marcus-malek.jpg
+email: null
+orcid: null
+professional_profile_url: https://providers.upmc.com/provider/marcus-malek/1321772
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Malek+MM%5BAuthor%5D+pediatric
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

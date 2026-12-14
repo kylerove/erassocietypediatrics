@@ -1,0 +1,17 @@
+institution_id: 55
+name: "Riley Hospital for Children at IU Health"
+organization_type: childrens_hospital
+website: https://www.rileychildrens.org/
+logo_path: assets/images/institutions/riley-hospital-for-children-at-iu-health-lockup.svg
+logo_mark_path: assets/images/institutions/riley-hospital-for-children-at-iu-health-mark.svg
+city: "Indianapolis"
+region: "Indiana"
+country: "United States"
+longitude: -86.1795
+latitude: 39.7768
+translations:
+  en:
+    short_name: "Riley Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

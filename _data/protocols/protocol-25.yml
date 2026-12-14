@@ -1,0 +1,56 @@
+protocol_id: 25
+institution_id:
+- 40
+contraindications: >-
+  Excludes children ≤2 years of age and cardiac surgery patients; pathway elements may be individualized
+  by the surgeon and anesthesiologist for optimal patient care.
+start_date:
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 71
+anesthesiology_champion_id: []
+resource_id:
+- 125
+- 126
+- 127
+- 158
+publication_id:
+- heiss2018engagement
+translations:
+  en:
+    protocol_name: Pediatric General Surgery
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - >-
+      Elective pediatric general surgery procedures in children >2 years of age (excluding cardiac surgery)
+    - Urgent pediatric general surgery procedures (such as appendicitis) in children >2 years of age
+    case_identification: >-
+      Surgeon and anesthesiologist assess eligibility during clinic or preoperative evaluation for children
+      >2 years undergoing elective or urgent general surgery; patients are flagged with a bedside ERAS
+      Checklist and ERAS Scorecard.
+    description: >-
+      Broad institutional pediatric general surgery ERAS policy (version 1.0), provider dosing quick-reference,
+      and family education brochure from Sunrise Children's Hospital (Las Vegas, NV) designed for both
+      elective and urgent pediatric surgical cases in children >2 years of age.
+    included_stakeholders:
+    - Pediatric surgeons and pediatricians
+    - Pediatric anesthesiologists
+    - Preoperative, PACU, and perioperative nursing and scrub technicians
+    - Hospital administration (COO, CMO, CNO)
+    audit_tools_resources: >-
+      23-item per-patient ERAS Score Checklist / Scorecard paired with every-8-hour Meditech nursing recovery
+      assessments and daily patient ERAS progress cards.
+    audit_people: Multidisciplinary ERAS committee and designated program audit staff.
+    audit_reports: Per-patient ERAS Scorecard adherence totals and program compliance/outcome reviews.
+    audit_frequency_timing: Audited bimonthly, with monthly multidisciplinary ERAS team meetings.
+    barriers_continued_challenges: >-
+      Lower standalone pediatric colorectal volume required adapting ERAS across broader elective and
+      urgent general surgery populations, alongside sustaining staff engagement across shifts and disciplines.
+    solutions_implemented: >-
+      Paired surgeon and anesthesia champions, established monthly multidisciplinary ERAS meetings, offered
+      repeated multi-venue staff education (grand rounds and nursing conferences), and standardized a
+      23-element ERAS Scorecard and provider dosing sheet.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

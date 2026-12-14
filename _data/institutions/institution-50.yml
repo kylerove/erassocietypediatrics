@@ -1,0 +1,17 @@
+institution_id: 50
+name: "Children's Hospital Los Angeles"
+organization_type: childrens_hospital
+website: https://www.chla.org/
+logo_path: assets/images/institutions/childrens-hospital-los-angeles-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-hospital-los-angeles-mark.svg
+city: "Los Angeles"
+region: "California"
+country: "United States"
+longitude: -118.2899
+latitude: 34.0977
+translations:
+  en:
+    short_name: "CHLA"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,70 @@
+protocol_id: 19
+institution_id:
+- 1
+- 23
+- 48
+contraindications: >-
+  Excluded infants ≤1 month of age and thoracic-only or non-abdominal/non-retroperitoneal procedures;
+  NSAIDs were avoided in patients with chronic kidney disease stage 2+ or allergy, and carbohydrate loading
+  was omitted in infants <6 months.
+start_date: '2019-07-23'
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 60
+- 13
+- 1
+anesthesiology_champion_id: []
+resource_id:
+- 156
+publication_id:
+- mansfield2025ports
+- mansfield2024ports
+- mansfield2025neuroblastoma
+- short2018delphi
+translations:
+  en:
+    protocol_name: 'PORTS: Abdominal Tumor Resection'
+    protocol_specialty: Pediatric Surgical Oncology
+    included_procedures:
+    - Abdominal solid tumor resections (patients >1 month of age)
+    - Pelvic solid tumor resections
+    - Retroperitoneal solid tumor resections (including Wilms tumor and neuroblastoma)
+    case_identification: >-
+      Prospective multicenter cohort enrollment (NCT04344899) across 3 free-standing children's hospitals
+      (Children's Hospital Colorado, Cincinnati Children's Hospital Medical Center, and St. Jude Children's
+      Research Hospital) compared 1:1 with propensity-matched 5-year historical controls.
+    description: >-
+      Multicenter 20-element Pediatric Oncology Recovery after Tumor Surgery (PORTS) ERAS protocol adapted
+      from PURSUE for children >1 month of age undergoing abdominal, pelvic, or retroperitoneal solid
+      tumor resections across 3 free-standing children's hospitals (NCT04344899).
+    included_stakeholders:
+    - Pediatric surgical oncology and pediatric urology site principal investigators
+    - Pediatric anesthesiology and acute pain services
+    - Pediatric oncology medical teams
+    - Preoperative, operating room, and inpatient surgical nursing
+    - Clinical research coordinators and patient/family educators
+    audit_tools_resources: >-
+      Multicenter REDCap database capturing all 20 protocol elements, daily inpatient metrics through
+      POD 7, non-adherence explanation prompts, Modified Quality of Recovery 9 (QoR-9) surveys, and 90-day
+      Clavien-Dindo complications.
+    audit_people: Site principal investigators and multicenter study investigators/coordinators.
+    audit_reports: >-
+      Protocol adherence by element and center alongside 90-day Clavien-Dindo complications, length of
+      stay (or days to oncology service transfer), time to clearance and initiation of adjuvant cancer
+      therapy, opioid use, and ED visits/readmissions.
+    audit_frequency_timing: >-
+      Prospective inpatient tracking through POD 7 and outpatient follow-up through POD 90 across the
+      study period.
+    barriers_continued_challenges: >-
+      Heterogeneity and technical complexity of pediatric solid tumor operations, baseline tumor cachexia
+      or chemotherapy-related deconditioning, clinician reluctance regarding NSAID use after nephrectomy
+      or chemotherapy, and postoperative coagulopathy concerns affecting epidural removal after extensive
+      hepatectomy.
+    solutions_implemented: >-
+      Multidisciplinary stakeholder engagement modeled on PURSUE, center-specific patient/family education
+      brochures with clear discharge criteria, REDCap prompts capturing clinical rationale whenever an
+      element was not met, and pragmatic allowance for oncologic and patient-safety overrides.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

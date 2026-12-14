@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 264
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled dexamethasone 8 mg IV q6h for 24 hours (3 additional doses), continued scopolamine 1 mg
+      patch, and ondansetron 4 mg IV q6h PRN (notify surgical team for continued breakthrough doses).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

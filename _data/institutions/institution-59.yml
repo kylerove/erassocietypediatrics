@@ -1,0 +1,17 @@
+institution_id: 59
+name: "Queensland Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.childrens.health.qld.gov.au/
+logo_path: assets/images/institutions/queensland-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/queensland-childrens-hospital-mark.svg
+city: "South Brisbane"
+region: "Queensland"
+country: "Australia"
+longitude: 153.0277
+latitude: -27.4836
+translations:
+  en:
+    short_name: "QCH"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

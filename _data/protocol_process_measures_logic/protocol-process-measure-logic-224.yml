@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 224
+translations:
+  en:
+    protocol_process_measure_logic_description: Minimize postoperative opioids to ≤0.15 mg/kg/day IV milligram
+      morphine equivalents.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

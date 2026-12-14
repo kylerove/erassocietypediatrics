@@ -1,0 +1,125 @@
+protocol_id: 20
+institution_id:
+- 3
+- 11
+- 30
+- 38
+- 42
+- 43
+- 44
+- 45
+- 49
+- 50
+- 51
+- 52
+- 53
+- 54
+- 55
+- 56
+- 57
+- 58
+contraindications: >-
+  Excluded pediatric patients requiring emergent GI surgery, patients outside ages 10–18 years, and caregivers
+  unable to read or write English or Spanish in the clinical trial.
+start_date: '2019-09-01'
+last_revision_date: '2024-06-30'
+assignment_model: opt-in
+surgery_champion_id:
+- 3
+- 24
+- 40
+- 73
+anesthesiology_champion_id:
+- 2
+- 25
+resource_id:
+- 71
+- 129
+- 130
+- 131
+- 132
+- 133
+- 134
+- 135
+- 136
+- 137
+- 138
+- 139
+- 140
+- 141
+- 142
+- 143
+- 144
+- 145
+- 146
+- 147
+- 148
+- 149
+- 150
+- 151
+- 152
+- 153
+- 154
+- 155
+- 158
+publication_id:
+- raval2026enrich
+- close2023enrichtools
+- davis2022enrichbarriers
+- short2018delphi
+- short2022ibdtoolkit
+- heiss2018engagement
+- george2018anesthesia
+translations:
+  en:
+    protocol_name: 'ENRICH-US: Elective GI Surgery'
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Ileocecectomy or segmental bowel resection
+    - Ostomy closure or stricturoplasty
+    - Proctocolectomy with or without intestinal J-pouch creation
+    - Total abdominal colectomy with or without ostomy creation (patients aged 10–18 years)
+    case_identification: >-
+      Stepped-wedge, cluster-randomized hybrid type 2 implementation-effectiveness trial (NCT04060303)
+      across 18 US pediatric surgery centers (597 enrolled patients, September 2019–June 2024). Eligible
+      patients aged 10–18 years undergoing elective GI surgery were consented and tracked across baseline,
+      12-month implementation, and 12–24-month sustainability phases.
+    description: >-
+      Multicenter 21-element ENhanced Recovery In CHildren Undergoing Surgery (ENRICH-US) protocol and
+      shared implementation toolkit evaluated across all 18 participating US pediatric surgery hospitals
+      (NCT04060303; built on early pilot work at Children's Healthcare of Atlanta and coordinated by Lurie
+      Children's / Northwestern University). Higher patient-level fidelity (≥13 of 17 tracked elements)
+      was associated with shorter length of stay and fewer postoperative complications.
+    included_stakeholders:
+    - Pediatric surgeons and site principal investigators
+    - Pediatric anesthesiologists and acute pain services
+    - Preoperative, perioperative, and inpatient nursing
+    - Quality improvement leaders and clinical research coordinators
+    - Patient advocate liaisons (PALs), caregivers, Child Life, pharmacy, nutrition, and WOC nursing
+    audit_tools_resources: >-
+      Centralized REDCap database coordinated by Northwestern University abstracting 17 patient-level
+      EHR adherence elements (0–17 fidelity score), parent/patient surveys (preop, POD 2, and 2–4 weeks
+      postop), and 5 Active Implementation Frameworks (5AIFs) site implementation scores.
+    audit_people: >-
+      Trained site data collectors, Northwestern University data coordinating center, and site multidisciplinary
+      implementation teams.
+    audit_reports: >-
+      Quarterly group-level adherence and length-of-stay feedback reports plus 6- and 12-month site implementation
+      report cards graded from quantitative surveys and qualitative focus groups.
+    audit_frequency_timing: >-
+      Quarterly data feedback reports and 6- and 12-month implementation report cards across baseline,
+      implementation, and sustainability phases.
+    barriers_continued_challenges: >-
+      Coordinating pathway elements across multiple clinical departments, variable organizational readiness
+      and clinician attitudes, lengthy timelines to build EHR order sets, low elective GI volume at some
+      centers, PI and coordinator turnover, pandemic-era surgical pauses and staffing shortages, and lower
+      observed fidelity among Hispanic or Latino patients despite Spanish-translated materials.
+    solutions_implemented: >-
+      Structured rollout guided by the 5 Active Implementation Frameworks (5AIFs), a 12-month Breakthrough
+      Series Learning Collaborative (monthly 60-minute sessions), multidisciplinary site implementation
+      teams including patient advocate liaisons, EHR order-set integration, and an open shared toolkit
+      of order sets, anesthesia guides, nursing checklists, and patient/family handouts across participating
+      hospitals.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

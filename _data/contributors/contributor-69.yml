@@ -1,0 +1,20 @@
+contributor_id: 69
+display_name: "Fari Fall"
+given_name: "Fari"
+middle_name: null
+family_name: "Fall"
+credentials: "MD, MA"
+title:
+  - "General Surgery Resident and Pediatric Surgery Research Fellow"
+institution_id:
+  - 38
+email: null
+orcid: null
+professional_profile_url: null
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Fall+F%5BAuthor%5D+Nemours
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

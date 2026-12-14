@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 354
+translations:
+  en:
+    protocol_process_measure_logic_description: Preoperative patient and family ERAS
+      education delivered through enhanced clinic and pre-surgery interactions, optional
+      child life support, day-of-surgery in-person interpreters, and a multilingual
+      mobile app providing perioperative instructions.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,7 +1,7 @@
 protocol_process_measure_logic_id: 2
 translations:
   en:
-    protocol_process_measure_logic_description: preop RN documented carb drink = Yes on surgery date
+    protocol_process_measure_logic_description: Drank 10 mL/kg up to 350 mL RecoverAid, ClearFast, Gatorade, PowerAde, Pedialyte, Ensure Preop, or other clear carbohydrate drink between 3 and 1 hours prior to start time; preop RN documented carb drink = Yes on surgery date
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

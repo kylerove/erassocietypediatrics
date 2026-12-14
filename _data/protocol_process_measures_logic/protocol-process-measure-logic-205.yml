@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 205
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Set perioperative expectations via educational handout and preoperative checklist either by phone
+      or in clinic.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

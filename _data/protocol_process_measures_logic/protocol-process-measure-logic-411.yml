@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 411
+translations:
+  en:
+    protocol_process_measure_logic_description: Multidisciplinary pediatric ERAS anesthetic
+      optimization coordinated with pediatric anesthesiology to minimize perioperative
+      opioid exposure and surgical stress (Cipolla et al. 2026; Emil et al. 2026).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

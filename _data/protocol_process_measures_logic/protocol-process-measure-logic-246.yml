@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 246
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Intraoperative multimodal analgesia with ketamine infusion (0.25 mg/kg/hr), dexmedetomidine infusion
+      (0.3–0.5 mcg/kg/hr), single-dose IV methadone (0.15 mg/kg), and IV ketorolac (0.5 mg/kg, max 30
+      mg) at case conclusion per surgeon discretion.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

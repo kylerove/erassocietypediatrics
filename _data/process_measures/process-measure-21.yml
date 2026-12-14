@@ -4,7 +4,7 @@ phase_of_care: postop
 translations:
   en:
     process_measure_label: Avoid nasogastric tube
-    process_measure_description: No nasogastric tube was left in patient upon leaving the operating room
+    process_measure_description: Avoided routine postoperative nasogastric tube placement per protocol
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"

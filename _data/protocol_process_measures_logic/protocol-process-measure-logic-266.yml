@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 266
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Begin ambulation within 2 hours of surgery (goal at least 1 walk in PACU), then ambulate in hallways
+      every 2 hours from 8 AM to 10 PM tracked on patient walking chart; plan for 23-hour discharge on
+      POD 1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,21 @@
+contributor_id: 73
+display_name: "Jason P. Sulkowski"
+given_name: "Jason"
+middle_name: "P."
+family_name: "Sulkowski"
+credentials: "MD"
+title:
+  - "Pediatric Surgeon"
+institution_id:
+  - 11
+profile_image_path: assets/images/contributors/jason-sulkowski.jpg
+email: null
+orcid: null
+professional_profile_url: https://www.chrichmond.org/find-a-provider/profile/jason-sulkowski
+pubmed_url: https://pubmed.ncbi.nlm.nih.gov/?term=Sulkowski+JP%5BAuthor%5D
+translations:
+  en:
+    specialty: "Pediatric Surgery"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

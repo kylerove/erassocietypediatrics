@@ -1,0 +1,81 @@
+protocol_id: 28
+institution_id:
+- 30
+contraindications: Designed for ambulatory pediatric urology procedures at Seattle
+  Children's Bellevue Clinic and Surgery Center; complex inpatient lower urinary tract
+  reconstructions requiring planned hospitalization are managed under separate inpatient
+  ERAS pathways.
+start_date: '2021-01-25'
+last_revision_date:
+assignment_model: opt-out
+surgery_champion_id:
+- 36
+- 76
+anesthesiology_champion_id:
+- 74
+- 75
+resource_id:
+- 159
+- 160
+publication_id:
+- ahn2024ambulatory
+- martin2022ambulatory
+- chiem2024lhs
+- chiem2026perspectives
+translations:
+  en:
+    protocol_name: Ambulatory Urology
+    protocol_specialty: Pediatric Urology
+    included_procedures:
+    - Ambulatory pediatric urologic inguinal and genital operations (e.g., inguinal
+      hernia/hydrocele repair, orchiopexy, hypospadias repair, buried penis repair,
+      circumcision)
+    - Outpatient pediatric urology surgical procedures performed at the ambulatory
+      surgery center (evaluated across 3,306 consecutive patients)
+    case_identification: All pediatric urology patients undergoing ambulatory procedures
+      at Seattle Children's Bellevue Clinic and Surgery Center were tracked prospectively
+      across baseline (n = 561), Phases 1–3 (n = 1,103), and 18 months post-implementation
+      (n = 1,642) using EHR statistical process control charts.
+    description: Specialty-specific ambulatory pediatric urology Enhanced Recovery
+      Program from Seattle Children's Hospital (Ahn, Martin, Low, Fernandez, Cain,
+      & Merguerian, Journal of Pediatric Urology 2024). Evaluated across 3,306 ambulatory
+      pediatric urology cases over baseline, three phased PDSA implementation cycles,
+      and 18 months post-implementation, the pathway relied on universal peripheral
+      nerve blocks for inguinal and genital cases alongside center-wide ambulatory
+      ERP elements—achieving >99% opioid-free intraoperative anesthesia, a 50% reduction
+      in outpatient opioid prescriptions, and a 20% reduction in prescribed opioid
+      doses without affecting PACU pain scores, PONV rescue rates, or surgical complications,
+      with sustained family satisfaction (9.8/10). Verified elements from published
+      abstracts and open-access companion reports are documented below and can be
+      expanded with exact Table 1 dosing once the primary manuscript PDF is added.
+    included_stakeholders:
+    - Pediatric urology surgeons and division leadership
+    - Pediatric anesthesiologists and certified registered nurse anesthetists (CRNAs)
+    - Preoperative, operating room, and PACU nursing staff
+    - Child life specialists and medical interpreters
+    - Ambulatory surgery center quality improvement and informatics team
+    audit_tools_resources: EHR-integrated AdaptX statistical process control (SPC)
+      charts tracking primary outcomes (percent intraoperative opioid use, percent
+      outpatient opioid prescribing, mean PACU LOS, average prescribed opioid dose
+      count) and secondary/balancing outcomes (maximum PACU pain score, PACU PONV
+      rescue rate, surgical complications, and family satisfaction).
+    audit_people: Pediatric urology champions, pediatric anesthesiology QI leads,
+      and ambulatory surgery center nursing and operations leadership.
+    audit_reports: Monthly division-level and center-wide SPC chart reviews covering
+      3,306 patients across baseline, three implementation phases, and an 18-month
+      post-implementation sustainability window.
+    audit_frequency_timing: Monthly multidisciplinary review meetings with continuous
+      real-time EHR data extraction and iterative PDSA cycles.
+    barriers_continued_challenges: Aligning consistent regional block practices, reducing
+      historical surgeon variability in outpatient opioid prescribing after ambulatory
+      urology procedures, and maintaining low PACU pain scores and high caregiver
+      confidence while eliminating routine opioids.
+    solutions_implemented: Phased PDSA implementation combining universal peripheral
+      nerve blocks for inguinal and genital cases, standardized preoperative family
+      education and at-home carbohydrate/acetaminophen protocols, consensus-based
+      countermeasure refinement at monthly meetings, and urology division discharge
+      order-set revisions reducing opioid prescriptions by 50% and dose counts by
+      20%.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

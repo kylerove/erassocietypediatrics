@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 319
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Standardized anesthesia avoiding long-acting opioids (scorecard goal: no intraoperative narcotics;
+      short-acting opioids only if coordinated with surgeon; consider esmolol for refractory hypertension).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

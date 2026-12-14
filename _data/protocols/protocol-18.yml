@@ -1,0 +1,88 @@
+protocol_id: 18
+institution_id:
+- 1
+- 3
+- 11
+- 23
+- 30
+- 41
+- 46
+- 47
+contraindications: >-
+  Excluded patients with severe baseline constipation (Bristol type 1 or 2 stools more than once per week,
+  bowel movement interval greater than every other day, or palpable stool in >50% of the colon on preoperative
+  physical examination) and patients outside ages 4–24 years.
+start_date: '2017-04-01'
+last_revision_date:
+assignment_model: opt-out
+surgery_champion_id:
+- 1
+- 61
+- 44
+- 43
+- 21
+- 58
+- 36
+- 45
+- 84
+- 85
+- 86
+- 87
+anesthesiology_champion_id:
+- 2
+- 25
+resource_id:
+- 92
+- 157
+publication_id:
+- rove2026pursue
+- strine2024pursue
+- rove2020pursue
+- michael2026constipation
+- chan2021barriers
+- moore2023regional
+translations:
+  en:
+    protocol_name: 'PURSUE: Lower Urinary Tract Reconstruction'
+    protocol_specialty: Pediatric Urology
+    included_procedures:
+    - Augmentation enterocystoplasty (bladder augmentation)
+    - Continent catheterizable urinary channel creation (appendicovesicostomy / Monti)
+    - Antegrade continence enema (ACE / Malone) channel creation
+    - Incontinent urinary diversions requiring bowel (patients aged 4–24 years)
+    case_identification: >-
+      Implemented as clinical standard of care (opt-out) across 8 pediatric urology centers performing
+      at least 5 complex lower urinary tract reconstructions per year; eligible patients aged 4–24 years
+      were prospectively enrolled and tracked on the consensus 20-item protocol during 2017–2022 (NCT03245242).
+    description: >-
+      Original 20-item Pediatric Urology Recovery After Surgery Endeavor (PURSUE) multicenter ERAS protocol
+      developed by consensus across 8 US children's hospitals (NCT03245242). Preserved here in its original
+      published 20-element specification, distinct from subsequent single-center institutional updates.
+    included_stakeholders:
+    - Pediatric urology surgeons (site principal investigators and clinical champions)
+    - Pediatric anesthesiology and regional pain teams
+    - Perioperative leadership and clinic/inpatient nursing
+    - Study audit committee and clinical research coordinators
+    audit_tools_resources: >-
+      Centralized multi-institutional REDCap database tracking all 20 consensus ERAS protocol elements,
+      daily inpatient outcomes, Clavien-Dindo complications, and 90-day/1-year follow-up.
+    audit_people: >-
+      Site principal investigators, clinical research coordinators, and a centralized study audit committee.
+    audit_reports: >-
+      Adherence scored out of 20 protocol elements per patient (target ≥70% adherence), paired with propensity-matched
+      outcomes including length of stay, 90-day complications, pain scores, and IV morphine equivalents
+      over POD 0–3.
+    audit_frequency_timing: >-
+      Centralized audit committee review after each center's first 5 enrolled patients, with ongoing multicenter
+      data monitoring through study completion.
+    barriers_continued_challenges: >-
+      Coordinating standardized perioperative practices across 8 geographically diverse pediatric centers,
+      high baseline prevalence of neurogenic bowel/constipation requiring preoperative screening, and
+      variable local EHR tooling and regional anesthesia workflows.
+    solutions_implemented: >-
+      Multidisciplinary consensus development of 20 clear, measurable protocol definitions, site-level
+      surgeon champions leading local stakeholder alignment and educational handouts/order sets, and centralized
+      audit verification after each site's initial 5 enrolled cases.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 314
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative oral acetaminophen (15 mg/kg, max 3,000 mg/24 h) and gabapentin (10 mg/kg, max 300
+      mg) prescribed in clinic and taken the morning of surgery with the carbohydrate drink.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

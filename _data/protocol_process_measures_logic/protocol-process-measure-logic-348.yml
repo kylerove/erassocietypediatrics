@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 348
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Ice chips and sips of clear liquids in PACU, non-carbonated clear liquids on POD 0, and transition
+      to regular diet as tolerated on POD 1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

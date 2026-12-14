@@ -16,6 +16,19 @@ class ProtocolPermalinkTest < Minitest::Test
     )
   end
 
+  def test_uses_multicenter_slug_for_three_or_more_institutions
+    permalink = ErasSite::ProtocolPermalink.build(
+      institution_names: ["CHCO", "Lurie Children's", "Cincinnati Children's"],
+      specialty: "Pediatric Urology",
+      protocol_name: "PURSUE: Lower Urinary Tract Reconstruction"
+    )
+
+    assert_equal(
+      "/protocols/multicenter-pediatric-urology-pursue-lower-urinary-tract-reconstruction/",
+      permalink
+    )
+  end
+
   def test_normalizes_decomposable_unicode_to_ascii
     permalink = ErasSite::ProtocolPermalink.build(
       institution_names: ["Hôpital Örebro"],

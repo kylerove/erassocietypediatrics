@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 389
+translations:
+  en:
+    protocol_process_measure_logic_description: Targeted intraoperative antiemetic
+      prophylaxis to prevent postoperative nausea and vomiting and support rapid ward
+      transition.
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

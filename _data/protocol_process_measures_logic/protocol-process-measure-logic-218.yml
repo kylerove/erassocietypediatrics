@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 218
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Postoperative nausea and vomiting prophylaxis using PRN ondansetron, diphenhydramine, scopolamine,
+      or institutional antiemetics.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

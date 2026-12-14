@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 253
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Structured post-discharge activity precautions (no lifting >10 lb, no twisting/side bending/side-lying,
+      no backpacks, daily 20-minute flat supine posture exercise; return to sports after 4-week follow-up)
+      plus Chest Wall Clinic nurse call on POD 4–5 and 1-month surgeon follow-up with repeat chest radiograph.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

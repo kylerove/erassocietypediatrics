@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 290
+translations:
+  en:
+    protocol_process_measure_logic_description: Remove Foley catheter on POD 1 and epidural catheter on
+      POD 2.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

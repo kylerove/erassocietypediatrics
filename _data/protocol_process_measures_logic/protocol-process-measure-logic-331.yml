@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 331
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Fluids on pump in PACU (discontinue albumin); postoperative crystalloid by 4-2-1 rule and heparin-lock
+      IV at 08:00 on POD 1 when tolerating oral intake.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

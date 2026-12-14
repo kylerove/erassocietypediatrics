@@ -8,7 +8,8 @@ module ErasSite
       institutions = Array(institution_names)
       return if institutions.empty?
 
-      components = [*institutions, specialty, protocol_name]
+      institution_components = institutions.length >= 3 ? ["Multicenter"] : institutions
+      components = [*institution_components, specialty, protocol_name]
       return if components.any? { |component| !present?(component) }
 
       slugs = components.map { |component| slugify(component) }

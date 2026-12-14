@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 284
+translations:
+  en:
+    protocol_process_measure_logic_description: Postoperative ondansetron 8 mg IV q8h (max 24 mg/day)
+      for nausea and vomiting.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

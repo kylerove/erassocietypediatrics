@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 240
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Scheduled postoperative non-opioid multimodal analgesia (acetaminophen, NSAIDs, and opioid-sparing
+      adjuncts).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

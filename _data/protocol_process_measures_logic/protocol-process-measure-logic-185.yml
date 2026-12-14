@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 185
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Counsel patient and family about ERAS expectations, perioperative milestones, and discharge criteria
+      during the preoperative clinic visit.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

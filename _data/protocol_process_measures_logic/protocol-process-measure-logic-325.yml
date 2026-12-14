@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 325
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      IV ketorolac (0.5 mg/kg, max 30 mg) given once near end of surgery per surgeon and anesthesiologist
+      discretion.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

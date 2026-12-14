@@ -1,0 +1,55 @@
+protocol_id: 26
+institution_id:
+- 41
+contraindications: >-
+  Pilot phase enrolled patients ≥8 years old (with weight/age-stratified postoperative fluid guidance
+  down to <2 years); diabetic patients avoid sugar-containing clear liquids unless hypoglycemic, avoid
+  induction dexamethasone, and receive hourly intraoperative glucose checks; avoid ketorolac in renal
+  insufficiency or significant bleeding concern.
+start_date: '2017-11-08'
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 72
+anesthesiology_champion_id: []
+resource_id:
+- 128
+- 158
+publication_id: []
+translations:
+  en:
+    protocol_name: Complex Abdominal General Surgery
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Pediatric general surgery complex abdominal operations (pilot enrollment age ≥8 years)
+    case_identification: >-
+      Surgical scheduler selects 'ERAS' as the anesthesia type when making the OR reservation (scheduled
+      as first case of the day), physician places a future Acute Pain Service (APS) consult in Cerner,
+      and preoperative nursing verifies the ERAS flag by phone the day prior.
+    description: >-
+      Institutional ERAS clinical pathway from UPMC Children's Hospital of Pittsburgh for pediatric complex
+      abdominal general surgery cases (dated November 8, 2017), featuring opioid-free intraoperative anesthesia
+      with caudal Duramorph and optional regional blocks, preoperative nutrition/activity prehabilitation,
+      and Cerner PowerPlan integration.
+    included_stakeholders:
+    - Pediatric surgeons
+    - Pediatric anesthesiologists and anesthesia nurse practitioners
+    - Acute pain service (APS)
+    - Preoperative, Same Day Surgery, PACU, and inpatient nursing
+    - Dietitians, social work, and hospital administration / IT
+    audit_tools_resources: >-
+      Cerner 'Anes ERAS Subphase', 'ERAS Pediatric Abdominal Complex Powerplan', and preoperative ERAS
+      case flagging.
+    audit_people:
+    audit_reports:
+    audit_frequency_timing:
+    barriers_continued_challenges: >-
+      Building dedicated ERAS order sets in the EMR and limited pediatric evidence when considering extension
+      of the pathway to younger age groups.
+    solutions_implemented: >-
+      Standardized Cerner Anesthesia ERAS subphase and Pediatric Abdominal Complex Powerplan orders, structured
+      preoperative phone verification and scheduling flags, and combined caudal intrathecal morphine with
+      bilateral abdominal wall blocks to enable opioid-free intraoperative maintenance.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

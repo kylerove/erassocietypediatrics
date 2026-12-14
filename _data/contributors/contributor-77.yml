@@ -1,0 +1,22 @@
+contributor_id: 77
+display_name: "Kris R. Jatana"
+given_name: "Kris"
+middle_name: "R."
+family_name: "Jatana"
+credentials: "MD, FAAP, FACS"
+title:
+  - "Professor, Department of Otolaryngology-Head and Neck Surgery"
+  - "Director of Pediatric Otolaryngology Quality Improvement"
+institution_id:
+  - 34
+profile_image_path: "assets/images/contributors/kris-jatana.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.nationwidechildrens.org/find-a-doctor/profiles/kris-r-jatana"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Jatana+KR%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Otolaryngology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

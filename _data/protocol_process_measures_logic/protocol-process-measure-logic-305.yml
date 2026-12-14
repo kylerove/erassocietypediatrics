@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 305
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Out of bed and ambulation on POD 0 for morning cases (POD 1 for afternoon cases), ambulating at
+      least 3 times daily with distances recorded in Epic plus PT/OT and Child Life consults.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

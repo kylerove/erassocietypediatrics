@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 259
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Limit intraoperative IV fluids to 20 mL/kg (maximum 2,000 mL); consider goal-directed 5 mL/kg bolus
+      for hypotension.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

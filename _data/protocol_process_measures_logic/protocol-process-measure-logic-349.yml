@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 349
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Ambulate from stretcher to inpatient bed if safe on POD 0, head of bed elevated 30°, out of bed
+      to chair for all meals (≥6 hours/day on POD 1), and hallway ambulation at least 3 times on POD 1.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

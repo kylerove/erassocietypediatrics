@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 212
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Maintain euvolemia with 3–7 mL/kg/hr crystalloid and colloid fluids over operating room time (blood
+      products administered separately as needed).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

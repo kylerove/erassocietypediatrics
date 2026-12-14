@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 209
+translations:
+  en:
+    protocol_process_measure_logic_description: Case-appropriate antibiotic prophylaxis administered within
+      60 minutes prior to surgical incision.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

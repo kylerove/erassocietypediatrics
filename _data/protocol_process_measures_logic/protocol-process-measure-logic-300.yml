@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 300
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Limit excessive crystalloid based on ideal body weight: LR at 3 mL/kg/hr (5 mL/kg/hr if open, subtracting
+      TPN rate if applicable); treat hypotension (MAP <20% baseline) with up to two 5 mL/kg 5% albumin
+      boluses (max 250 mL) before phenylephrine.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

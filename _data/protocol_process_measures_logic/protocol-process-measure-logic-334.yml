@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 334
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Clinic ERAS education with brochure reinforcing the patient's role in recovery, early discharge
+      planning (social work as needed), scheduling with 'ERAS' anesthesia type and future APS consult
+      in Cerner, and day-prior preoperative nursing verification call.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

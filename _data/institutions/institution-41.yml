@@ -1,0 +1,17 @@
+institution_id: 41
+name: "UPMC Children's Hospital of Pittsburgh"
+organization_type: childrens_hospital
+website: https://www.chp.edu/
+logo_path: assets/images/institutions/upmc-childrens-hospital-of-pittsburgh-lockup.svg
+logo_mark_path: assets/images/institutions/upmc-childrens-hospital-of-pittsburgh-mark.svg
+city: "Pittsburgh"
+region: "Pennsylvania"
+country: "United States"
+longitude: -79.9959
+latitude: 40.4406
+translations:
+  en:
+    short_name: "UPMC Children's Pittsburgh"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

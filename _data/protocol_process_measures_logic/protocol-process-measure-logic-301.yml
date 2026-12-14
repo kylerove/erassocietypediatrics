@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 301
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Lower-body Bair Hugger, esophageal or Foley temperature probe (no skin probes), and operating room
+      temperature ≥72°F until child reaches 36°C.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

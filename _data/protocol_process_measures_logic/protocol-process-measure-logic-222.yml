@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 222
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Early removal of IV fluids by POD 1 (discontinue or reduce to keep vein open ≤20 mL/hr once tolerating
+      oral fluids).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 347
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Confirm with surgical team that no postoperative nasogastric or orogastric tube is needed at the
+      end of the procedure.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

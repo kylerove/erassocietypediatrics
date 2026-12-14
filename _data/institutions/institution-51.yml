@@ -1,0 +1,17 @@
+institution_id: 51
+name: "Children's Medical Center Dallas"
+organization_type: childrens_hospital
+website: https://www.childrens.com/
+logo_path: assets/images/institutions/childrens-medical-center-dallas-lockup.svg
+logo_mark_path: assets/images/institutions/childrens-medical-center-dallas-mark.svg
+city: "Dallas"
+region: "Texas"
+country: "United States"
+longitude: -96.8358
+latitude: 32.8115
+translations:
+  en:
+    short_name: "Children's Dallas"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

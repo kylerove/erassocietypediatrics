@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 223
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Remove drains and catheters as early as possible, with Foley catheter removal at the time of epidural
+      removal if applicable.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,13 @@
+resource_id: 153
+author_id: []
+institution_id:
+- 54
+file_path: assets/resources/enrich-us/le-bonheur-patient-protocol-checklist.pdf
+file_type: application/pdf
+author_date: '2024-04-07'
+translations:
+  en:
+    title: ENRICH-US (Le Bonheur Children's) — Preoperative and postoperative inpatient checklist
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

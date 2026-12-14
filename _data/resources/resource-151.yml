@@ -1,0 +1,13 @@
+resource_id: 151
+author_id: []
+institution_id:
+- 49
+file_path: assets/resources/enrich-us/ohsu-anesthesia-eras-protocol.docx
+file_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+author_date: '2024-04-07'
+translations:
+  en:
+    title: ENRICH-US (OHSU Doernbecher) — Anesthesia ERAS protocol for GI surgery
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

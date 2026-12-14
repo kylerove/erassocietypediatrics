@@ -1,0 +1,14 @@
+resource_id: 126
+author_id: 
+  - 71
+institution_id:
+  - 40
+file_path: assets/resources/sunrise/eras-provider-info-sheet.pdf
+file_type: application/pdf
+author_date: "2023-08-15"
+translations:
+  en:
+    title: "Sunrise Children's Hospital — ERAS provider medication dosing and quick-reference sheet"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -1,0 +1,22 @@
+contributor_id: 82
+display_name: "Scott D.N. Else"
+given_name: "Scott"
+middle_name: "D.N."
+family_name: "Else"
+credentials: "MD, FRCPC"
+title:
+  - "Pediatric Anesthesiologist"
+  - "Pediatric Anesthesia Fellowship Director"
+institution_id:
+  - 13
+  - 12
+email: null
+orcid: null
+professional_profile_url: "https://cumming.ucalgary.ca/departments/anesthesiology/education/fellowship-opportunities/paediatrics"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Else+S%5BAuthor%5D+neonatal+OR+pediatric+anesthesia"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

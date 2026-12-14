@@ -1,0 +1,67 @@
+protocol_id: 21
+institution_id:
+- 34
+contraindications: >-
+  No formal exclusions specified in the pathway summary; ketorolac administration at case conclusion is
+  per surgeon discretion, and outpatient opioid prescribing is individualized based on inpatient pain
+  control and opioid requirement.
+start_date:
+last_revision_date: '2026-03-20'
+assignment_model: opt-out
+surgery_champion_id:
+- 65
+- 66
+- 60
+anesthesiology_champion_id:
+- 67
+resource_id:
+- 113
+- 114
+- 115
+- 116
+- 158
+publication_id:
+- thompson2023pectus
+translations:
+  en:
+    protocol_name: Pectus Excavatum (Nuss)
+    protocol_specialty: Pediatric Surgery
+    included_procedures:
+    - Minimally invasive repair of pectus excavatum (Nuss procedure)
+    case_identification: >-
+      All patients evaluated through the dedicated Chest Wall Clinic undergoing the Nuss procedure are
+      placed on the standardized pectus excavatum ERAS pathway and EMR postoperative order set.
+    description: >-
+      Quality improvement ERAS pathway from Nationwide Children's Hospital for patients undergoing the
+      Nuss procedure for pectus excavatum repair, integrating multimodal analgesia, bilateral intercostal
+      nerve cryoablation plus thoracoscopic intercostal blocks, a dedicated Chest Wall Clinic, and routine
+      physical therapy clearance.
+    included_stakeholders:
+    - Pediatric surgeons and pediatric surgery advanced practice providers (APPs)
+    - Pediatric anesthesiology providers and acute pain team
+    - Preoperative, inpatient, and Chest Wall Clinic nursing
+    - Physical therapy
+    - Center for Clinical Excellence (QI) representative
+    audit_tools_resources: >-
+      Statistical process control (I-chart) tracking individual patient length of stay alongside a Key
+      Driver Diagram and iterative Plan-Do-Study-Act (PDSA) quality improvement cycles.
+    audit_people: >-
+      Pediatric surgery QI champions, Chest Wall Clinic team, and Center for Clinical Excellence (QI)
+      representative.
+    audit_reports: >-
+      De-identified length of stay control chart (2014–2025) and balancing measure tracking for 30-day
+      complications (surgical site infections, bleeding, reoperation for bar mispositioning, emergency
+      department visits, and readmissions).
+    audit_frequency_timing: Ongoing QI monitoring through iterative PDSA cycles.
+    barriers_continued_challenges: >-
+      Reducing historical variability in postoperative pain management, opioid consumption, hospital length
+      of stay, and routine ICU utilization, while educating rotating surgical residents and inpatient/outpatient
+      staff across care transitions.
+    solutions_implemented: >-
+      Created a dedicated Chest Wall Clinic for consistent education and follow-up, standardized perioperative
+      medications and bilateral intercostal cryoablation plus nerve blocks, built an EMR pectus postoperative
+      order set, trained all clinical practitioners and rotating residents, and evolved activity restrictions
+      toward activity as tolerated with return to sports after the 4-week visit.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 287
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Early ambulation out of bed × 1 on surgery day and out of bed × 4 daily on POD 1–4, encouraging
+      independent showering and dressing starting POD 2.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

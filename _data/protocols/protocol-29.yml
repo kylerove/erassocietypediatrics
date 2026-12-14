@@ -1,0 +1,99 @@
+protocol_id: 29
+institution_id:
+- 34
+contraindications: 'Same-day discharge pathway (16–35 month adenoidectomy cohort):
+  failure to meet pre-admission or day-of-surgery eligibility criteria, acute viral
+  upper respiratory infection, concurrent tonsillectomy in the toddler same-day cohort,
+  postoperative oxygen desaturation, laryngospasm, supplemental oxygen requirement,
+  or any clinician or caregiver discomfort with same-day discharge. Opioid-sparing
+  anesthetic protocol (ages 3–8 years): ASA physical status ≥4, allergy/hypersensitivity
+  to acetaminophen, dextromethorphan, ketamine, dexmedetomidine, or fentanyl, chronic
+  preoperative opioid therapy, renal or hepatic disease, or severe obesity (BMI >99th
+  percentile for age).'
+start_date:
+last_revision_date:
+assignment_model: opt-in
+surgery_champion_id:
+- 77
+- 78
+anesthesiology_champion_id:
+- 79
+- 80
+resource_id:
+- 161
+publication_id:
+- raman2017adenoidectomy
+- alghamdi2020adenoidectomy
+- kitchin2022otolaryngology
+- khan2017teachingvideo
+- lind2025tonsillectomy
+- ling2026intracapsular
+translations:
+  en:
+    protocol_name: Adenoidectomy Same-Day Discharge & Opioid-Sparing
+    protocol_specialty: Pediatric Otolaryngology
+    included_procedures:
+    - Pediatric adenoidectomy alone or with tympanostomy tube insertion (same-day
+      discharge pathway in children aged 16–35 months; multimodal opioid-sparing anesthetic
+      protocol evaluated in children aged 3–8 years)
+    - Aligned Nationwide Children's pediatric otolaryngology tonsillectomy and adenotonsillectomy
+      postoperative quality improvement elements (video/translated family education,
+      pain tracking charts, routine nurse follow-up calls, and non-opioid multimodal
+      recovery)
+    case_identification: Eligible pediatric adenoidectomy patients are introduced
+      to the standardized enhanced recovery pathway by pediatric otolaryngology and
+      screened preoperatively by pre-admission testing (PAT) registered nurses and
+      pediatric anesthesiologists. Day-of-surgery eligibility is verified with a structured
+      checklist; families or clinicians may opt out or transition off the same-day
+      pathway at any point if safety or discharge criteria are not met.
+    description: Multidisciplinary pediatric otolaryngology enhanced recovery and
+      opioid-sparing perioperative protocol developed at Nationwide Children's Hospital
+      for children undergoing adenoidectomy (with or without tympanostomy tubes),
+      combining a standardized same-day discharge care pathway (Raman, Jatana, Elmaraghy,
+      Tobias et al., IJPORL 2017—increasing same-day discharge from 51% to 79% with
+      unchanged 6% 30-day ED revisit rate) with a subsequent multimodal opioid-free
+      anesthetic regimen (Alghamdi, Jatana, Elmaraghy, Tobias, Thung et al., Journal
+      of Pain Research 2020—achieving 100% opioid-free care and FLACC 0 scores in
+      PACU) and equitable post-discharge education/follow-up interventions (Khan et
+      al. 2017; Kitchin, Raman, Javens, & Jatana 2022; Lind, Moss, Javens, & Jatana
+      2025).
+    included_stakeholders:
+    - Pediatric otolaryngologists and pediatric otolaryngology quality improvement
+      leadership
+    - Pediatric anesthesiologists and anesthesia/pain medicine team
+    - Pre-admission testing (PAT) registered nurses
+    - Operating room, PACU, and ambulatory nursing teams
+    - Pharmacy / investigational drug services and medical interpreters
+    - Hospital patient education and otolaryngology nurse triage teams
+    audit_tools_resources: EMR standardized preoperative/postoperative order sets,
+      day-of-surgery paper eligibility checklist, PACU FLACC pain and PAED emergence
+      delirium assessments, 72-hour home Wong-Baker FACES pain diary, and institutional
+      tracking of same-day discharge, 14-day/30-day ED and urgent care utilization,
+      readmissions, and triage phone calls.
+    audit_people: Pediatric otolaryngology quality improvement leadership, pediatric
+      anesthesiology faculty, PAT nurses, PACU nursing, and clinical research/QI coordinators.
+    audit_reports: Cohort tracking of same-day discharge rates (79% vs 51% historical
+      control), PACU length of stay, opioid rescue rates (0% in the opioid-sparing
+      pilot), 30-day ED/urgent care revisits (including language-equity stratification
+      across >14,000 tonsillectomy patients), and caregiver satisfaction scores.
+    audit_frequency_timing: Per-patient perioperative checklist and evening/72-hour
+      post-discharge telephone follow-up, paired with ongoing departmental otolaryngology
+      quality improvement tracking.
+    barriers_continued_challenges: High baseline opioid sensitivity and postoperative
+      respiratory complication risk in children with sleep-disordered breathing or
+      obstructive sleep apnea; caregiver anxiety or knowledge deficits regarding home
+      pain management (especially among non-English language preference families);
+      liquid medication volume burden for older children taking multiple oral premedications;
+      and institutional hesitation regarding intraoperative ketorolac due to post-tonsillectomy
+      bleeding concerns.
+    solutions_implemented: Built standardized EMR order sets and day-of-surgery eligibility
+      checklists with explicit safety discontinuation rules, combined preoperative
+      oral acetaminophen and dextromethorphan with intraoperative dexmedetomidine,
+      ketamine, dexamethasone, and ondansetron without ketorolac or opioids, added
+      standardized caregiver teaching videos, translated discharge instructions and
+      pain medication tracking charts with direct interpreter access, and instituted
+      proactive evening anesthesiologist and postoperative nurse education follow-up
+      phone calls.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

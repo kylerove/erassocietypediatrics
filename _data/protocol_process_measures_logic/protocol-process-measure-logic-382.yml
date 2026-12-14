@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 382
+translations:
+  en:
+    protocol_process_measure_logic_description: Standardized EMR preoperative and
+      postoperative order sets directing scheduled/PRN non-opioid home analgesia with
+      weight-based oral acetaminophen every 6 hours as needed and oral ibuprofen every
+      6 hours for breakthrough pain (Raman et al. 2017; Alghamdi et al. 2020).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

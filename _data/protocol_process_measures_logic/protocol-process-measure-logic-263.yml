@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 263
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Neuromuscular blockade reversal with sugammadex 2–4 mg/kg or conventional reversal per anesthesia
+      team discretion.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

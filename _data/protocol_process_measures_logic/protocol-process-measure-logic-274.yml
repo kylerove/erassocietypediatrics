@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 274
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Preoperative medications: consider PO acetaminophen (10 mg/kg, max 1,000 mg), IV dexamethasone (0.15
+      mg/kg, max 5 mg), and IV ondansetron (0.05–0.1 mg/kg, max 4 mg).
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

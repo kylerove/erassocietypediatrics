@@ -1,0 +1,17 @@
+institution_id: 47
+name: "Oklahoma Children's Hospital OU Health"
+organization_type: childrens_hospital
+website: https://www.ouhealth.com/oklahoma-childrens/
+logo_path: assets/images/institutions/oklahoma-childrens-hospital-ou-health-lockup.png
+logo_mark_path: assets/images/institutions/oklahoma-childrens-hospital-ou-health-mark.svg
+city: "Oklahoma City"
+region: "Oklahoma"
+country: "United States"
+longitude: -97.4986
+latitude: 35.4796
+translations:
+  en:
+    short_name: "Oklahoma Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

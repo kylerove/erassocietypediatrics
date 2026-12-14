@@ -1,0 +1,17 @@
+institution_id: 42
+name: "Primary Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.intermountainhealth.org/locations/primary-childrens-salt-lake-city
+logo_path: assets/images/institutions/primary-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/primary-childrens-hospital-mark.svg
+city: "Salt Lake City"
+region: "Utah"
+country: "United States"
+longitude: -111.8388
+latitude: 40.7712
+translations:
+  en:
+    short_name: "Primary Children's"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

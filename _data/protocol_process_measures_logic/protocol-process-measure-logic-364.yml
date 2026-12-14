@@ -1,0 +1,10 @@
+protocol_process_measure_logic_id: 364
+translations:
+  en:
+    protocol_process_measure_logic_description: Multidisciplinary surgical opioid
+      stewardship PDSA cycles revising electronic discharge order sets to reduce outpatient
+      opioid prescription dose counts across specialties without increasing 90-day
+      refill rates.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

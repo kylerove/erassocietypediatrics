@@ -1,0 +1,11 @@
+protocol_process_measure_logic_id: 408
+translations:
+  en:
+    protocol_process_measure_logic_description: Standardized family education at diagnosis
+      supplemented by The Montreal Children's Hospital comprehensive educational guide
+      ('A Guide to Appendicitis') covering laparoscopic surgery expectations, pain
+      management, nutrition progression, activity resumption, and warning signs (recommended
+      by 96.2% of parents; Ferreira et al. 2024).
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

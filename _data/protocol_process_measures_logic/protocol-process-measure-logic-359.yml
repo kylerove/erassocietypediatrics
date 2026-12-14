@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 359
+translations:
+  en:
+    protocol_process_measure_logic_description: Active perioperative hypothermia prevention
+      targeting initial PACU temperature >36°C, tracked continuously via prime-corrected
+      SPC P-charts.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

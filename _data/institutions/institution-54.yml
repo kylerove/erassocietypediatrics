@@ -1,0 +1,17 @@
+institution_id: 54
+name: "Le Bonheur Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.lebonheur.org/
+logo_path: assets/images/institutions/le-bonheur-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/le-bonheur-childrens-hospital-mark.svg
+city: "Memphis"
+region: "Tennessee"
+country: "United States"
+longitude: -90.0315
+latitude: 35.1463
+translations:
+  en:
+    short_name: "Le Bonheur"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

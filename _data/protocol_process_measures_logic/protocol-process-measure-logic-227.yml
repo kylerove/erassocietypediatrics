@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 227
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Avoid prolonged preoperative fasting with clear liquids or clear carbohydrate beverages permitted
+      up to 2 hours prior to surgery per institutional anesthesia guidelines.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

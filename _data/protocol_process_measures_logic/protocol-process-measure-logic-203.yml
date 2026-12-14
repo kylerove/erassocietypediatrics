@@ -1,0 +1,8 @@
+protocol_process_measure_logic_id: 203
+translations:
+  en:
+    protocol_process_measure_logic_description: Early removal of extra drains and catheters, with non-urinary
+      drain removal by POD 4.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

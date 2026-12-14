@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 372
+translations:
+  en:
+    protocol_process_measure_logic_description: Standardized intraoperative PONV prophylaxis
+      tailored to patient and procedural risk, auditing PACU PONV rescue rates as
+      a secondary outcome.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

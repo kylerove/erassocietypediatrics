@@ -1,0 +1,9 @@
+protocol_process_measure_logic_id: 333
+translations:
+  en:
+    protocol_process_measure_logic_description: >-
+      Incentive spirometry (age >4 yr) or bubble blowing (age <4 yr), nursing recovery assessment q8h
+      in Meditech, daily patient ERAS progress card review, and surgical follow-up within 1 week of discharge.
+approved: APPROVED
+reviewer_id: 1
+review_date: '2026-12-14'

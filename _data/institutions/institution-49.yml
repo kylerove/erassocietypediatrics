@@ -1,0 +1,17 @@
+institution_id: 49
+name: "OHSU Doernbecher Children's Hospital"
+organization_type: childrens_hospital
+website: https://www.ohsu.edu/doernbecher
+logo_path: assets/images/institutions/ohsu-doernbecher-childrens-hospital-lockup.svg
+logo_mark_path: assets/images/institutions/ohsu-doernbecher-childrens-hospital-mark.svg
+city: "Portland"
+region: "Oregon"
+country: "United States"
+longitude: -122.6857
+latitude: 45.4991
+translations:
+  en:
+    short_name: "OHSU Doernbecher"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

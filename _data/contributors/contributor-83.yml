@@ -1,0 +1,23 @@
+contributor_id: 83
+display_name: "Gianluca Bertolizio"
+given_name: "Gianluca"
+middle_name: null
+family_name: "Bertolizio"
+credentials: "MD, FRCPC"
+title:
+  - "Clinical Associate Professor, Department of Anesthesia"
+  - "Pediatric Anesthesiologist"
+institution_id:
+  - 25
+  - 26
+profile_image_path: "assets/images/contributors/gianluca-bertolizio.jpg"
+email: null
+orcid: null
+professional_profile_url: "https://www.mcgill.ca/anesthesia/dr-gianluca-bertolizio"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Bertolizio+G%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Anesthesiology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-14"

@@ -4,7 +4,7 @@ phase_of_care: preop
 translations:
   en:
     process_measure_label: Preop normothermia
-    process_measure_description: Bair hugger ordered to be applied to patient in preop
+    process_measure_description: Preoperative active warming ordered or applied to maintain normothermia
 approved: "APPROVED"
 reviewer_id: 1
 review_date: "2026-07-27"
