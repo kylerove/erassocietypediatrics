@@ -6,7 +6,7 @@ gem "jekyll", "4.2.2"
 gem "jekyll-polyglot", "1.4.1"
 gem "jekyll-scholar", "6.8.1"
 gem "jekyll-sitemap", "1.4.0"
-gem "webrick", "1.8.1"
+gem "webrick", "1.9.2"
 
 group :test do
   gem "minitest", "5.26.1"
