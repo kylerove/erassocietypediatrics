@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "cgi"
+require "digest"
 require "fileutils"
 require "jekyll"
 require "json"
@@ -109,12 +110,22 @@ module ErasSite
     priority :lowest
 
     def generate(site)
+      site.data["eras"] ||= {}
+      site.data["eras"]["asset_hashes"] = {
+        "css" => asset_hash(site, "assets/css/site.css"),
+        "js" => asset_hash(site, "assets/js/site.js")
+      }
       pages = routable_items(site)
       generate_social_cards(site, pages)
       generate_search_indexes(site, pages)
     end
 
     private
+
+    def asset_hash(site, relative_path)
+      full_path = File.join(site.source, relative_path)
+      File.file?(full_path) ? Digest::SHA256.file(full_path).hexdigest[0, 8] : nil
+    end
 
     def routable_items(site)
       documents = site.collections.values.flat_map(&:docs)

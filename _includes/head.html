@@ -53,5 +53,5 @@
 
   <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap/bootstrap.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/vendor/fontawesome/fontawesome-solid.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}{% if site.data.eras.asset_hashes.css %}?v={{ site.data.eras.asset_hashes.css }}{% endif %}">
 </head>

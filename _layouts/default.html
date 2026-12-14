@@ -10,6 +10,6 @@
       {{ content }}
     </main>
     {% include footer.html translation=translation %}
-    <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/site.js' | relative_url }}{% if site.data.eras.asset_hashes.js %}?v={{ site.data.eras.asset_hashes.js }}{% endif %}" defer></script>
   </body>
 </html>
