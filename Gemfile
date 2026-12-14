@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 ruby "3.0.2"
 
-gem "jekyll", "4.2.2"
+gem "jekyll", "4.4.1"
 gem "jekyll-polyglot", "1.9.0"
 gem "jekyll-scholar", "6.8.1"
 gem "jekyll-sitemap", "1.4.0"
