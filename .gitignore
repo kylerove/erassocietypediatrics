@@ -11,3 +11,4 @@ assets/generated/
 .env.*
 *.env
 !*.env.example
+*.local.md
