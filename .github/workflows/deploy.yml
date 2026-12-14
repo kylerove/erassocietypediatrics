@@ -63,7 +63,7 @@ jobs:
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_deploy
           chmod 600 ~/.ssh/id_deploy
           PORT="${DEPLOY_PORT:-22}"
-          ssh-keyscan -p "$PORT" -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts
+          ssh-keyscan -t ed25519 -p "$PORT" -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts
           scp -P "$PORT" -i ~/.ssh/id_deploy release.tar.gz "${DEPLOY_USER}@${DEPLOY_HOST}:/tmp/eras-${RELEASE_SHA}.tar.gz"
           ssh -p "$PORT" -i ~/.ssh/id_deploy "${DEPLOY_USER}@${DEPLOY_HOST}" bash -s -- "$RELEASE_SHA" <<'REMOTE'
             set -euo pipefail
