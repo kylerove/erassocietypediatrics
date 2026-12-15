@@ -858,8 +858,8 @@ a:focus {
   background: linear-gradient(115deg, var(--eras-navy-deep), var(--eras-cobalt));
   border: 0;
   margin: 0;
-  min-height: 174px;
-  padding: 50px 0;
+  min-height: 0;
+  padding: 26px 0 32px;
   position: relative;
 }
 
@@ -871,6 +871,7 @@ a:focus {
   content: "";
   inset: 0 0 0 68%;
   opacity: 0.25;
+  pointer-events: none;
   position: absolute;
 }
 
@@ -878,10 +879,12 @@ a:focus {
 .page-header-eras h1,
 .page-header-modern h1 {
   color: #fff;
-  font-size: 39px;
+  font-size: clamp(23px, 2.35vw, 30px);
   font-weight: 750;
-  letter-spacing: normal;
+  letter-spacing: -0.015em;
+  line-height: 1.22;
   margin: 0;
+  text-wrap: balance;
 }
 
 .page-header .breadcrumb,
@@ -890,11 +893,13 @@ a:focus {
 .page-header-modern .breadcrumb,
 .page-header-eras .breadcrumbs,
 .page-header-modern .breadcrumbs {
+  align-items: baseline;
   background: transparent;
   display: flex;
   flex-wrap: wrap;
+  gap: 2px 0;
   list-style: none;
-  margin: 8px 0 0;
+  margin: 0;
   padding: 0;
 }
 
@@ -902,7 +907,8 @@ a:focus {
 .page-header-eras .breadcrumb-nav,
 .page-header-modern .breadcrumb-nav {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start;
+  margin-bottom: 10px;
 }
 
 .page-header .breadcrumb > li + li::before,
@@ -915,8 +921,8 @@ a:focus {
   content: "\00BB";
   font-family: inherit;
   font-weight: 400;
-  opacity: .65;
-  padding: 0 8px;
+  opacity: .6;
+  padding: 0 7px;
 }
 
 .page-header .breadcrumb-item,
@@ -932,10 +938,22 @@ a:focus {
 .page-header-modern .breadcrumbs li,
 .page-header-modern .breadcrumbs a {
   color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.5;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.45;
   text-transform: none;
+}
+
+.page-header .breadcrumb-list a {
+  opacity: 0.82;
+  text-decoration: none;
+}
+
+.page-header .breadcrumb-list a:hover,
+.page-header .breadcrumb-list a:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .page-header .breadcrumb-item.active,
@@ -945,6 +963,19 @@ a:focus {
 .page-header-eras .breadcrumbs [aria-current="page"],
 .page-header-modern .breadcrumbs [aria-current="page"] {
   color: #fff;
+  font-weight: 700;
+}
+
+.page-header-stack {
+  position: relative;
+  z-index: 1;
+}
+
+.page-header-row {
+  align-items: center;
+  display: flex;
+  gap: 16px 28px;
+  justify-content: space-between;
 }
 
 .page-header-grid {
@@ -960,9 +991,9 @@ a:focus {
   background: transparent;
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-end;
+  justify-content: flex-start;
   list-style: none;
-  margin: 8px 0 0;
+  margin: 0;
   padding: 0;
 }
 
@@ -3971,10 +4002,11 @@ a:focus {
   .date-tile { margin-bottom: 20px; }
   .page-header,
   .page-header-eras,
-  .page-header-modern { min-height: 145px; padding: 37px 0; }
+  .page-header-modern { min-height: 0; padding: 22px 0 26px; }
   .page-header h1,
   .page-header-eras h1,
-  .page-header-modern h1 { font-size: 31px; }
+  .page-header-modern h1 { font-size: 24px; }
+  .page-header-row { align-items: flex-start; flex-direction: column; gap: 14px; }
   .page-header-grid { grid-template-columns: minmax(0, 1fr); }
   .page-header .breadcrumb-nav,
   .page-header .breadcrumb,
@@ -4142,6 +4174,7 @@ a:focus {
    ========================================================================== */
 
 .page-header-main {
+  flex: 1 1 auto;
   min-width: 0;
 }
 
@@ -4156,6 +4189,7 @@ a:focus {
 .page-header-side {
   align-items: flex-end;
   display: flex;
+  flex: 0 0 auto;
   flex-direction: column;
   gap: 12px;
   min-width: 0;
