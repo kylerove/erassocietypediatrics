@@ -30,7 +30,8 @@ layout: default
           {% assign localized = contributor.translations[active_language] %}
           <article class="contributor-card" id="contributor-{{ contributor.eras_id }}" data-filter-item data-role="{{ contributor.eras_role_keys | join: ' ' }}">
             {% if contributor.profile_image_path %}
-              <img class="contributor-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}" width="88" height="88" alt="" loading="lazy" decoding="async">
+              {% assign portrait_q = '' %}{% if contributor.eras_portrait_hash %}{% capture portrait_q %}?v={{ contributor.eras_portrait_hash }}{% endcapture %}{% endif %}
+              <img class="contributor-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}{{ portrait_q }}" width="88" height="88" alt="" loading="lazy" decoding="async">
             {% endif %}
             <div class="contributor-copy">
               <h3>{{ contributor.display_name }}{% if contributor.credentials %} <span class="credentials">{{ contributor.credentials }}</span>{% endif %}</h3>

@@ -2,6 +2,7 @@
 
 require "jekyll"
 require "date"
+require "digest"
 require "time"
 
 module ErasSite
@@ -105,7 +106,11 @@ module ErasSite
         contributor["eras_role_keys"] = Array(relationships.dig(id, "role_keys"))
         contributor["eras_url"] = "/contributors/#contributor-#{id}"
         portrait = contributor["profile_image_path"]
-        if portrait&.start_with?("assets/images/contributors/")
+        if portrait&.start_with?("assets/images/contributors/") && site.respond_to?(:in_source_dir)
+          source_portrait = site.in_source_dir(portrait)
+          if File.file?(source_portrait)
+            contributor["eras_portrait_hash"] = Digest::SHA256.file(source_portrait).hexdigest[0, 8]
+          end
           derivative = portrait.sub("assets/images/contributors/", "assets/images/contributors/600/")
           if File.file?(site.in_source_dir(derivative))
             contributor["eras_portrait_1x"] = derivative

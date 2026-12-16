@@ -23,7 +23,8 @@ layout: default
               <article class="leadership-current-card">
                 {% if contributor.profile_image_path %}
                   <div class="leader-portrait-stage">
-                    <img src="{{ contributor.profile_image_path | relative_url }}"{% if contributor.eras_portrait_1x %} srcset="{{ contributor.eras_portrait_1x | relative_url }} 600w, {{ contributor.profile_image_path | relative_url }} 1200w" sizes="(max-width: 767px) 92vw, 320px"{% endif %} width="1200" height="900" alt="" decoding="async">
+                    {% assign portrait_q = '' %}{% if contributor.eras_portrait_hash %}{% capture portrait_q %}?v={{ contributor.eras_portrait_hash }}{% endcapture %}{% endif %}
+                    <img src="{{ contributor.profile_image_path | relative_url }}{{ portrait_q }}"{% if contributor.eras_portrait_1x %} srcset="{{ contributor.eras_portrait_1x | relative_url }}{{ portrait_q }} 600w, {{ contributor.profile_image_path | relative_url }}{{ portrait_q }} 1200w" sizes="(max-width: 767px) 92vw, 320px"{% endif %} width="1200" height="900" alt="" decoding="async">
                   </div>
                 {% endif %}
                 <div class="leader-card-body">
@@ -103,7 +104,8 @@ layout: default
                           {% assign localized_contributor = contributor.translations[active_language] %}
                           <li class="timeline-officer-row">
                             {% if contributor.profile_image_path %}
-                              <img class="timeline-officer-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}" width="44" height="44" alt="" loading="lazy" decoding="async">
+                              {% assign portrait_q = '' %}{% if contributor.eras_portrait_hash %}{% capture portrait_q %}?v={{ contributor.eras_portrait_hash }}{% endcapture %}{% endif %}
+                              <img class="timeline-officer-avatar" src="{{ contributor.eras_portrait_1x | default: contributor.profile_image_path | relative_url }}{{ portrait_q }}" width="44" height="44" alt="" loading="lazy" decoding="async">
                             {% else %}
                               <span class="timeline-officer-avatar timeline-officer-avatar-fallback" aria-hidden="true">{{ contributor.display_name | slice: 0, 1 }}</span>
                             {% endif %}

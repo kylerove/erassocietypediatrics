@@ -47,5 +47,13 @@ layout: default
     {% else %}
       {% include empty-state.html message=translation.no_guidelines %}
     {% endif %}
+    <aside class="adult-guidelines-callout" aria-labelledby="adult-guidelines-heading">
+      <div class="adult-guidelines-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+      <div class="adult-guidelines-copy">
+        <h2 id="adult-guidelines-heading">{{ translation.adult_guidelines_heading }}</h2>
+        <p>{{ translation.adult_guidelines_description }}</p>
+      </div>
+      <a class="button adult-guidelines-cta" href="https://erassociety.org/guidelines/" rel="external">{{ translation.adult_guidelines_cta }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </aside>
   </div>
 </section>

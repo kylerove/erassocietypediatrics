@@ -6146,3 +6146,57 @@ html:not(.js) .timeline-scroll-controls,
     grid-auto-columns: min(82vw, 296px);
   }
 }
+
+.adult-guidelines-callout {
+  align-items: center;
+  background: var(--eras-soft);
+  border: 1px solid var(--eras-line);
+  border-left: 4px solid var(--eras-cobalt);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding: 20px 24px;
+}
+
+.adult-guidelines-icon {
+  align-items: center;
+  background: var(--eras-white);
+  border: 1px solid var(--eras-line);
+  border-radius: 9px;
+  color: var(--eras-cobalt);
+  display: inline-flex;
+  flex: 0 0 44px;
+  font-size: 18px;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.adult-guidelines-copy {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.adult-guidelines-copy h2 {
+  color: var(--eras-navy-deep);
+  font-size: 17px;
+  margin: 0 0 4px;
+}
+
+.adult-guidelines-copy p {
+  color: var(--eras-muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.adult-guidelines-cta {
+  align-items: center;
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  white-space: nowrap;
+}
