@@ -1,0 +1,13 @@
+resource_id: 167
+author_id: []
+institution_id:
+  - 3
+external_url: https://www.youtube.com/watch?v=ZRPAkcuTH0s
+file_type: text/html
+author_date: "2021-06-30"
+translations:
+  en:
+    title: "ENRICH-US — Introduction to Deep Breathing (video)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-16"

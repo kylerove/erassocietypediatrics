@@ -62,6 +62,9 @@ resource_id:
 - 154
 - 155
 - 158
+- 165
+- 166
+- 167
 publication_id:
 - raval2026enrich
 - close2023enrichtools

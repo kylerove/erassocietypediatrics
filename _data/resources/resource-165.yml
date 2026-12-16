@@ -1,0 +1,13 @@
+resource_id: 165
+author_id: []
+institution_id:
+  - 3
+external_url: https://www.youtube.com/watch?v=eXefsGzh5Io
+file_type: text/html
+author_date: "2021-03-22"
+translations:
+  en:
+    title: "ENRICH-US — Study Overview (video)"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-16"
