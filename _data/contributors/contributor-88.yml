@@ -1,0 +1,21 @@
+contributor_id: 88
+display_name: "Dominic C. Frimberger"
+given_name: "Dominic"
+middle_name: "C."
+family_name: "Frimberger"
+credentials: "MD, FACS, FAAP"
+title:
+  - "Professor and Chief of Pediatric Urology"
+institution_id:
+  - 47
+profile_image_path: "assets/images/contributors/dominic-frimberger.jpg"
+email: "dominic-frimberger@ouhsc.edu"
+orcid: null
+professional_profile_url: "https://medicine.ouhsc.edu/academic-departments/urology/faculty-and-staff/details/dominic-c-frimberger-md-1"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Frimberger+D%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-16"

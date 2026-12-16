@@ -1,0 +1,24 @@
+contributor_id: 89
+display_name: "Bhalaajee Meenakshi-Sundaram"
+given_name: "Bhalaajee"
+middle_name: null
+family_name: "Meenakshi-Sundaram"
+credentials: "MD, FACS"
+title:
+  - "Associate Professor"
+  - "Director, Pediatric Robotic Surgery"
+  - "Director, Pediatric Urology Fellowship"
+  - "Associate Residency Program Director"
+institution_id:
+  - 47
+profile_image_path: "assets/images/contributors/bhalaajee-meenakshi-sundaram.jpg"
+email: "bhalaajee-meenakshi-sundaram@ou.edu"
+orcid: "0000-0003-3343-3462"
+professional_profile_url: "https://medicine.ouhsc.edu/academic-departments/urology/faculty-and-staff/details/bhalaajee-sundaram-md-1"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Meenakshi-Sundaram+B%5BAuthor%5D"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-16"

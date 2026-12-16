@@ -1,0 +1,22 @@
+contributor_id: 90
+display_name: "Adam J. Rensing"
+given_name: "Adam"
+middle_name: "J."
+family_name: "Rensing"
+credentials: "MD, FACS"
+title:
+  - "Associate Professor"
+  - "OU Children's Perioperative Medical Director"
+institution_id:
+  - 47
+profile_image_path: "assets/images/contributors/adam-rensing.jpg"
+email: "adam-rensing@ouhsc.edu"
+orcid: "0000-0001-5023-5148"
+professional_profile_url: "https://medicine.ouhsc.edu/academic-departments/urology/faculty-and-staff/details/adam-j-rensing-md-1"
+pubmed_url: "https://pubmed.ncbi.nlm.nih.gov/?term=Rensing+AJ%5BAuthor%5D+OR+%28Rensing+A%5BAuthor%5D+AND+urology%5BAffiliation%5D%29"
+translations:
+  en:
+    specialty: "Pediatric Urology"
+approved: "APPROVED"
+reviewer_id: 1
+review_date: "2026-12-16"
